@@ -1,0 +1,10 @@
+{
+  "direct": {
+    "n_tests": 32,
+    "n_significant": 17
+  },
+  "population": {
+    "n_tests": 32,
+    "n_significant": 29
+  }
+}

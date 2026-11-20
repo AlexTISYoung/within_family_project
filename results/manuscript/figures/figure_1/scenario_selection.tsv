@@ -1,0 +1,14 @@
+id	scenario	label	order
+A1	direct_only	DGE-only control	0
+A2	assortative_mating	AM (r = 0.50)	1
+A3	ige_positive	"Positive IGEs
+(r = +0.50)"	2
+A4	ige_negative	"Negative IGEs
+(r = −0.50)"	3
+A6	above_median_ascertainment	"Asc. + IGEs
+(r = 0)"	4
+B3	height_selection	SS (h₀² = 0.8)	5
+C2	stratification	PS	6
+D3	p0_s1_a0	SS (h₀² = 0.5)	7
+D4	p1_s1_a0	PS + SS	8
+D7	p0_s1_a1	SS + Asc.	9

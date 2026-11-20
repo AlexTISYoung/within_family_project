@@ -1,0 +1,49 @@
+# Local data, reference panels, tool installations and working results.
+# Curated manuscript aggregate artifacts belong in results/ and are audited.
+/data/
+/external/
+/snipar_ldscores/
+/tools/snipar_latest/
+/processed/
+/scratch/
+/dist/
+/manuscript/
+/config/paths.local.env
+/config/*.local.json
+/simulation_correlate_mechanisms/*results/
+
+# Never publish variant-level GWAS summary-statistic files, including synthetic
+# GWAS outputs. Aggregate results and submitted spreadsheets are permitted.
+*.sumstats
+*.sumstats.*
+*_sumstats.tsv
+*_sumstats.tsv.gz
+*_sumstats.csv
+*_sumstats.txt
+*_sumstats.txt.gz
+*.snps.tsv
+*.snps.tsv.gz
+*.snps.csv
+*.snps.txt
+
+# Machine-specific caches, temporary outputs and installed dependencies.
+.DS_Store
+Rplots.pdf
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.nbc
+*.nbi
+*.log
+*.lastlogin
+*.nfs*
+*~
+.venv/
+venv/
+bin/
+lib/
+lib64/
+pyvenv.cfg
+**/easyqc_libraries/
+.ipynb_checkpoints/
+.pversion

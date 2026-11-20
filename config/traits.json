@@ -1,0 +1,174 @@
+{
+  "phenotypes": [
+    {
+      "code": "height",
+      "name": "Height",
+      "category": "Anthropometric"
+    },
+    {
+      "code": "depression",
+      "name": "Depression",
+      "category": "Psychiatric"
+    },
+    {
+      "code": "bmi",
+      "name": "BMI",
+      "category": "Anthropometric"
+    },
+    {
+      "code": "eversmoker",
+      "name": "Ever-smoker",
+      "category": "Substance use"
+    },
+    {
+      "code": "nchildren",
+      "name": "Number of children",
+      "category": "Fertility and Sexual Development"
+    },
+    {
+      "code": "aafb",
+      "name": "Age at first birth (women)",
+      "category": "Fertility and Sexual Development"
+    },
+    {
+      "code": "hypertension",
+      "name": "Hypertension",
+      "category": "Health"
+    },
+    {
+      "code": "eczema",
+      "name": "Eczema",
+      "category": "Health"
+    },
+    {
+      "code": "asthma",
+      "name": "Asthma",
+      "category": "Health"
+    },
+    {
+      "code": "ea",
+      "name": "Educational Attainment",
+      "category": "Cognition and Education"
+    },
+    {
+      "code": "migraine",
+      "name": "Migraine",
+      "category": "Health"
+    },
+    {
+      "code": "nonhdl",
+      "name": "Non-HDL cholesterol",
+      "category": "Biomarkers"
+    },
+    {
+      "code": "hdl",
+      "name": "HDL cholesterol",
+      "category": "Biomarkers"
+    },
+    {
+      "code": "bps",
+      "name": "Blood pressure (systolic)",
+      "category": "Biomarkers"
+    },
+    {
+      "code": "bpd",
+      "name": "Blood pressure (diastolic)",
+      "category": "Biomarkers"
+    },
+    {
+      "code": "neuroticism",
+      "name": "Neuroticism",
+      "category": "Personality, Well-Being and Skills"
+    },
+    {
+      "code": "fev",
+      "name": "FEV1",
+      "category": "Health"
+    },
+    {
+      "code": "health",
+      "name": "Self-rated health",
+      "category": "Health"
+    },
+    {
+      "code": "depsymp",
+      "name": "Depressive symptoms",
+      "category": "Psychiatric"
+    },
+    {
+      "code": "nearsight",
+      "name": "Myopia",
+      "category": "Health"
+    },
+    {
+      "code": "hayfever",
+      "name": "Allergic rhinitis",
+      "category": "Health"
+    },
+    {
+      "code": "morningperson",
+      "name": "Morning person",
+      "category": "Personality, Well-Being and Skills"
+    },
+    {
+      "code": "hhincome",
+      "name": "Household income",
+      "category": "Socioeconomic"
+    },
+    {
+      "code": "aud",
+      "name": "Alcohol use disorder",
+      "category": "Substance use"
+    },
+    {
+      "code": "cognition",
+      "name": "Cognitive performance",
+      "category": "Cognition and Education"
+    },
+    {
+      "code": "copd",
+      "name": "COPD",
+      "category": "Health"
+    },
+    {
+      "code": "income",
+      "name": "Individual income",
+      "category": "Socioeconomic"
+    },
+    {
+      "code": "swb",
+      "name": "Subjective well-being",
+      "category": "Personality, Well-Being and Skills"
+    },
+    {
+      "code": "agemenarche",
+      "name": "Age-at-menarche",
+      "category": "Fertility and Sexual Development"
+    },
+    {
+      "code": "dpw",
+      "name": "Drinks per week",
+      "category": "Substance use"
+    },
+    {
+      "code": "cpd",
+      "name": "Cigarettes per day",
+      "category": "Substance use"
+    },
+    {
+      "code": "adhd",
+      "name": "ADHD",
+      "category": "Psychiatric"
+    },
+    {
+      "code": "cannabis",
+      "name": "Cannabis",
+      "category": "Substance use"
+    },
+    {
+      "code": "extraversion",
+      "name": "Extraversion",
+      "category": "Personality, Well-Being and Skills"
+    }
+  ]
+}

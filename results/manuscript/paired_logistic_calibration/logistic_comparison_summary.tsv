@@ -1,0 +1,2 @@
+requested	successful	true_difference	mean_difference	empirical_sd	rms_se	coverage_95	rejection_05	se_to_empirical_sd
+100	98	0	-0.0047989905148624	0.0580224489071148	0.0559726898525338	0.948979591836735	0.0510204081632653	0.964672999964851

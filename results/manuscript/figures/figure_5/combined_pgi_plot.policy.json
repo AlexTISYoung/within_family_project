@@ -1,0 +1,196 @@
+{
+  "metadata_source": "Tan_supplementary_tables_revision_Nov_20_2026.xlsx",
+  "metadata_sha256": "aedaab6144f5d31a799cd7f1f0faa57946403eb88dc3d41a201412ca5357117b",
+  "metadata_authority": "Full European-ancestry v2 discovery meta-analysis median DGE effective N among HapMap3 SNPs; Supplementary Table 4, column C, in Tan_supplementary_tables_revision_Nov_20_2026.xlsx. This is not the MCS validation sample size.",
+  "minimum_discovery_dge_effective_n": 5000,
+  "figure_kind": "effects",
+  "outcome_policy": "Same-trait validations plus all three EA outcomes: cognitive assessment, word activity, and GCSE score.",
+  "retained_pgi_count": 13,
+  "retained_comparison_count": 15,
+  "excluded_below_threshold": [],
+  "discovery_effective_n": [
+    {
+      "pgi_code": "adhd",
+      "discovery_phenotype": "ADHD",
+      "discovery_dge_effective_n": 8723.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C34",
+      "included": true
+    },
+    {
+      "pgi_code": "agemenarche",
+      "discovery_phenotype": "Age-at-menarche",
+      "discovery_dge_effective_n": 14122.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C31",
+      "included": true
+    },
+    {
+      "pgi_code": "bmi",
+      "discovery_phenotype": "BMI",
+      "discovery_dge_effective_n": 112330.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C5",
+      "included": true
+    },
+    {
+      "pgi_code": "cognition",
+      "discovery_phenotype": "Cognitive performance",
+      "discovery_dge_effective_n": 17419.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C27",
+      "included": true
+    },
+    {
+      "pgi_code": "depsymp",
+      "discovery_phenotype": "Depressive symptoms",
+      "discovery_dge_effective_n": 22412.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C21",
+      "included": true
+    },
+    {
+      "pgi_code": "dpw",
+      "discovery_phenotype": "Drinks per week",
+      "discovery_dge_effective_n": 11464.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C32",
+      "included": true
+    },
+    {
+      "pgi_code": "ea",
+      "discovery_phenotype": "Educational Attainment",
+      "discovery_dge_effective_n": 39325.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C12",
+      "included": true
+    },
+    {
+      "pgi_code": "eversmoker",
+      "discovery_phenotype": "Ever-smoker",
+      "discovery_dge_effective_n": 108487.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C6",
+      "included": true
+    },
+    {
+      "pgi_code": "health",
+      "discovery_phenotype": "Self-rated health",
+      "discovery_dge_effective_n": 22835.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C20",
+      "included": true
+    },
+    {
+      "pgi_code": "height",
+      "discovery_phenotype": "Height",
+      "discovery_dge_effective_n": 137752.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C3",
+      "included": true
+    },
+    {
+      "pgi_code": "hhincome",
+      "discovery_phenotype": "Household income",
+      "discovery_dge_effective_n": 18242.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C25",
+      "included": true
+    },
+    {
+      "pgi_code": "neuroticism",
+      "discovery_phenotype": "Neuroticism",
+      "discovery_dge_effective_n": 24747.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C18",
+      "included": true
+    },
+    {
+      "pgi_code": "swb",
+      "discovery_phenotype": "Subjective well-being",
+      "discovery_dge_effective_n": 14174.0,
+      "source_table": "Supplementary Table 4",
+      "source_cell": "C30",
+      "included": true
+    }
+  ],
+  "results_source": "mcs_v2_pgi_validation_long.csv",
+  "results_sha256": "761f32663cebca703b34754ff6f0274d453f60382f2662919a856fc1444aeae0",
+  "row_order": [
+    {
+      "pgi_code": "height",
+      "validation_code": "height",
+      "group": "Anthro."
+    },
+    {
+      "pgi_code": "bmi",
+      "validation_code": "bmi",
+      "group": "Anthro."
+    },
+    {
+      "pgi_code": "ea",
+      "validation_code": "cognition",
+      "group": "Cognition & Education"
+    },
+    {
+      "pgi_code": "ea",
+      "validation_code": "cogverb",
+      "group": "Cognition & Education"
+    },
+    {
+      "pgi_code": "ea",
+      "validation_code": "ea",
+      "group": "Cognition & Education"
+    },
+    {
+      "pgi_code": "cognition",
+      "validation_code": "cognition",
+      "group": "Cognition & Education"
+    },
+    {
+      "pgi_code": "hhincome",
+      "validation_code": "hhincome",
+      "group": "Socio- economic"
+    },
+    {
+      "pgi_code": "agemenarche",
+      "validation_code": "agemenarche",
+      "group": "Fertility & Sexual Dev."
+    },
+    {
+      "pgi_code": "health",
+      "validation_code": "health",
+      "group": "Health"
+    },
+    {
+      "pgi_code": "neuroticism",
+      "validation_code": "neuroticism",
+      "group": "Personality, Well-being & Skills"
+    },
+    {
+      "pgi_code": "swb",
+      "validation_code": "swb",
+      "group": "Personality, Well-being & Skills"
+    },
+    {
+      "pgi_code": "depsymp",
+      "validation_code": "depsymp",
+      "group": "Psychiatric"
+    },
+    {
+      "pgi_code": "adhd",
+      "validation_code": "adhd",
+      "group": "Psychiatric"
+    },
+    {
+      "pgi_code": "eversmoker",
+      "validation_code": "eversmoker",
+      "group": "Substance use"
+    },
+    {
+      "pgi_code": "dpw",
+      "validation_code": "dpw",
+      "group": "Substance use"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Additional dependencies declared by the pinned snipar setup.py.
+# Consult that revision's setup.py and pyproject.toml for compatible build versions.
+# Do not install this inventory as a substitute for validating the upstream build.
+bgen-reader
+pysnptools
+networkx
+pooch
+GitPython
+scikit-learn
+statsmodels
+numdifftools
+Cython

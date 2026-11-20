@@ -1,0 +1,77 @@
+{
+  "tests": 13,
+  "hypothesis": "DGE-weight ratio > population-weight ratio",
+  "eligible_pgis": [
+    "height",
+    "bmi",
+    "ea",
+    "cognition",
+    "hhincome",
+    "agemenarche",
+    "health",
+    "neuroticism",
+    "swb",
+    "depsymp",
+    "adhd",
+    "eversmoker",
+    "dpw"
+  ],
+  "nominal_significant": [
+    "ea"
+  ],
+  "bh_significant": [],
+  "inputs": [
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "278dde3167aa5efad105973c8005ec69c01f8bdba94474e16069d96b3a533936"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "83b9311adb725947910d0a1fb13cf6138d28db60cadb94989e993c4e6b373c61"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "c719b176f8b75bea1d15322ee8e866c131cdcfd7b36105f9fcd1c57975b363a5"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "f08d590217f44bfda766094d6f8e7301880a29aee317da725093cf9cf6a19e0d"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "a832eeb5a259a4b631d14d896bd74c7f9188dcd1afb8a652cc5b5b052f56f400"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "ab74274c000a28e9944025cf8477136bff918e7aa28cbb495f96d3472bb172de"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "13675cc04a914f68873ad928fbb98f836ddf54f7ef5272bc4ce93f7e24635153"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "ca6604a3c3d1fdc4cf08e5e37ab239ee0c6b02eec52a1507d544e54bc8b4969f"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "259e8537ea793b2fcb1b1f1c699b0dac08de838855d1c6ee3f7af51196c4c3f4"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "fcdf57503004f9dfa640251f2d801f7576757e9092884d95e1a2eacfe2d8385d"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "b098db64005eb50608b2755a3ea02c53c2e05d430f67318b308f5954ed62b990"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "8c5b49d98ef1cfcb4ab76e521a7d6141c7e6f08188253f26c1c5b12c6c351dab"
+    },
+    {
+      "basename": "ratio_comparison.comparison.tsv",
+      "sha256": "66b1361970d251954b3d55108c4721f5267c0917e7f5bcb8e76e913f1dcdf6e1"
+    }
+  ]
+}

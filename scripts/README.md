@@ -1,0 +1,14 @@
+# Manuscript analysis code
+
+Use `workflows/reproduce.py list` and `config/manuscript_targets.json` to find an analysis by its manuscript figure, table or narrative result.
+
+| Directory | Stage |
+| --- | --- |
+| `qc/`, `package/`, `ckb/` | Cohort QC, harmonization, effective sample sizes and meta-analysis |
+| `ldsc/`, `genomic_sem/` | Heritability, genetic correlations, annotations and between-effect comparisons |
+| `analysis/` | Coherent covariance, biological simulations, table assembly and narrative summaries |
+| `prscs/`, `fpgs/` | PGI input formatting, MCS validation and paired ratio inference |
+| `plots/`, `supplementary_note_plots/`, `howe_et_al/` | Submitted figures and reference comparisons |
+| `release/` | Metadata sanitization, prohibited-content audit and snapshot packaging |
+
+External paths come from `config/paths.*`, environment variables or explicit command-line arguments. Full analysis outputs belong in ignored `processed/`; promote only manuscript-relevant aggregate outputs to `results/manuscript/` after validation and a release audit. Legacy cohort scripts remain available, but the missing final cohort manifests must be recovered before claiming an exact cohort-to-publication rerun.

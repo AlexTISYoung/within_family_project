@@ -1,0 +1,10 @@
+# Direct dependencies found in retained manuscript analysis/plot/table code.
+# Unpinned inventory: not a tested lockfile or the recovered manuscript environment.
+numpy
+scipy
+pandas
+matplotlib
+openpyxl
+Pillow
+h5py
+numba

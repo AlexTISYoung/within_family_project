@@ -1,0 +1,65 @@
+category	phenotype	row_label	n_eff_direct	metric	estimate	standard_error	ci_low	ci_high	row_position	ci_truncated_left	ci_truncated_right
+Anthropometric	Height	Height	137752	direct_population	0.9971000000000002	0.0068	0.9837722449051278	1.0104277550948726	32	FALSE	FALSE
+Anthropometric	BMI	BMI	112330	direct_population	1.0117	0.0089	0.9942563205375936	1.0291436794624065	31	FALSE	FALSE
+Biomarkers	Non-HDL cholesterol	Non-HDL cholesterol	35827	direct_population	1.0053	0.0384	0.930037382993662	1.080562617006338	30	FALSE	FALSE
+Biomarkers	HDL cholesterol	HDL cholesterol	34971	direct_population	0.9957	0.0268	0.9431729652143266	1.0482270347856735	29	FALSE	FALSE
+Biomarkers	Blood pressure (systolic)	Blood pressure (systolic)	28339	direct_population	0.9892	0.0335	0.9235412065179082	1.0548587934820919	28	FALSE	FALSE
+Biomarkers	Blood pressure (diastolic)	Blood pressure (diastolic)	28079	direct_population	1.0031	0.035	0.9345012605410983	1.071698739458902	27	FALSE	FALSE
+Cognition and Education	Educational Attainment	Educational attainment	39325	direct_population	1.105	0.0522	1.0026898800070092	1.2073101199929908	26	FALSE	FALSE
+Cognition and Education	Cognitive performance	Cognitive performance	17419	direct_population	1.0992	0.0703	0.9614145318868341	1.2369854681131658	25	FALSE	FALSE
+Socioeconomic	Household income	Household income	18242	direct_population	0.8138999999999998	0.2983	0.2292427434117018	1.398557256588298	24	FALSE	FALSE
+Socioeconomic	Individual income	Individual income	14311	direct_population	1.1653	0.148	0.8752253302880721	1.4553746697119279	23	FALSE	FALSE
+Fertility and Sexual Development	Number of children	Number of children	70763	direct_population	0.9876	0.0815	0.8278629352599857	1.1473370647400145	22	FALSE	FALSE
+Fertility and Sexual Development	Age at first birth (women)	Age at first birth (women)	65601	direct_population	0.6347	0.0199	0.595696716707653	0.6737032832923471	21	FALSE	FALSE
+Fertility and Sexual Development	Age-at-menarche	Age at menarche	14122	direct_population	1.011	0.0532	0.9067299160224691	1.1152700839775307	20	FALSE	FALSE
+Health	Hypertension	Hypertension	60312	direct_population	0.9736	0.0338	0.9073532173225463	1.0398467826774538	19	FALSE	FALSE
+Health	Eczema	Eczema	43180	direct_population	NA	NA	NA	NA	18	FALSE	FALSE
+Health	Asthma	Asthma	42156	direct_population	1.0778	0.0353	1.0086132713457363	1.1469867286542639	17	FALSE	FALSE
+Health	Migraine	Migraine	37336	direct_population	1.0131	0.0335	0.9474412065179081	1.0787587934820917	16	FALSE	FALSE
+Health	FEV1	FEV1	24299	direct_population	1.0335	0.0743	0.8878746759486741	1.1791253240513262	15	FALSE	FALSE
+Health	Self-rated health	Self-rated health	22835	direct_population	0.9583	0.08509999999999998	0.7915070649156415	1.1250929350843586	14	FALSE	FALSE
+Health	Myopia	Myopia	21936	direct_population	0.8841	0.0482	0.7896297359451694	0.9785702640548306	13	FALSE	FALSE
+Health	Allergic rhinitis	Allergic rhinitis	20014	direct_population	NA	NA	NA	NA	12	FALSE	FALSE
+Health	COPD	COPD	15473	direct_population	0.9183	0.0684	0.7842384634574604	1.0523615365425396	11	FALSE	FALSE
+Personality, Well-Being and Skills	Neuroticism	Neuroticism	24747	direct_population	1.0791	0.0835	0.9154430072909054	1.2427569927090945	10	FALSE	FALSE
+Personality, Well-Being and Skills	Morning person	Morning person	18303	direct_population	NA	NA	NA	NA	9	FALSE	FALSE
+Personality, Well-Being and Skills	Subjective well-being	Subjective well-being	14174	direct_population	NA	NA	NA	NA	8	FALSE	FALSE
+Psychiatric	Depression	Depression	134642	direct_population	NA	NA	NA	NA	7	FALSE	FALSE
+Psychiatric	Depressive symptoms	Depressive symptoms	22412	direct_population	NA	NA	NA	NA	6	FALSE	FALSE
+Psychiatric	ADHD	ADHD	8723	direct_population	NA	NA	NA	NA	5	FALSE	FALSE
+Substance use	Ever-smoker	Ever-smoker	108487	direct_population	1.0293	0.02	0.990100720309199	1.0684992796908013	4	FALSE	FALSE
+Substance use	Alcohol use disorder	Alcohol use disorder	17422	direct_population	0.9138	0.0619	0.7924782293569707	1.0351217706430293	3	FALSE	FALSE
+Substance use	Drinks per week	Drinks per week	11464	direct_population	NA	NA	NA	NA	2	FALSE	FALSE
+Substance use	Cigarettes per day	Cigarettes per day	10699	direct_population	NA	NA	NA	NA	1	FALSE	FALSE
+Anthropometric	Height	Height	137752	direct_avg_ntc	0.6969	0.1259	0.4501405343464072	0.9436594656535927	32	FALSE	FALSE
+Anthropometric	BMI	BMI	112330	direct_avg_ntc	0.1408	0.1223	-0.09890359530924855	0.3805035953092486	31	FALSE	FALSE
+Biomarkers	Non-HDL cholesterol	Non-HDL cholesterol	35827	direct_avg_ntc	NA	NA	NA	NA	30	FALSE	FALSE
+Biomarkers	HDL cholesterol	HDL cholesterol	34971	direct_avg_ntc	-0.246	0.1518	-0.5435225328531801	0.05152253285318015	29	FALSE	FALSE
+Biomarkers	Blood pressure (systolic)	Blood pressure (systolic)	28339	direct_avg_ntc	-0.1132	0.2154	-0.5353762422699275	0.3089762422699276	28	FALSE	FALSE
+Biomarkers	Blood pressure (diastolic)	Blood pressure (diastolic)	28079	direct_avg_ntc	-0.0642	0.3157	-0.682960629919295	0.5545606299192949	27	FALSE	FALSE
+Cognition and Education	Educational Attainment	Educational attainment	39325	direct_avg_ntc	0.7121	0.267	0.18878961612780565	1.2354103838721944	26	FALSE	TRUE
+Cognition and Education	Cognitive performance	Cognitive performance	17419	direct_avg_ntc	NA	NA	NA	NA	25	FALSE	FALSE
+Socioeconomic	Household income	Household income	18242	direct_avg_ntc	0.1971	0.8375	-1.4443698370522948	1.838569837052295	24	TRUE	TRUE
+Socioeconomic	Individual income	Individual income	14311	direct_avg_ntc	NA	NA	NA	NA	23	FALSE	FALSE
+Fertility and Sexual Development	Number of children	Number of children	70763	direct_avg_ntc	-0.2399	0.3846	-0.9937021484541047	0.5139021484541046	22	FALSE	FALSE
+Fertility and Sexual Development	Age at first birth (women)	Age at first birth (women)	65601	direct_avg_ntc	-0.5602	0.0287	-0.6164509663562996	-0.5039490336437005	21	FALSE	FALSE
+Fertility and Sexual Development	Age-at-menarche	Age at menarche	14122	direct_avg_ntc	-0.0854	0.2731	-0.6206661641778887	0.4498661641778886	20	FALSE	FALSE
+Health	Hypertension	Hypertension	60312	direct_avg_ntc	-0.1254	0.2534	-0.6220548736824496	0.3712548736824496	19	FALSE	FALSE
+Health	Eczema	Eczema	43180	direct_avg_ntc	NA	NA	NA	NA	18	FALSE	FALSE
+Health	Asthma	Asthma	42156	direct_avg_ntc	NA	NA	NA	NA	17	FALSE	FALSE
+Health	Migraine	Migraine	37336	direct_avg_ntc	NA	NA	NA	NA	16	FALSE	FALSE
+Health	FEV1	FEV1	24299	direct_avg_ntc	NA	NA	NA	NA	15	FALSE	FALSE
+Health	Self-rated health	Self-rated health	22835	direct_avg_ntc	-0.023	0.3551	-0.7189832109101731	0.6729832109101731	14	FALSE	FALSE
+Health	Myopia	Myopia	21936	direct_avg_ntc	NA	NA	NA	NA	13	FALSE	FALSE
+Health	Allergic rhinitis	Allergic rhinitis	20014	direct_avg_ntc	NA	NA	NA	NA	12	FALSE	FALSE
+Health	COPD	COPD	15473	direct_avg_ntc	-0.2674	0.2944	-0.8444133970485919	0.30961339704859175	11	FALSE	FALSE
+Personality, Well-Being and Skills	Neuroticism	Neuroticism	24747	direct_avg_ntc	NA	NA	NA	NA	10	FALSE	FALSE
+Personality, Well-Being and Skills	Morning person	Morning person	18303	direct_avg_ntc	NA	NA	NA	NA	9	FALSE	FALSE
+Personality, Well-Being and Skills	Subjective well-being	Subjective well-being	14174	direct_avg_ntc	NA	NA	NA	NA	8	FALSE	FALSE
+Psychiatric	Depression	Depression	134642	direct_avg_ntc	NA	NA	NA	NA	7	FALSE	FALSE
+Psychiatric	Depressive symptoms	Depressive symptoms	22412	direct_avg_ntc	NA	NA	NA	NA	6	FALSE	FALSE
+Psychiatric	ADHD	ADHD	8723	direct_avg_ntc	NA	NA	NA	NA	5	FALSE	FALSE
+Substance use	Ever-smoker	Ever-smoker	108487	direct_avg_ntc	NA	NA	NA	NA	4	FALSE	FALSE
+Substance use	Alcohol use disorder	Alcohol use disorder	17422	direct_avg_ntc	-0.2971	0.2827	-0.851181818429473	0.25698181842947315	3	FALSE	FALSE
+Substance use	Drinks per week	Drinks per week	11464	direct_avg_ntc	0.002	0.7835999999999999	-1.5338277782855858	1.5378277782855858	2	TRUE	TRUE
+Substance use	Cigarettes per day	Cigarettes per day	10699	direct_avg_ntc	NA	NA	NA	NA	1	FALSE	FALSE

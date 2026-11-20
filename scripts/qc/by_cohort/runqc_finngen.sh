@@ -1,0 +1,17 @@
+#!/usr/bin/bash
+source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../../.." && pwd)/config/paths.sh"
+
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_bmi.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_height.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_eczema.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_asthma.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_adhd.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_eversmoker.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_hayfever.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_depression.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_migraine.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_aafb.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_aud.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_nchildren.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_copd.sh"
+"${WF_PROJECT_ROOT}/scripts/qc/runqc_hypertension.sh"

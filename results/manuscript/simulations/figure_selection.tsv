@@ -1,0 +1,44 @@
+id	included	figure_order	figure_group	figure_group_label	figure_label	mechanisms	omission_reason
+A1	True	1	A	A  Initial scenarios	DGE-only control	DGE only	
+A2	True	2	A	A  Initial scenarios	AM: r_AM = 0.50	AM	
+A3	True	3	A	A  Initial scenarios	"IGE: v_I = 0.25
+r_I = +0.50"	IGE	
+A4	True	4	A	A  Initial scenarios	"IGE: v_I = 0.25
+r_I = -0.50"	IGE	
+A5	True	5	A	A  Initial scenarios	PS: F_ST = 0.01; e0 = 0.30	PS	
+A6	True	6	A	A  Initial scenarios	"IGE + Asc.: v_I = 0.10
+r_I = 0"	IGE + Asc.	
+A7	True	7	A	A  Initial scenarios	SS: V_S = 0.25	SS	
+A8	True	8	A	A  Initial scenarios	Neutral control for strong SS	DGE only	
+B1	True	9	B	B  Assortative mating and stabilizing selection	Height: neutral control: h0² = 0.8	DGE only	
+B2	True	10	B	B  Assortative mating and stabilizing selection	AM: r_AM = 0.24; h0² = 0.8	AM	
+B3	True	11	B	B  Assortative mating and stabilizing selection	"SS: V_S = 30
+h0² = 0.8"	SS	
+B4	True	12	B	B  Assortative mating and stabilizing selection	"AM + SS: r_AM = 0.24; V_S = 30
+h0² = 0.8"	AM + SS	
+B5	True	13	B	B  Assortative mating and stabilizing selection	AM: r_AM = 0.35	AM	
+B6	True	14	B	B  Assortative mating and stabilizing selection	AM + SS: r_AM = 0.35; V_S = 60	AM + SS	
+B7	True	15	B	B  Assortative mating and stabilizing selection	"AM + SS + IGE: r_AM = 0.35; V_S = 60
+v_I = 0.10; r_I = +0.50"	AM + SS + IGE	
+B8	True	16	B	B  Assortative mating and stabilizing selection	"AM + SS + IGE: r_AM = 0.35; V_S = 60
+v_I = 0.25; r_I = 0"	AM + SS + IGE	
+B9	True	17	B	B  Assortative mating and stabilizing selection	"AM + SS + IGE + Asc.: r_AM = 0.35; V_S = 60
+v_I = 0.10; r_I = +0.50"	AM + SS + IGE + Asc.	
+B10	True	18	B	B  Assortative mating and stabilizing selection	"AM + SS + IGE: r_AM = 0.55; V_S = 60
+v_I = 0.10; r_I = +0.50"	AM + SS + IGE	
+B11	True	19	B	B  Assortative mating and stabilizing selection	"AM + SS: r_AM = 0.16; V_S = 60
+h0² = 0.6"	AM + SS	
+B12	True	20	B	B  Assortative mating and stabilizing selection	"SS + IGE: V_S = 20
+v_I = 0.25; r_I = 0"	SS + IGE	
+C1	True	21	C	C  Stratification pilot	DGE-only pilot control	DGE only	
+C2	True	22	C	C  Stratification pilot	PS: F_ST = 0.001; e0 = 0.20	PS	
+D1	True	23	D	D  Stratification selection and ascertainment	DGE-only control	DGE only	
+D2	True	24	D	D  Stratification selection and ascertainment	PS: F_ST = 0.001; e0 = 0.20	PS	
+D3	True	25	D	D  Stratification selection and ascertainment	SS: V_S = 30 V_P,0	SS	
+D4	True	26	D	D  Stratification selection and ascertainment	"PS + SS: F_ST = 0.001; e0 = 0.20
+V_S = 30 V_P,0"	PS + SS	
+D5	True	27	D	D  Stratification selection and ascertainment	Offspring phenotype > median	Asc.	
+D6	True	28	D	D  Stratification selection and ascertainment	PS + Asc.: F_ST = 0.001; e0 = 0.20	PS + Asc.	
+D7	True	29	D	D  Stratification selection and ascertainment	SS + Asc.: V_S = 30 V_P,0	SS + Asc.	
+D8	True	30	D	D  Stratification selection and ascertainment	"PS + SS + Asc.: F_ST = 0.001; e0 = 0.20
+V_S = 30 V_P,0"	PS + SS + Asc.	

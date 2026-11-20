@@ -1,0 +1,10 @@
+{
+  "generator": "scripts/analysis/simulate_paired_logistic_pgs_ratio.R",
+  "generator_sha256": "71f294430570f6c3a1c20244d99ee038c506cb8ce5a8413e05103e57999100b7",
+  "seed": 927,
+  "replicates": 100,
+  "valid": 98,
+  "two_sided_rejection_percent": 5.10204081632653,
+  "validation": "Reproduces Supplementary Note 6.5 reported98valid,94.90%coverage,5.10%rejection; two convergence failures retained in the failures table.",
+  "coverage_percent": 94.8979591836735
+}

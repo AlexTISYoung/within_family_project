@@ -1,0 +1,142 @@
+entity	category	identifier	scenario	label	y	metric	estimate	interval_se	se_type	full_dn_singular	n_boundary_replicates	n_replicates	undefined_by_model	ci_low	ci_high	axis_low	axis_high	estimate_off_scale	interval_clipped
+Simulation	Simulations	A1	direct_only	DGE-only control	0.5	r_direct_population	0.998891043615148	0.0009975892347362867	Monte Carlo SE	True	2	5.0	False	0.9969358046437	1.000846282586596	0.35	1.1	False	False
+Simulation	Simulations	A1	direct_only	DGE-only control	0.5	r_direct_avg_NTC	NA	NA	Monte Carlo SE	True	2	5.0	True	NA	NA	-1.1	1.1	False	False
+Simulation	Simulations	A1	direct_only	DGE-only control	0.5	sqrt_var_ratio_population_direct	1.0039436871769505	0.008359111156299979	Monte Carlo SE	True	2	5.0	False	0.9875601303678355	1.0203272439860653	0.5	2.1	False	False
+Simulation	Simulations	A2	assortative_mating	AM (r = 0.50)	1.5	r_direct_population	0.9936836917724634	0.0013041624537029214	Monte Carlo SE	False	0	5.0	False	0.9911275803332162	0.9962398032117106	0.35	1.1	False	False
+Simulation	Simulations	A2	assortative_mating	AM (r = 0.50)	1.5	r_direct_avg_NTC	0.9147720822333976	0.020191326655734858	Monte Carlo SE	False	0	5.0	False	0.8751978091880737	0.9543463552787215	-1.1	1.1	False	False
+Simulation	Simulations	A2	assortative_mating	AM (r = 0.50)	1.5	sqrt_var_ratio_population_direct	1.3608684779331344	0.015451155148179768	Monte Carlo SE	False	0	5.0	False	1.3305847703231615	1.3911521855431073	0.5	2.1	False	False
+Simulation	Simulations	A3	ige_positive	"Positive IGEs
+(r = +0.50)"	2.75	r_direct_population	0.9675234830953972	0.0025144896979182644	Monte Carlo SE	False	0	5.0	False	0.9625951738479803	0.972451792342814	0.35	1.1	False	False
+Simulation	Simulations	A3	ige_positive	"Positive IGEs
+(r = +0.50)"	2.75	r_direct_avg_NTC	0.5009469760669247	0.024200825211038737	Monte Carlo SE	False	0	5.0	False	0.4535142302571399	0.5483797218767096	-1.1	1.1	False	False
+Simulation	Simulations	A3	ige_positive	"Positive IGEs
+(r = +0.50)"	2.75	sqrt_var_ratio_population_direct	1.2165731094584398	0.0052528678084092255	Monte Carlo SE	False	0	5.0	False	1.2062776777384079	1.2268685411784717	0.5	2.1	False	False
+Simulation	Simulations	A4	ige_negative	"Negative IGEs
+(r = −0.50)"	4.25	r_direct_population	0.9362288934947652	0.003332328183024205	Monte Carlo SE	False	0	5.0	False	0.92969765027137	0.9427601367181605	0.35	1.1	False	False
+Simulation	Simulations	A4	ige_negative	"Negative IGEs
+(r = −0.50)"	4.25	r_direct_avg_NTC	-0.4987517506391781	0.026210856896770933	Monte Carlo SE	False	0	5.0	False	-0.5501240861607825	-0.4473794151175738	-1.1	1.1	False	False
+Simulation	Simulations	A4	ige_negative	"Negative IGEs
+(r = −0.50)"	4.25	sqrt_var_ratio_population_direct	0.8782823618416724	0.01048320973547128	Monte Carlo SE	False	0	5.0	False	0.857735648317769	0.8988290753655758	0.5	2.1	False	False
+Simulation	Simulations	A6	above_median_ascertainment	"Asc. + IGEs
+(r = 0)"	5.75	r_direct_avg_NTC	-0.2188297283091612	0.07112351846645823	Monte Carlo SE	False	0	5.0	False	-0.3582292629571888	-0.0794301936611336	-1.1	1.1	False	False
+Simulation	Simulations	A6	above_median_ascertainment	"Asc. + IGEs
+(r = 0)"	5.75	sqrt_var_ratio_population_direct	0.9801769652311612	0.025065925060063304	Monte Carlo SE	False	0	5.0	False	0.9310486548742571	1.0293052755880652	0.5	2.1	False	False
+Simulation	Simulations	A6	above_median_ascertainment	"Asc. + IGEs
+(r = 0)"	5.75	r_direct_population	0.9497291643780792	0.005194368486807091	Monte Carlo SE	False	0	5.0	False	0.9395483892215075	0.9599099395346509	0.35	1.1	False	False
+Simulation	Simulations	B3	height_selection	SS (h₀² = 0.8)	7.0	r_direct_population	0.9986469771759092	0.000436256298653649	Monte Carlo SE	True	1	5.0	False	0.9977919305425194	0.9995020238092991	0.35	1.1	False	False
+Simulation	Simulations	B3	height_selection	SS (h₀² = 0.8)	7.0	r_direct_avg_NTC	-0.497193029831951	0.14941177923836704	Monte Carlo SE	True	1	5.0	False	-0.7900347360051998	-0.20435132365870223	-1.1	1.1	False	False
+Simulation	Simulations	B3	height_selection	SS (h₀² = 0.8)	7.0	sqrt_var_ratio_population_direct	0.9767620665719696	0.006390142767773656	Monte Carlo SE	True	1	5.0	False	0.9642376168910641	0.9892865162528751	0.5	2.1	False	False
+Simulation	Simulations	C2	stratification	PS	8.0	r_direct_population	0.7476886698171277	0.008501674840742324	Monte Carlo SE	False	0	5.0	False	0.7310256933210024	0.7643516463132529	0.35	1.1	False	False
+Simulation	Simulations	C2	stratification	PS	8.0	r_direct_avg_NTC	-0.008695680873701097	0.013714570690118513	Monte Carlo SE	False	0	5.0	False	-0.035575745489762015	0.018184383742359825	-1.1	1.1	False	False
+Simulation	Simulations	C2	stratification	PS	8.0	sqrt_var_ratio_population_direct	1.3303216672301033	0.028050721916808862	Monte Carlo SE	False	0	5.0	False	1.2753432625328096	1.385300071927397	0.5	2.1	False	False
+Simulation	Simulations	D3	p0_s1_a0	SS (h₀² = 0.5)	9.0	r_direct_population	0.9977326357234212	0.00111725484449162	Monte Carlo SE	True	1	5.0	False	0.9955428564666647	0.9999224149801776	0.35	1.1	False	False
+Simulation	Simulations	D3	p0_s1_a0	SS (h₀² = 0.5)	9.0	r_direct_avg_NTC	-0.04395629972391624	0.2902976466623049	Monte Carlo SE	True	1	5.0	False	-0.612929231978768	0.5250166325309356	-1.1	1.1	False	False
+Simulation	Simulations	D3	p0_s1_a0	SS (h₀² = 0.5)	9.0	sqrt_var_ratio_population_direct	0.9839567362519132	0.008967803139399657	Monte Carlo SE	True	1	5.0	False	0.9663801650782446	1.0015333074255817	0.5	2.1	False	False
+Simulation	Simulations	D4	p1_s1_a0	PS + SS	10.0	r_direct_population	0.7670032880934944	0.013202781843288502	Monte Carlo SE	False	0	5.0	False	0.7411263111849096	0.7928802650020792	0.35	1.1	False	False
+Simulation	Simulations	D4	p1_s1_a0	PS + SS	10.0	r_direct_avg_NTC	-0.13977546140170538	0.01981931100860789	Monte Carlo SE	False	0	5.0	False	-0.17862059717697507	-0.1009303256264357	-1.1	1.1	False	False
+Simulation	Simulations	D4	p1_s1_a0	PS + SS	10.0	sqrt_var_ratio_population_direct	1.1705727080117645	0.0319445199625476	Monte Carlo SE	False	0	5.0	False	1.1079625993817503	1.2331828166417786	0.5	2.1	False	False
+Simulation	Simulations	D7	p0_s1_a1	SS + Asc.	11.0	r_direct_avg_NTC	-0.5397389223689759	0.12074076197202953	Monte Carlo SE	True	1	5.0	False	-0.7763864673000771	-0.3030913774378747	-1.1	1.1	False	False
+Simulation	Simulations	D7	p0_s1_a1	SS + Asc.	11.0	r_direct_population	0.9879794217479584	0.006006819005558588	Monte Carlo SE	True	1	5.0	False	0.9762062728354128	0.9997525706605039	0.35	1.1	False	False
+Simulation	Simulations	D7	p0_s1_a1	SS + Asc.	11.0	sqrt_var_ratio_population_direct	0.9404530342488101	0.012776344099752134	Monte Carlo SE	True	1	5.0	False	0.9154118599592052	0.965494208538415	0.5	2.1	False	False
+Phenotype	Anthropometric	height		Height	12.85	r_direct_population	0.9588529978867115	0.002969897514614854	Jackknife SE	False	0	NA	False	0.9530321057202914	0.9646738900531316	0.35	1.1	False	False
+Phenotype	Anthropometric	height		Height	12.85	r_direct_avg_NTC	0.3095173101660073	0.029187865217235903	Jackknife SE	False	0	NA	False	0.25231014555461556	0.36672447477739906	-1.1	1.1	False	False
+Phenotype	Anthropometric	height		Height	12.85	sqrt_var_ratio_population_direct	1.15414514125883	0.00847698571294419	Jackknife SE	False	0	NA	False	1.1375305545639987	1.1707597279536612	0.5	2.1	False	False
+Phenotype	Anthropometric	bmi		BMI	13.85	r_direct_population	0.9504255083898517	0.006451852363290643	Jackknife SE	False	0	NA	False	0.9377801101242325	0.963070906655471	0.35	1.1	False	False
+Phenotype	Anthropometric	bmi		BMI	13.85	r_direct_avg_NTC	-0.04094370507035538	0.04326731326368344	Jackknife SE	False	0	NA	False	-0.1257460807749871	0.04385867063427635	-1.1	1.1	False	False
+Phenotype	Anthropometric	bmi		BMI	13.85	sqrt_var_ratio_population_direct	1.0382407599381622	0.011631899306346635	Jackknife SE	False	0	NA	False	1.0154426562259264	1.061038863650398	0.5	2.1	False	False
+Phenotype	Biomarkers	nonhdl		Non-HDL chol.	15.5	r_direct_population	0.9810815330623894	0.0240469680925565	Jackknife SE	False	0	NA	False	0.9339503416635948	1.028212724461184	0.35	1.1	False	False
+Phenotype	Biomarkers	nonhdl		Non-HDL chol.	15.5	r_direct_avg_NTC	0.5065282811064029	0.40546778592001864	Jackknife SE	False	0	NA	False	-0.2881739761880304	1.3012305384008362	-1.1	1.1	False	True
+Phenotype	Biomarkers	nonhdl		Non-HDL chol.	15.5	sqrt_var_ratio_population_direct	1.1529361227268895	0.054379413573012556	Jackknife SE	False	0	NA	False	1.0463544306233763	1.2595178148304027	0.5	2.1	False	False
+Phenotype	Biomarkers	bpd		DBP	16.5	r_direct_population	0.9893452949123224	0.048942795884719364	Jackknife SE	False	0	NA	False	0.8934191776755772	1.0852714121490674	0.35	1.1	False	False
+Phenotype	Biomarkers	bpd		DBP	16.5	r_direct_avg_NTC	0.6397543517146373	1.2808687347520107	Jackknife SE	False	0	NA	False	-1.870702237322691	3.1502109407519656	-1.1	1.1	False	True
+Phenotype	Biomarkers	bpd		DBP	16.5	sqrt_var_ratio_population_direct	1.1518615409965758	0.0903700811961875	Jackknife SE	False	0	NA	False	0.974739436572088	1.3289836454210637	0.5	2.1	False	False
+Phenotype	Cognition and Education	ea		"Educational
+attainment"	18.4	r_direct_population	0.8881065346552068	0.033024370007026356	Jackknife SE	False	0	NA	False	0.8233799588293104	0.9528331104811033	0.35	1.1	False	False
+Phenotype	Cognition and Education	ea		"Educational
+attainment"	18.4	r_direct_avg_NTC	0.5396726401872409	0.12395049091720729	Jackknife SE	False	0	NA	False	0.2967341421234555	0.7826111382510264	-1.1	1.1	False	False
+Phenotype	Cognition and Education	ea		"Educational
+attainment"	18.4	sqrt_var_ratio_population_direct	1.6850279127998025	0.08267271216495478	Jackknife SE	False	0	NA	False	1.5229923744522447	1.8470634511473603	0.5	2.1	False	False
+Phenotype	Cognition and Education	cognition		"Cognitive
+performance"	19.9	r_direct_population	0.7811294023814987	0.033940365179733915	Jackknife SE	False	0	NA	False	0.7146075090070829	0.8476512957559146	0.35	1.1	False	False
+Phenotype	Cognition and Education	cognition		"Cognitive
+performance"	19.9	r_direct_avg_NTC	-0.24078166931148873	0.08676348933952004	Jackknife SE	False	0	NA	False	-0.41083498358997295	-0.07072835503300454	-1.1	1.1	False	False
+Phenotype	Cognition and Education	cognition		"Cognitive
+performance"	19.9	sqrt_var_ratio_population_direct	1.068349663380495	0.05356644800520236	Jackknife SE	False	0	NA	False	0.9633613545105609	1.1733379722504291	0.5	2.1	False	False
+Phenotype	Socioeconomic	hhincome		"Household
+income"	22.049999999999997	r_direct_population	0.973341435592238	0.27889610577502233	Jackknife SE	False	0	NA	False	0.42671511284472086	1.519967758339755	0.35	1.1	False	True
+Phenotype	Socioeconomic	hhincome		"Household
+income"	22.049999999999997	r_direct_avg_NTC	0.9296476711702221	0.7429532697343808	Jackknife SE	False	0	NA	False	-0.5265139797054365	2.3858093220458807	-1.1	1.1	False	True
+Phenotype	Socioeconomic	hhincome		"Household
+income"	22.049999999999997	sqrt_var_ratio_population_direct	2.533998409668869	0.9513365438057823	Jackknife SE	False	0	NA	False	0.6694130466327244	4.398583772705013	0.5	2.1	True	True
+Phenotype	Fertility and Sexual Development	nchildren		"Number of
+children"	24.199999999999996	r_direct_population	0.760243697381675	0.0514120102181839	Jackknife SE	False	0	NA	False	0.6594780089812293	0.8610093857821206	0.35	1.1	False	False
+Phenotype	Fertility and Sexual Development	nchildren		"Number of
+children"	24.199999999999996	r_direct_avg_NTC	-0.27912904033018243	0.13358047057991249	Jackknife SE	False	0	NA	False	-0.5409419517047231	-0.01731612895564172	-1.1	1.1	False	False
+Phenotype	Fertility and Sexual Development	nchildren		"Number of
+children"	24.199999999999996	sqrt_var_ratio_population_direct	1.05364954182314	0.09192122324063128	Jackknife SE	False	0	NA	False	0.8734872548566365	1.2338118287896434	0.5	2.1	False	False
+Phenotype	Fertility and Sexual Development	aafb		"Age at first
+birth (women)"	25.699999999999996	r_direct_population	0.7912058769876072	0.026918785760827103	Jackknife SE	False	0	NA	False	0.7384460263888365	0.843965727586378	0.35	1.1	False	False
+Phenotype	Fertility and Sexual Development	aafb		"Age at first
+birth (women)"	25.699999999999996	r_direct_avg_NTC	0.05572341895554033	0.09939743173819238	Jackknife SE	False	0	NA	False	-0.13909196740709523	0.2505388053181759	-1.1	1.1	False	False
+Phenotype	Fertility and Sexual Development	aafb		"Age at first
+birth (women)"	25.699999999999996	sqrt_var_ratio_population_direct	1.3208727554517452	0.0715553161009505	Jackknife SE	False	0	NA	False	1.1806269129915032	1.4611185979119872	0.5	2.1	False	False
+Phenotype	Fertility and Sexual Development	agemenarche		"Age at
+menarche"	27.199999999999996	r_direct_population	0.8806103910020718	0.023028214717375216	Jackknife SE	False	0	NA	False	0.8354759195277612	0.9257448624763824	0.35	1.1	False	False
+Phenotype	Fertility and Sexual Development	agemenarche		"Age at
+menarche"	27.199999999999996	r_direct_avg_NTC	-0.6744641479689236	0.04284620413450278	Jackknife SE	False	0	NA	False	-0.7584411649468003	-0.590487130991047	-1.1	1.1	False	False
+Phenotype	Fertility and Sexual Development	agemenarche		"Age at
+menarche"	27.199999999999996	sqrt_var_ratio_population_direct	0.7613379644652823	0.030268154346919044	Jackknife SE	False	0	NA	False	0.7020134720668215	0.8206624568637432	0.5	2.1	False	False
+Phenotype	Health	eczema		Eczema	29.099999999999994	r_direct_population	0.9173666217963593	0.03636695210836231	Jackknife SE	False	0	NA	False	0.8460887054364762	0.9886445381562424	0.35	1.1	False	False
+Phenotype	Health	eczema		Eczema	29.099999999999994	r_direct_avg_NTC	-0.35692531633044006	0.15348998755795806	Jackknife SE	False	0	NA	False	-0.6577601639315389	-0.05609046872934126	-1.1	1.1	False	False
+Phenotype	Health	eczema		Eczema	29.099999999999994	sqrt_var_ratio_population_direct	0.9350547933248994	0.06353349617728205	Jackknife SE	False	0	NA	False	0.8105314290055133	1.0595781576442853	0.5	2.1	False	False
+Phenotype	Health	asthma		Asthma	30.099999999999994	r_direct_population	0.973669467362414	0.031135133941879566	Jackknife SE	False	0	NA	False	0.9126457261824994	1.0346932085423286	0.35	1.1	False	False
+Phenotype	Health	asthma		Asthma	30.099999999999994	r_direct_avg_NTC	0.22045956204087735	0.3988989525001263	Jackknife SE	False	0	NA	False	-0.561368018330124	1.0022871424118787	-1.1	1.1	False	False
+Phenotype	Health	asthma		Asthma	30.099999999999994	sqrt_var_ratio_population_direct	1.084428355027742	0.05608802620062378	Jackknife SE	False	0	NA	False	0.9744978437105805	1.1943588663449036	0.5	2.1	False	False
+Phenotype	Health	migraine		Migraine	31.099999999999994	r_direct_population	0.9897883761437383	0.006233075549171259	Jackknife SE	False	0	NA	False	0.9775717725544454	1.0020049797330313	0.35	1.1	False	False
+Phenotype	Health	migraine		Migraine	31.099999999999994	r_direct_avg_NTC	-0.16642680190124534	0.27212068679700846	Jackknife SE	False	0	NA	False	-0.6997735474716862	0.36691994366919545	-1.1	1.1	False	False
+Phenotype	Health	migraine		Migraine	31.099999999999994	sqrt_var_ratio_population_direct	0.9863419741368039	0.03932133708498357	Jackknife SE	False	0	NA	False	0.9092735696262769	1.063410378647331	0.5	2.1	False	False
+Phenotype	Health	fev		FEV1	32.099999999999994	r_direct_population	0.925232211918949	0.038898649961067594	Jackknife SE	False	0	NA	False	0.8489922589480261	1.001472164889872	0.35	1.1	False	False
+Phenotype	Health	fev		FEV1	32.099999999999994	r_direct_avg_NTC	-0.30186455239639204	0.15747764362881167	Jackknife SE	False	0	NA	False	-0.6105150622790965	0.006785957486312333	-1.1	1.1	False	False
+Phenotype	Health	fev		FEV1	32.099999999999994	sqrt_var_ratio_population_direct	0.9566045245506947	0.05825356495088072	Jackknife SE	False	0	NA	False	0.8424296352759036	1.0707794138254858	0.5	2.1	False	False
+Phenotype	Health	nearsight		Myopia	33.099999999999994	r_direct_population	0.9183220718148185	0.020559906736102595	Jackknife SE	False	0	NA	False	0.878025395086555	0.958618748543082	0.35	1.1	False	False
+Phenotype	Health	nearsight		Myopia	33.099999999999994	r_direct_avg_NTC	-0.2691759347242003	0.09726758307175444	Jackknife SE	False	0	NA	False	-0.45981689440809687	-0.07853497504030377	-1.1	1.1	False	False
+Phenotype	Health	nearsight		Myopia	33.099999999999994	sqrt_var_ratio_population_direct	0.9718603753439905	0.036517940859381495	Jackknife SE	False	0	NA	False	0.900286526470039	1.043434224217942	0.5	2.1	False	False
+Phenotype	Health	hayfever		"Allergic
+rhinitis"	34.349999999999994	r_direct_population	0.8174478730207188	0.023259207534182338	Jackknife SE	False	0	NA	False	0.7718606639447787	0.8630350820966588	0.35	1.1	False	False
+Phenotype	Health	hayfever		"Allergic
+rhinitis"	34.349999999999994	r_direct_avg_NTC	-0.5958892651593574	0.04311182238538635	Jackknife SE	False	0	NA	False	-0.6803868843426023	-0.5113916459761124	-1.1	1.1	False	False
+Phenotype	Health	hayfever		"Allergic
+rhinitis"	34.349999999999994	sqrt_var_ratio_population_direct	0.803308528913987	0.031037062715356608	Jackknife SE	False	0	NA	False	0.742477003805977	0.8641400540219969	0.5	2.1	False	False
+Phenotype	Personality, Well-Being and Skills	neuroticism		Neuroticism	36.24999999999999	r_direct_population	0.7912827278600705	0.03731464939038158	Jackknife SE	False	0	NA	False	0.7181473589591831	0.8644180967609578	0.35	1.1	False	False
+Phenotype	Personality, Well-Being and Skills	neuroticism		Neuroticism	36.24999999999999	r_direct_avg_NTC	-0.4897621739788175	0.0801673875210027	Jackknife SE	False	0	NA	False	-0.6468873662546486	-0.3326369817029864	-1.1	1.1	False	False
+Phenotype	Personality, Well-Being and Skills	neuroticism		Neuroticism	36.24999999999999	sqrt_var_ratio_population_direct	0.8812413373512255	0.054855396624278324	Jackknife SE	False	0	NA	False	0.7737267356099798	0.9887559390924711	0.5	2.1	False	False
+Phenotype	Personality, Well-Being and Skills	morningperson		"Morning
+person"	37.49999999999999	r_direct_population	0.9487168078382331	0.10211729267358698	Jackknife SE	False	0	NA	False	0.7485705919992667	1.1488630236771995	0.35	1.1	False	True
+Phenotype	Personality, Well-Being and Skills	morningperson		"Morning
+person"	37.49999999999999	r_direct_avg_NTC	-0.27011629641009727	0.49147010417811116	Jackknife SE	False	0	NA	False	-1.2333800000773434	0.693147407257149	-1.1	1.1	False	True
+Phenotype	Personality, Well-Being and Skills	morningperson		"Morning
+person"	37.49999999999999	sqrt_var_ratio_population_direct	0.9639440095267975	0.14662931083457928	Jackknife SE	False	0	NA	False	0.6765558412130934	1.2513321778405015	0.5	2.1	False	False
+Phenotype	Personality, Well-Being and Skills	swb		"Subjective
+well-being"	38.99999999999999	r_direct_population	0.9961982620476536	0.030434551253971237	Jackknife SE	False	0	NA	False	0.9365476377042317	1.0558488863910755	0.35	1.1	False	False
+Phenotype	Personality, Well-Being and Skills	swb		"Subjective
+well-being"	38.99999999999999	r_direct_avg_NTC	0.9282026449197175	0.5030964551948751	Jackknife SE	False	0	NA	False	-0.0578482880120067	1.9142535778514418	-1.1	1.1	False	True
+Phenotype	Personality, Well-Being and Skills	swb		"Subjective
+well-being"	38.99999999999999	sqrt_var_ratio_population_direct	1.2839022009836625	0.37576717463090537	Jackknife SE	False	0	NA	False	0.5474120721347149	2.0203923298326103	0.5	2.1	False	False
+Phenotype	Psychiatric	depression		Depression	40.89999999999999	r_direct_population	0.8860174791059277	0.03096089011988302	Jackknife SE	False	0	NA	False	0.8253352495416549	0.9466997086702004	0.35	1.1	False	False
+Phenotype	Psychiatric	depression		Depression	40.89999999999999	r_direct_avg_NTC	0.07409777608121765	0.15752416367073158	Jackknife SE	False	0	NA	False	-0.23464391140820906	0.38283946357064436	-1.1	1.1	False	False
+Phenotype	Psychiatric	depression		Depression	40.89999999999999	sqrt_var_ratio_population_direct	1.1743054389633114	0.06438444312654258	Jackknife SE	False	0	NA	False	1.0481142492706206	1.3004966286560022	0.5	2.1	False	False
+Phenotype	Psychiatric	depsymp		"Depressive
+symptoms"	42.14999999999999	r_direct_population	0.7951391103391482	0.04563499238160729	Jackknife SE	False	0	NA	False	0.7056961688364382	0.8845820518418582	0.35	1.1	False	False
+Phenotype	Psychiatric	depsymp		"Depressive
+symptoms"	42.14999999999999	r_direct_avg_NTC	-0.4470291606119917	0.09042554858655583	Jackknife SE	False	0	NA	False	-0.624259979123918	-0.2697983421000655	-1.1	1.1	False	False
+Phenotype	Psychiatric	depsymp		"Depressive
+symptoms"	42.14999999999999	sqrt_var_ratio_population_direct	0.9105839678143038	0.058694431862894726	Jackknife SE	False	0	NA	False	0.79554499526999	1.0256229403586177	0.5	2.1	False	False
+Phenotype	Psychiatric	adhd		ADHD	43.39999999999999	r_direct_population	0.9998533577573064	0.004686942813580736	Jackknife SE	False	0	NA	False	0.9906671186450894	1.0090395968695236	0.35	1.1	False	False
+Phenotype	Psychiatric	adhd		ADHD	43.39999999999999	r_direct_avg_NTC	0.8995561948261876	2.2136461152903095	Jackknife SE	False	0	NA	False	-3.4391104656598195	5.238222855312195	-1.1	1.1	False	True
+Phenotype	Psychiatric	adhd		ADHD	43.39999999999999	sqrt_var_ratio_population_direct	1.0367138776958593	0.17980026959939419	Jackknife SE	False	0	NA	False	0.6843118248704547	1.389115930521264	0.5	2.1	False	False
+Phenotype	Substance use	eversmoker		Ever-smoker	45.04999999999999	r_direct_population	0.8319234083342567	0.013398370965457618	Jackknife SE	False	0	NA	False	0.8056630837904526	0.8581837328780608	0.35	1.1	False	False
+Phenotype	Substance use	eversmoker		Ever-smoker	45.04999999999999	r_direct_avg_NTC	-0.2583627828800767	0.03782862828366995	Jackknife SE	False	0	NA	False	-0.33250553190062304	-0.18422003385953034	-1.1	1.1	False	False
+Phenotype	Substance use	eversmoker		Ever-smoker	45.04999999999999	sqrt_var_ratio_population_direct	1.0200698830311252	0.01877428233306813	Jackknife SE	False	0	NA	False	0.983272965822725	1.0568668002395254	0.5	2.1	False	False
+Phenotype	Substance use	dpw		Drinks/week	46.04999999999999	r_direct_population	0.7146939020473023	0.11045929852172466	Jackknife SE	False	0	NA	False	0.4981976551871635	0.9311901489074411	0.35	1.1	False	False
+Phenotype	Substance use	dpw		Drinks/week	46.04999999999999	r_direct_avg_NTC	-0.5861476080251056	0.15517931165586393	Jackknife SE	False	0	NA	False	-0.8902934700163154	-0.28200174603389566	-1.1	1.1	False	False
+Phenotype	Substance use	dpw		Drinks/week	46.04999999999999	sqrt_var_ratio_population_direct	0.8191977653910147	0.1328559733576654	Jackknife SE	False	0	NA	False	0.5588048424789775	1.079590688303052	0.5	2.1	False	False

@@ -1,0 +1,14 @@
+pgi_code	discovery_phenotype	discovery_dge_effective_n	source_table	source_cell	included
+adhd	ADHD	8723.0	Supplementary Table 4	C34	True
+agemenarche	Age-at-menarche	14122.0	Supplementary Table 4	C31	True
+bmi	BMI	112330.0	Supplementary Table 4	C5	True
+cognition	Cognitive performance	17419.0	Supplementary Table 4	C27	True
+depsymp	Depressive symptoms	22412.0	Supplementary Table 4	C21	True
+dpw	Drinks per week	11464.0	Supplementary Table 4	C32	True
+ea	Educational Attainment	39325.0	Supplementary Table 4	C12	True
+eversmoker	Ever-smoker	108487.0	Supplementary Table 4	C6	True
+health	Self-rated health	22835.0	Supplementary Table 4	C20	True
+height	Height	137752.0	Supplementary Table 4	C3	True
+hhincome	Household income	18242.0	Supplementary Table 4	C25	True
+neuroticism	Neuroticism	24747.0	Supplementary Table 4	C18	True
+swb	Subjective well-being	14174.0	Supplementary Table 4	C30	True

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "discovery_sample": "eur_meta_excluding_mcs",
+  "discovery_provenance": "Replace with the manifest identifier and checksum for the submitted leave-MCS-out meta-analysis.",
+  "output_root": "../outputs/pgi",
+  "ld_reference": "/path/to/ldblk_ukbb_eur",
+  "tools": {
+    "analysis_python": ["/path/to/analysis-environment/bin/python"],
+    "prscs": ["/path/to/prscs-environment/bin/python", "/path/to/PRS-CS/PRSCS.py"],
+    "snipar_python": ["/path/to/snipar-environment/bin/python"]
+  },
+  "genotypes": {
+    "bed_prefix": "/path/to/mcs/genotypes/chr@.dose",
+    "imputed_parent_prefix": "/path/to/mcs/imputed_parents/chr@",
+    "snp_id_format": "chrpos"
+  },
+  "threads": 1,
+  "sumstats": {
+    "adhd": "/path/to/leave_mcs_out/adhd.sumstats.gz",
+    "agemenarche": "/path/to/leave_mcs_out/agemenarche.sumstats.gz",
+    "bmi": "/path/to/leave_mcs_out/bmi.sumstats.gz",
+    "cognition": "/path/to/leave_mcs_out/cognition.sumstats.gz",
+    "depsymp": "/path/to/leave_mcs_out/depsymp.sumstats.gz",
+    "dpw": "/path/to/leave_mcs_out/dpw.sumstats.gz",
+    "ea": "/path/to/leave_mcs_out/ea.sumstats.gz",
+    "eversmoker": "/path/to/leave_mcs_out/eversmoker.sumstats.gz",
+    "health": "/path/to/leave_mcs_out/health.sumstats.gz",
+    "height": "/path/to/leave_mcs_out/height.sumstats.gz",
+    "hhincome": "/path/to/leave_mcs_out/hhincome.sumstats.gz",
+    "neuroticism": "/path/to/leave_mcs_out/neuroticism.sumstats.gz",
+    "swb": "/path/to/leave_mcs_out/swb.sumstats.gz"
+  }
+}

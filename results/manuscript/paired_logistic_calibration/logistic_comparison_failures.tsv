@@ -1,0 +1,3 @@
+replicate	error
+17	2 1 failed all optimizer attempts: bobyqa: Optimizer/convergence checks: 0; Model failed to converge with max|grad| = 0.00589404 (tol = 0.002, component 1); Nelder_Mead: Optimizer/convergence checks: 0; Model failed to converge with max|grad| = 0.00589854 (tol = 0.002, component 1)
+79	2 2 failed all optimizer attempts: bobyqa: Optimizer/convergence checks: 0; Model failed to converge with max|grad| = 0.00627083 (tol = 0.002, component 1); Nelder_Mead: Optimizer/convergence checks: 0; unable to evaluate scaled gradient; Model failed to converge: degenerate  Hessian with 1 negative eigenvalues

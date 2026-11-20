@@ -1,0 +1,22 @@
+R version 4.2.2 (2022-10-31)
+Platform: aarch64-apple-darwin20 (64-bit)
+Running under: macOS 26.6.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.2-arm64/Resources/lib/libRblas.0.dylib
+LAPACK: /Library/Frameworks/R.framework/Versions/4.2-arm64/Resources/lib/libRlapack.dylib
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] lme4_1.1-32  Matrix_1.5-1
+
+loaded via a namespace (and not attached):
+ [1] minqa_1.2.5         MASS_7.3-58.1       compiler_4.2.2     
+ [4] Rcpp_1.1.0          splines_4.2.2       nlme_3.1-160       
+ [7] grid_4.2.2          nloptr_2.0.3        boot_1.3-28        
+[10] numDeriv_2016.8-1.1 lattice_0.20-45    

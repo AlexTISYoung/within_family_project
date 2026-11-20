@@ -1,0 +1,30 @@
+{
+  "description": "Aggregate snapshots validated against the submitted November 20 2026 tables. No variant-level data.",
+  "artifacts": [
+    {
+      "file": "covariance/empirical_results.tsv",
+      "sha256": "a5b767daaa64ce9d2252766eac715e48bdda8140b049dc1d3351f5ad86b6d1fe"
+    },
+    {
+      "file": "simulations/primary_results.tsv",
+      "sha256": "7d23e56b9ef64dae32b4783888dffd18e34331f60fa1ef940fc9d242c2292720"
+    },
+    {
+      "file": "simulations/figure_selection.tsv",
+      "sha256": "6ab12e951f019a4b76bcb04f5824f9c4a970a13674f6f863048650a65711d84d"
+    },
+    {
+      "file": "pgi/mcs_v2_pgi_validation_long.csv",
+      "sha256": "761f32663cebca703b34754ff6f0274d453f60382f2662919a856fc1444aeae0"
+    }
+  ],
+  "validation": {
+    "covariance": "Recollected converged 200-block deletion refits for32 eligible traits. All204 submitted S4 primary cells agree:180 numeric at rtol1e-11 and24 blank/undefined. Cannabis/extraversion retain metadata only; no below-threshold fit statistics are released.",
+    "simulations": "All 30 conditions, five replicates each; means and Monte Carlo standard errors match submitted S3 at rtol 1e-11. Boundary flags recollected from fitted covariance matrices.",
+    "pgi": "Compiled model results; every numeric or blank cell of rebuilt S11 agrees with submitted S11 at absolute tolerance 1e-12. Cannabis/extraversion remain label-only."
+  },
+  "limitations": [
+    "Original cohort manifests remain incomplete.",
+    "These snapshots support redraws and result checks; they do not establish full upstream input provenance."
+  ]
+}

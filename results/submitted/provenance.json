@@ -1,0 +1,10 @@
+{
+  "source_file": "Tan_supplementary_tables_revision_Nov_20_2026.xlsx",
+  "source_sha256": "97e839a65286361f0acf86af093d26583041d3621726555de5634e367f41f835",
+  "release_file": "Tan_supplementary_tables_revision_Nov_20_2026.xlsx",
+  "release_sha256": "aedaab6144f5d31a799cd7f1f0faa57946403eb88dc3d41a201412ca5357117b",
+  "modified_members": [
+    "xl/workbook.xml"
+  ],
+  "worksheet_and_style_members_unchanged": true
+}

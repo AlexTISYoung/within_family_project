@@ -1,0 +1,1080 @@
+{
+  "schema_version": 1,
+  "submission_date": "2026-11-20",
+  "purpose": "Map submitted outputs to retained code, input variants and verified aggregate reproduction. This does not assert a complete rerun from original cohort inputs.",
+  "release_policy": {
+    "retain": [
+      "Manuscript analysis code and necessary helpers",
+      "Relevant aggregate statistics, figures, intermediate results, simulation outputs and spreadsheets",
+      "Metadata and provenance needed to understand these outputs"
+    ],
+    "exclude": [
+      "GWAS summary-statistic files, including generated per-SNP simulation GWAS files",
+      "Analyses outside the submitted manuscript",
+      "NBER server-specific paths and operational launch/resume material"
+    ],
+    "external_workflow": {
+      "cross_mate": "https://github.com/rborder/FGWAS_meta_xAM"
+    }
+  },
+  "reference_sources": [
+    {
+      "id": "main",
+      "file_name": "Tan_Main_text_and_Methods_revised_Nov_20_2026_NOFIELDS.docx",
+      "sha256": "b7d8d631506edfe56c5fcbddd00b69c3aef4001f1f40f7a66ce5b2ad8511b7dc"
+    },
+    {
+      "id": "supplementary_figures",
+      "file_name": "Tan_Supplementary_Figures_revised_Nov_20_2026.docx",
+      "sha256": "4c8590f5b99c7f0e8b1b6f39b216da73e3c92710ffc133dcce86b18e83eaf0dd"
+    },
+    {
+      "id": "supplementary_note",
+      "file_name": "Tan_Supplementary_Note_revised_Nov_20_2026.docx",
+      "sha256": "47839e5b91421f32668b64fb15701fc3b234afc9e26b9f7530c03fc1ae0d250b"
+    },
+    {
+      "id": "supplementary_tables",
+      "file_name": "Tan_supplementary_tables_revision_Nov_20_2026.xlsx",
+      "sha256": "97e839a65286361f0acf86af093d26583041d3621726555de5634e367f41f835"
+    }
+  ],
+  "status_definitions": {
+    "candidate_code_identified": "Existing code identified; the full target has not been rerun and matched to the submitted artifact in this release audit.",
+    "partial_provenance": "Candidate code exists, but exact input or discovery provenance is incomplete.",
+    "partial_upstream": "Downstream code exists, but a complete upstream launcher/input chain is not established.",
+    "partial_assembly": "Components exist; final output assembly or source selection needs confirmation.",
+    "external_repository": "Intentionally reproduced in a separately maintained repository.",
+    "curated_metadata": "Metadata supplied by the manuscript, not a computed analysis.",
+    "documented_derivation": "Manuscript algebra and example documented; no empirical run required.",
+    "validated_from_submitted_aggregates": "Rendering, statistics or final assembly was checked using submitted/validated aggregate inputs; original cohort inputs and upstream provenance are still required for a complete empirical rerun."
+  },
+  "input_variants": {
+    "cohort_metadata": {
+      "requirements": [
+        "Final cohort/trait inclusion manifest",
+        "Ancestry, PC count, parental genotype availability, phased-imputation and unified-estimator flags"
+      ],
+      "availability": "Metadata and aggregate tables may be retained; final production manifests need recovery."
+    },
+    "cohort_qc": {
+      "requirements": [
+        "Cohort family-GWAS inputs with complete sampling covariances",
+        "HRC reference for EUR; 1000 Genomes EAS frequencies for CKB",
+        "INFO >= 0.99; MAF >= 0.01; stated HWE, call-rate, effective-N and sampling-correlation filters"
+      ],
+      "availability": "GWAS summary-statistic files are external inputs, excluded from Git."
+    },
+    "eur_main_meta": {
+      "requirements": [
+        "Submitted multivariate meta-analysis",
+        "FinnGen R12 unified estimates on HapMap3, R10 on other SNPs",
+        "Exclude overlapping FTC/Botnia when FinnGen contributes",
+        "Exclude Botnia EA and FinnGen ADHD",
+        "Retain separate DGE, average NTC, population and sampling-covariance fields"
+      ],
+      "availability": "Aggregate outputs may be retained; cohort manifests and GWAS files are required for a full rerun."
+    },
+    "eur_covariance_meta": {
+      "requirements": [
+        "Non-unified FinnGen and UKB inputs",
+        "Autosomal MAF >= 0.05, finite positive LD scores and complete nonsingular sampling covariances",
+        "Inverse-LD weighting; 200 refitted blocks",
+        "24 nonsingular eligible traits for tests; retain all 32 eligible traits in tables"
+      ],
+      "availability": "Preserve aggregate fits, covariance matrices, jackknife summaries and plots; exclude per-SNP GWAS files."
+    },
+    "eur_no_mcs": {
+      "requirements": [
+        "Meta-analysis explicitly excluding MCS",
+        "Both DGE and population PRS-CS weights",
+        "EUR UKB PRS-CS LD reference and matching SNP identities"
+      ],
+      "availability": "GWAS inputs external; weight provenance must identify leave-MCS-out discovery."
+    },
+    "external_bolt": {
+      "requirements": [
+        "Independent BOLT-LMM population estimates",
+        "UKB sample excludes third-degree-or-closer relatives of DGE sample",
+        "Zero sampling cross-covariance",
+        "Eight overlap traits for genome-wide comparison"
+      ],
+      "availability": "Per-SNP effects excluded; aggregate comparisons and provenance may be retained."
+    },
+    "gws_discovery": {
+      "requirements": [
+        "Height, BMI, EA and neuroticism discovery panels specified by manuscript",
+        "P < 5e-8; PLINK 1.9 r2 = 0.01; 1000 kb",
+        "Lead counts 2979, 689, 2780 and 75 respectively",
+        "External BOLT effects and non-unified UKB DGE analysis",
+        "Free mean, PSD covariance, no LD-score weights, leave-one-locus-out refits"
+      ],
+      "availability": "Document incomplete original discovery/clumping provenance; do not substitute another SNP set."
+    },
+    "ldsc_references": {
+      "requirements": [
+        "Ancestry-appropriate LD references",
+        "MAF >= 0.05 and effect-specific effective N >= 0.8 times median",
+        "Binary log-odds conversion, balanced case-control effective N and explicit liability prevalence",
+        "baseline-LD v2.2 or Cahoy annotations only where specified"
+      ],
+      "availability": "External references and GWAS files; aggregate LDSC/GenomicSEM outputs may be retained."
+    },
+    "ckb": {
+      "requirements": [
+        "15 CKB traits",
+        "EAS frequency reference",
+        "CKB-derived snipar LD scores",
+        "Sakaue reference GWAS for the four available traits"
+      ],
+      "availability": "CKB GWAS files external; submitted aggregate table may be retained."
+    },
+    "mechanism_simulations": {
+      "requirements": [
+        "30 conditions, five replicates each; fixed recorded seeds",
+        "5000 two-offspring families and 1000 unlinked causal SNPs",
+        "100 refitted SNP blocks",
+        "Ten selected Figure 1 scenarios: A1 A2 A3 A4 A6 B3 C2 D3 D4 D7",
+        "Preserve all controls and pilots in Supplementary Figure 4/Table 3"
+      ],
+      "availability": "Relevant aggregate and non-GWAS simulation outputs may be retained; regenerate GWAS summary files locally."
+    },
+    "mcs_validation": {
+      "requirements": [
+        "Authorized participant-level MCS phenotype, covariate, kinship and parental genotype/PGI inputs",
+        "Submitted validation mapping and preprocessing",
+        "Same sample for paired population/family models",
+        "Ever-smoker logistic family-intercept model; continuous mixed models otherwise",
+        "13 eligible PGIs; EA paired test uses GCSE outcome"
+      ],
+      "availability": "Participant-level inputs remain external; aggregate PGI estimates and tables may be retained."
+    },
+    "submission_workbook": {
+      "requirements": [
+        "Exact November 20 2026 submitted workbook, with sheet labels and final column layout"
+      ],
+      "availability": "Aggregate reference workbook may be retained; reference identity is recorded below."
+    },
+    "howe_reference": {
+      "requirements": [
+        "Howe supplementary heritability estimates for the 16 overlapping phenotypes",
+        "Identify whether current LDSC or GenomicSEM estimates are being compared"
+      ],
+      "availability": "Published aggregate reference; confirm estimator consistency."
+    },
+    "xam_external": {
+      "requirements": [
+        "Cross-mate identification, cross-phenotype correlations and Bayesian measurement-error models"
+      ],
+      "availability": "Handled by the separate FGWAS_meta_xAM repository; not a local implementation requirement."
+    }
+  },
+  "targets": [
+    {
+      "id": "figure_1",
+      "manuscript_location": "Figure 1",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/analysis/collect_empirical_results.py",
+        "scripts/analysis/run_snipar_coherent_empirical.py",
+        "scripts/analysis/run_coherent_simulations.py",
+        "scripts/analysis/run_joint_mechanism_simulations.py",
+        "scripts/analysis/run_stratification_only_pilot.py",
+        "scripts/analysis/run_structure_selection_ascertainment.py",
+        "scripts/analysis/compile_all_mechanism_simulations.py",
+        "scripts/analysis/build_selected_coherent_figure.py"
+      ],
+      "input_variants": [
+        "eur_covariance_meta",
+        "mechanism_simulations"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "Portable renderer consumes the collector/compiler aggregate tables. The displayed ten scenarios and figure layout are unchanged."
+      ],
+      "evidence": [
+        "Figure 1"
+      ],
+      "render_command": [
+        "python",
+        "scripts/analysis/build_selected_coherent_figure.py"
+      ],
+      "aggregate_inputs": [
+        "results/manuscript/covariance/empirical_results.tsv",
+        "results/manuscript/simulations/primary_results.tsv"
+      ],
+      "validation": "All displayed empirical and selected-simulation metrics match the retained figure data at rtol 1e-12; 24 eligible nonsingular traits and 10 five-replicate scenarios.",
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets figure_1",
+        "retained_output_directory": "results/manuscript/figures/figure_1",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "figure_2",
+      "manuscript_location": "Figure 2",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "gws_comparison/run_gws_coherent.py"
+      ],
+      "input_variants": [
+        "gws_discovery",
+        "external_bolt"
+      ],
+      "status": "partial_provenance",
+      "notes": [
+        "Existing selected-locus analysis is available; exact original discovery and clumping provenance is incomplete."
+      ],
+      "evidence": [
+        "Figure 2"
+      ]
+    },
+    {
+      "id": "figure_3",
+      "manuscript_location": "Figure 3",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/genomic_sem/single_trait_genomic_sem_local.R",
+        "scripts/genomic_sem/apply_liability_scale_h2.R",
+        "scripts/plots/make_h2_plot.R"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [],
+      "evidence": [
+        "Figure 3"
+      ],
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets figure_3",
+        "retained_output_directory": "results/manuscript/figures/figure_3",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "figure_4",
+      "manuscript_location": "Figure 4",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/genomic_sem/cross_trait_genomic_sem.R",
+        "scripts/plots/make_rg_plot.R"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "496 eligible phenotype pairs; main figure labels at FDR < 0.01, prose comparisons at FDR < 0.05."
+      ],
+      "evidence": [
+        "Figure 4"
+      ],
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets figure_4",
+        "retained_output_directory": "results/manuscript/figures/figure_4",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "figure_5",
+      "manuscript_location": "Figure 5",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "workflows/pgi.py",
+        "scripts/fpgs/run_mcs_direct_population_ratios.py",
+        "scripts/fpgs/run_mcs_paired_ratio_comparisons.py",
+        "scripts/fpgs/compile_mcs_v2_pgi_validation.py",
+        "scripts/plots/plot_mcs_v2_pgi_validation.py"
+      ],
+      "input_variants": [
+        "eur_no_mcs",
+        "mcs_validation"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "Portable weights/scoring launcher provided; external inputs and final discovery manifest still required for an empirical rerun."
+      ],
+      "evidence": [
+        "Figure 5"
+      ],
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets figure_5",
+        "retained_output_directory": "results/manuscript/figures/figure_5",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "table_1",
+      "manuscript_location": "Table 1",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/analysis/collect_empirical_results.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "eur_covariance_meta",
+        "ldsc_references"
+      ],
+      "status": "partial_assembly",
+      "notes": [
+        "Component statistics exist; one final Table 1 assembler matching the submitted layout is not established."
+      ],
+      "evidence": [
+        "Table 1"
+      ]
+    },
+    {
+      "id": "supplementary_figure_1",
+      "manuscript_location": "Supplementary Figure 1",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/howe_et_al/filter_bgen.sh",
+        "scripts/howe_et_al/get_plink_files.R",
+        "scripts/howe_et_al/compute_correlations.R"
+      ],
+      "input_variants": [
+        "cohort_qc"
+      ],
+      "status": "partial_upstream",
+      "notes": [
+        "Requires the UKB sibling sample and recorded per-INFO-bin SNP selection."
+      ],
+      "evidence": [
+        "Supplementary Figure 1"
+      ]
+    },
+    {
+      "id": "supplementary_figure_2",
+      "manuscript_location": "Supplementary Figure 2",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/package/qc/run_easyqc.py",
+        "scripts/package/tools/diagnostics.py"
+      ],
+      "input_variants": [
+        "cohort_qc"
+      ],
+      "status": "partial_assembly",
+      "notes": [
+        "QC contains sampling-correlation diagnostics; exact FTC/GS BMI two-panel assembly must be identified."
+      ],
+      "evidence": [
+        "Supplementary Figure 2"
+      ]
+    },
+    {
+      "id": "supplementary_figure_3",
+      "manuscript_location": "Supplementary Figure 3",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/plots/compare_inv_var_meta_v2_ea.R"
+      ],
+      "input_variants": [
+        "eur_main_meta"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "Requires matching univariate and multivariate EA estimates."
+      ],
+      "evidence": [
+        "Supplementary Figure 3"
+      ]
+    },
+    {
+      "id": "supplementary_figure_4",
+      "manuscript_location": "Supplementary Figure 4",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/analysis/run_coherent_simulations.py",
+        "scripts/analysis/run_joint_mechanism_simulations.py",
+        "scripts/analysis/run_stratification_only_pilot.py",
+        "scripts/analysis/run_structure_selection_ascertainment.py",
+        "scripts/analysis/compile_all_mechanism_simulations.py",
+        "scripts/plots/plot_all_mechanism_simulations.R"
+      ],
+      "input_variants": [
+        "mechanism_simulations"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [],
+      "evidence": [
+        "Supplementary Figure 4"
+      ],
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets supplementary_figure_4",
+        "retained_output_directory": "results/manuscript/figures/supplementary_figure_4",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "supplementary_figure_5",
+      "manuscript_location": "Supplementary Figure 5",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/plots/plot_ldsc_two_metric_correlations.R"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "LDSC DGE/population and DGE/average-NTC panels from the submitted workbook."
+      ],
+      "evidence": [
+        "Supplementary Figure 5"
+      ],
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets supplementary_figure_5",
+        "retained_output_directory": "results/manuscript/figures/supplementary_figure_5",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "supplementary_figure_6",
+      "manuscript_location": "Supplementary Figure 6",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/ldsc/run_baseline_ld_direct_h2.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [],
+      "evidence": [
+        "Supplementary Figure 6"
+      ]
+    },
+    {
+      "id": "supplementary_figure_7",
+      "manuscript_location": "Supplementary Figure 7",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/package/h2_meta/run_ea_v2_cohort_h2.py",
+        "scripts/plots/plot_ea_ldsc_h2_forest_v2.R"
+      ],
+      "input_variants": [
+        "cohort_qc",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "EA only, DGE and population panels; standard error < 0.25."
+      ],
+      "evidence": [
+        "Supplementary Figure 7"
+      ]
+    },
+    {
+      "id": "supplementary_figure_8",
+      "manuscript_location": "Supplementary Figure 8",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/genomic_sem/cross_trait_genomic_sem.R",
+        "scripts/plots/rg_qqplot.R"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [],
+      "evidence": [
+        "Supplementary Figure 8"
+      ],
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets supplementary_figure_8",
+        "retained_output_directory": "results/manuscript/figures/supplementary_figure_8",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "supplementary_figure_9",
+      "manuscript_location": "Supplementary Figure 9",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/genomic_sem/cross_trait_genomic_sem.R",
+        "scripts/plots/plot_aafb_bmi_cross_trait_rg_v2.R"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [],
+      "evidence": [
+        "Supplementary Figure 9"
+      ],
+      "aggregate_reproduction": {
+        "entrypoint": "workflows/reproduce.py redraw --targets supplementary_figure_9",
+        "retained_output_directory": "results/manuscript/figures/supplementary_figure_9",
+        "limitation": "Regenerated from validated aggregate inputs; this is not an upstream empirical rerun."
+      }
+    },
+    {
+      "id": "supplementary_figure_10",
+      "manuscript_location": "Supplementary Figure 10",
+      "output_type": "figure",
+      "candidate_entrypoints": [],
+      "input_variants": [
+        "xam_external"
+      ],
+      "status": "external_repository",
+      "notes": [
+        "Owned by the separate cross-mate repository."
+      ],
+      "evidence": [
+        "Supplementary Figure 10",
+        "Supplementary Note section 4",
+        "Code availability"
+      ]
+    },
+    {
+      "id": "supplementary_figure_11",
+      "manuscript_location": "Supplementary Figure 11",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/ldsc/stratified_ldsc/run_sldsc_v2.py",
+        "scripts/ldsc/stratified_ldsc/plot_sldsc_v2.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "EA: baseline annotations jointly; add one Cahoy annotation at a time."
+      ],
+      "evidence": [
+        "Supplementary Figure 11"
+      ]
+    },
+    {
+      "id": "supplementary_figure_12",
+      "manuscript_location": "Supplementary Figure 12",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/ldsc/stratified_ldsc/run_sldsc_v2.py",
+        "scripts/ldsc/stratified_ldsc/plot_sldsc_v2.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "height: baseline annotations jointly; add one Cahoy annotation at a time."
+      ],
+      "evidence": [
+        "Supplementary Figure 12"
+      ]
+    },
+    {
+      "id": "supplementary_table_1",
+      "manuscript_location": "Supplementary Table 1",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/analysis/build_supplementary_tables_1_2_v2_workbook.py"
+      ],
+      "input_variants": [
+        "cohort_metadata",
+        "cohort_qc",
+        "submission_workbook"
+      ],
+      "status": "partial_provenance",
+      "notes": [
+        "Builder requires metadata/template input; recover final cohort manifest."
+      ],
+      "evidence": [
+        "Supplementary Table 1"
+      ],
+      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete."
+    },
+    {
+      "id": "supplementary_table_2",
+      "manuscript_location": "Supplementary Table 2",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/analysis/extract_supplementary_table2_v2_stats.py",
+        "scripts/analysis/run_supplementary_table2_v2_reference_rg.py",
+        "scripts/analysis/build_supplementary_tables_1_2_v2_workbook.py"
+      ],
+      "input_variants": [
+        "cohort_qc",
+        "cohort_metadata",
+        "ldsc_references",
+        "submission_workbook"
+      ],
+      "status": "partial_provenance",
+      "notes": [],
+      "evidence": [
+        "Supplementary Table 2"
+      ],
+      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete."
+    },
+    {
+      "id": "supplementary_table_3",
+      "manuscript_location": "Supplementary Table 3",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/analysis/run_coherent_simulations.py",
+        "scripts/analysis/run_joint_mechanism_simulations.py",
+        "scripts/analysis/run_stratification_only_pilot.py",
+        "scripts/analysis/run_structure_selection_ascertainment.py",
+        "scripts/analysis/compile_all_mechanism_simulations.py"
+      ],
+      "input_variants": [
+        "mechanism_simulations"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "All 30 conditions, including neutral controls and stratification pilot."
+      ],
+      "evidence": [
+        "Supplementary Table 3"
+      ],
+      "validation": "All 30 conditions and primary metric means/MCSEs match the submitted Table S3 at rtol 1e-11; groups A=8, B=12, C=2, D=8."
+    },
+    {
+      "id": "supplementary_table_4",
+      "manuscript_location": "Supplementary Table 4",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/analysis/run_snipar_coherent_empirical.py",
+        "scripts/analysis/run_bolt_coherent.py",
+        "scripts/analysis/collect_empirical_results.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "eur_covariance_meta",
+        "external_bolt",
+        "ldsc_references"
+      ],
+      "status": "partial_assembly",
+      "notes": [
+        "Coherent portion is validated against all 204 submitted cells (180 numerical, 24 blank/undefined). Final sheet also combines sample sizes, LDSC, reference correlations and BOLT outputs; complete assembly remains distinct from covariance collection."
+      ],
+      "evidence": [
+        "Supplementary Table 4"
+      ]
+    },
+    {
+      "id": "supplementary_table_5",
+      "manuscript_location": "Supplementary Table 5",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "gws_comparison/run_gws_coherent.py"
+      ],
+      "input_variants": [
+        "gws_discovery",
+        "external_bolt"
+      ],
+      "status": "partial_provenance",
+      "notes": [],
+      "evidence": [
+        "Supplementary Table 5"
+      ]
+    },
+    {
+      "id": "supplementary_table_6",
+      "manuscript_location": "Supplementary Table 6",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/ckb/run_ldsc_ckb.sh",
+        "scripts/ckb/compile_ckb_results.py"
+      ],
+      "input_variants": [
+        "ckb",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [],
+      "evidence": [
+        "Supplementary Table 6"
+      ]
+    },
+    {
+      "id": "supplementary_table_7",
+      "manuscript_location": "Supplementary Table 7",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/genomic_sem/single_trait_genomic_sem_local.R",
+        "scripts/genomic_sem/apply_liability_scale_h2.R"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [],
+      "evidence": [
+        "Supplementary Table 7"
+      ]
+    },
+    {
+      "id": "supplementary_table_8",
+      "manuscript_location": "Supplementary Table 8",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/genomic_sem/cross_trait_genomic_sem.R",
+        "scripts/genomic_sem/format_cross_trait_results_xlsx.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "Full correlation matrix; distinguish from the effective-N-filtered pairwise test table."
+      ],
+      "evidence": [
+        "Supplementary Table 8"
+      ]
+    },
+    {
+      "id": "supplementary_table_9",
+      "manuscript_location": "Supplementary Table 9",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "scripts/genomic_sem/cross_trait_genomic_sem.R",
+        "scripts/genomic_sem/format_cross_trait_results_xlsx.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "Both traits effective N >= 5000; adjust P values within the submitted eligible pair set."
+      ],
+      "evidence": [
+        "Supplementary Table 9"
+      ]
+    },
+    {
+      "id": "supplementary_table_10",
+      "manuscript_location": "Supplementary Table 10",
+      "output_type": "metadata_table",
+      "candidate_entrypoints": [
+        "scripts/fpgs/prepare_mcs_phenotypes.R"
+      ],
+      "input_variants": [
+        "mcs_validation",
+        "submission_workbook"
+      ],
+      "status": "partial_assembly",
+      "notes": [
+        "Phenotype metadata are curated. Discovery-age restrictions are not the age of the MCS validation participants."
+      ],
+      "evidence": [
+        "Supplementary Table 10"
+      ]
+    },
+    {
+      "id": "supplementary_table_11",
+      "manuscript_location": "Supplementary Table 11",
+      "output_type": "table",
+      "candidate_entrypoints": [
+        "workflows/pgi.py",
+        "scripts/fpgs/run_mcs_direct_population_ratios.py",
+        "scripts/fpgs/run_mcs_paired_ratio_comparisons.py",
+        "scripts/fpgs/compile_mcs_v2_pgi_validation.py",
+        "scripts/fpgs/compile_mcs_pgs_ratio_comparisons.py"
+      ],
+      "input_variants": [
+        "eur_no_mcs",
+        "mcs_validation"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "Assembly preserves all 874 numerical and blank cells in the submitted S11 data area. There are 34 eligible PGI/outcome/weight rows and 13 paired comparisons; cannabis and extraversion retain labels with blank numerical cells.",
+        "Portable weights/scoring and regression launchers are provided; original external inputs and the final leave-MCS-out discovery manifest remain necessary for an upstream rerun."
+      ],
+      "evidence": [
+        "Supplementary Table 11"
+      ]
+    },
+    {
+      "id": "supplementary_table_12",
+      "manuscript_location": "Supplementary Table 12",
+      "output_type": "metadata_table",
+      "candidate_entrypoints": [],
+      "input_variants": [
+        "cohort_metadata",
+        "submission_workbook"
+      ],
+      "status": "curated_metadata",
+      "notes": [
+        "Reference GWAS bibliography is curated metadata; no numerical analysis required."
+      ],
+      "evidence": [
+        "Supplementary Table 12"
+      ]
+    },
+    {
+      "id": "supplementary_note_figure_1",
+      "manuscript_location": "Supplementary Note Figure 1",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/package/qc/run_easyqc.py"
+      ],
+      "input_variants": [
+        "cohort_qc"
+      ],
+      "status": "partial_assembly",
+      "notes": [
+        "UKB versus HRC allele-frequency diagnostic."
+      ],
+      "evidence": [
+        "Supplementary Note Figure 1"
+      ]
+    },
+    {
+      "id": "supplementary_note_figure_2",
+      "manuscript_location": "Supplementary Note Figure 2",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/supplementary_note_plots/cohort_sample_qc.sh",
+        "scripts/package/qc/run_easyqc.py"
+      ],
+      "input_variants": [
+        "cohort_qc"
+      ],
+      "status": "partial_assembly",
+      "notes": [
+        "Non-unified UKB EA, DGE and population QQ panels."
+      ],
+      "evidence": [
+        "Supplementary Note Figure 2"
+      ]
+    },
+    {
+      "id": "supplementary_note_figure_3",
+      "manuscript_location": "Supplementary Note Figure 3",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/supplementary_note_plots/supp_note_plots.R"
+      ],
+      "input_variants": [
+        "cohort_qc"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "Framingham BMI: DGE standard error versus allele frequency."
+      ],
+      "evidence": [
+        "Supplementary Note Figure 3"
+      ]
+    },
+    {
+      "id": "supplementary_note_figure_4",
+      "manuscript_location": "Supplementary Note Figure 4",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/supplementary_note_plots/supp_note_plots.R"
+      ],
+      "input_variants": [
+        "cohort_qc"
+      ],
+      "status": "candidate_code_identified",
+      "notes": [
+        "Framingham BMI: DGE effective sample size versus allele frequency."
+      ],
+      "evidence": [
+        "Supplementary Note Figure 4"
+      ]
+    },
+    {
+      "id": "supplementary_note_figure_5",
+      "manuscript_location": "Supplementary Note Figure 5",
+      "output_type": "figure",
+      "candidate_entrypoints": [
+        "scripts/plots/make_article_h2_comparison_plot.R"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "howe_reference"
+      ],
+      "status": "partial_assembly",
+      "notes": [
+        "Confirm the plotted current estimator against the submitted 16-trait comparison."
+      ],
+      "evidence": [
+        "Supplementary Note Figure 5"
+      ]
+    },
+    {
+      "id": "text_covariance_tests",
+      "manuscript_location": "Genome-wide covariance result paragraphs",
+      "output_type": "narrative_statistics",
+      "candidate_entrypoints": [
+        "scripts/analysis/collect_empirical_results.py"
+      ],
+      "input_variants": [
+        "eur_covariance_meta"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "One-sided correlation<1; two-sided NTC correlation and magnitude tests; three separate BH families."
+      ],
+      "evidence": [
+        "Main Results genome-wide relationships",
+        "Supplementary Note section 2.3"
+      ],
+      "validation": "Collector covariance estimates and uncertainty match all 204 coherent cells (180 numerical, 24 blank/undefined) in submitted Table S4 at rtol 1e-11; hypothesis directions and the three BH families are explicit."
+    },
+    {
+      "id": "text_gws_tests",
+      "manuscript_location": "GWS effect-magnitude and correlation result paragraphs",
+      "output_type": "narrative_statistics",
+      "candidate_entrypoints": [
+        "gws_comparison/run_gws_coherent.py"
+      ],
+      "input_variants": [
+        "gws_discovery",
+        "external_bolt"
+      ],
+      "status": "partial_provenance",
+      "notes": [],
+      "evidence": [
+        "GWS effect-magnitude and correlation result paragraphs"
+      ]
+    },
+    {
+      "id": "text_ldsc_intercepts",
+      "manuscript_location": "LDSC intercept analyses",
+      "output_type": "narrative_statistics",
+      "candidate_entrypoints": [
+        "scripts/analysis/summarize_ldsc_intercepts.py"
+      ],
+      "input_variants": [
+        "eur_main_meta",
+        "ldsc_references"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "One-sided intercept > 1 tests; separate BH families across 32 eligible phenotypes for DGE and population effects. Submitted aggregates reproduce 17 DGE and 29 population significant intercepts."
+      ],
+      "evidence": [
+        "Main Methods LDSC Intercept Analyses"
+      ]
+    },
+    {
+      "id": "text_medical_comparison",
+      "manuscript_location": "Medical non-behavioural versus other phenotypes",
+      "output_type": "narrative_statistics",
+      "candidate_entrypoints": [
+        "scripts/analysis/compare_medical_nonbehavioral_traits.R"
+      ],
+      "input_variants": [
+        "submission_workbook"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "Updated to the submitted S4/S7/S9 layouts and fixed 13-trait medical non-behavioural category. Uses existing full eligible-trait/pair BH families.",
+        "Verified stated group summaries: coherent correlation median .950 versus .881, significant 5/9 versus 11/15; heritability significant 1/13 versus 7/19; cross-trait differences 0/78 within medical, 16/247 mixed, 14/171 other."
+      ],
+      "evidence": [
+        "Main Discussion medical non-behavioural phenotypes"
+      ]
+    },
+    {
+      "id": "text_pgi_tests",
+      "manuscript_location": "PGI prediction and NTC significance paragraphs",
+      "output_type": "narrative_statistics",
+      "candidate_entrypoints": [
+        "scripts/fpgs/summarize_manuscript_pgi.py"
+      ],
+      "input_variants": [
+        "mcs_validation",
+        "eur_no_mcs"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "Separate BH families of 13 same-trait PGIs: positive predictive population coefficient (one-sided), DGE-PGI average NTC (two-sided), population-PGI average NTC (two-sided).",
+        "Submitted S11 reproduces 11 significant DGE-PGI predictions; five nominal DGE-PGI NTCs with height alone surviving BH; five population-PGI NTCs surviving BH."
+      ],
+      "evidence": [
+        "PGI prediction and NTC significance paragraphs"
+      ]
+    },
+    {
+      "id": "text_pgi_ratio_comparison",
+      "manuscript_location": "EA direct/population PGI ratio comparison",
+      "output_type": "narrative_statistics",
+      "candidate_entrypoints": [
+        "scripts/fpgs/run_mcs_paired_ratio_comparisons.py",
+        "scripts/fpgs/compile_mcs_pgs_ratio_comparisons.py",
+        "scripts/fpgs/compare_mcs_pgs_ratios.py",
+        "scripts/fpgs/compare_logistic_pgs_ratios.R",
+        "scripts/fpgs/summarize_manuscript_pgi.py"
+      ],
+      "input_variants": [
+        "mcs_validation",
+        "eur_no_mcs"
+      ],
+      "status": "validated_from_submitted_aggregates",
+      "notes": [
+        "Joint four-model covariance; signed one-sided alternative DGE-weight ratio > population-weight ratio; BH across 13 same-trait PGIs, with EA measured by GCSE.",
+        "Historical raw aggregates recompiled without refitting match all 65 difference/SE/z/P/BH values implied by submitted S11 at rtol 1e-11. EA is nominally significant (P approximately .0057), but no trait survives BH (EA q approximately .074)."
+      ],
+      "evidence": [
+        "Main PGI Results",
+        "Supplementary Note section 6"
+      ]
+    },
+    {
+      "id": "text_pgi_ratio_validation",
+      "manuscript_location": "PGI ratio simulation checks",
+      "output_type": "validation_summary",
+      "candidate_entrypoints": [
+        "scripts/analysis/simulate_pgs_direct_population_ratio.py",
+        "scripts/analysis/simulate_paired_pgs_ratio_comparison.py",
+        "scripts/analysis/simulate_logistic_pgs_direct_population_ratio.R",
+        "scripts/analysis/simulate_paired_logistic_pgs_ratio.R"
+      ],
+      "input_variants": [],
+      "status": "candidate_code_identified",
+      "notes": [
+        "Individual and paired linear/logistic calibration simulations in Note 6.5 are retained. Empirical comparisons are one-sided; paired null-calibration rejection is explicitly two-sided.",
+        "Recovered paired logistic harness preserves original seed 927 and initial 800-family numerical example before 100 simulations of 500 families. Numerical Jacobian, projected-family-influence, identical/swapped-score and CLI shared-sample guards pass. Full simulation outcome may depend on optimizer and dependency versions."
+      ],
+      "evidence": [
+        "Supplementary Note section 6.5"
+      ],
+      "validation": {
+        "paired_logistic_fresh_run": {
+          "seed": 927,
+          "requested_replicates": 100,
+          "valid_replicates": 98,
+          "coverage_95": 0.9489795918367347,
+          "two_sided_rejection_05": 0.05102040816326531,
+          "manuscript_match": "Note 6.5: 98 valid, 94.90% coverage, 5.10% rejection"
+        },
+        "implementation_checks": "Python paired-ratio and manuscript-summary tests pass; R numerical Jacobian, family-influence, identical/swapped-score and CLI sample/family guards pass.",
+        "limitation": "The release audit did not freshly rerun all individual-ratio and linear paired calibration simulations."
+      }
+    },
+    {
+      "id": "text_howe_estimand",
+      "manuscript_location": "Howe shrinkage estimand derivation",
+      "output_type": "derivation",
+      "candidate_entrypoints": [
+        "docs/manuscript_scope.md"
+      ],
+      "input_variants": [],
+      "status": "documented_derivation",
+      "notes": [
+        "Algebraic derivation and stated example documented in scope notes; no empirical or additional simulation target."
+      ],
+      "evidence": [
+        "Supplementary Note section 7.2"
+      ]
+    }
+  ]
+}

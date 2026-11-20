@@ -1,0 +1,2 @@
+sample_n	ratio_dge	ratio_population	ratio_dge_se	ratio_population_se	ratio_covariance	ratio_correlation	difference	se_difference	z	p	n_clusters	status	method
+1600	0.677254460936754	0.714294649766997	0.0694176338076007	0.066770508017022	0.00366108175549627	0.789868765729186	-0.0370401888302428	0.0442147612602942	-0.837733548128545	0.798909816315645	800	ok	Delta method; four-model stacked family-cluster sandwich of Laplace scores including random-intercept SD; G/(G-1) correction

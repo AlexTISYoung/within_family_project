@@ -1,0 +1,7 @@
+group	metric	n_testable	n_significant	median_estimate	median_absolute_departure
+Medical non-behavioural	dge_ntc_correlation	9	3	-0.16642680190124534	0.30186455239639204
+Medical non-behavioural	dge_population_correlation	9	5	0.9504255083898515	0.049574491610148486
+Medical non-behavioural	rms_population_dge	9	3	0.9863419741368039	0.06494520667510062
+Other	dge_ntc_correlation	15	8	-0.24078166931148876	0.44702916061199166
+Other	dge_population_correlation	15	11	0.8806103910020718	0.11938960899792816
+Other	rms_population_dge	15	5	1.05364954182314	0.15414514125882994

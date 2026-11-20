@@ -1,0 +1,76 @@
+{
+  "dge_prediction": {
+    "n_tests": 13,
+    "nominal_count": 11,
+    "bh_count": 11,
+    "nominal_significant": [
+      "height",
+      "bmi",
+      "ea",
+      "cognition",
+      "hhincome",
+      "agemenarche",
+      "health",
+      "neuroticism",
+      "adhd",
+      "eversmoker",
+      "dpw"
+    ],
+    "bh_significant": [
+      "height",
+      "bmi",
+      "ea",
+      "cognition",
+      "hhincome",
+      "agemenarche",
+      "health",
+      "neuroticism",
+      "adhd",
+      "eversmoker",
+      "dpw"
+    ]
+  },
+  "dge_ntc": {
+    "n_tests": 13,
+    "nominal_count": 5,
+    "bh_count": 1,
+    "nominal_significant": [
+      "height",
+      "ea",
+      "hhincome",
+      "depsymp",
+      "eversmoker"
+    ],
+    "bh_significant": [
+      "height"
+    ]
+  },
+  "population_ntc": {
+    "n_tests": 13,
+    "nominal_count": 5,
+    "bh_count": 5,
+    "nominal_significant": [
+      "height",
+      "ea",
+      "cognition",
+      "hhincome",
+      "health"
+    ],
+    "bh_significant": [
+      "height",
+      "ea",
+      "cognition",
+      "hhincome",
+      "health"
+    ]
+  },
+  "paired_ratio": {
+    "n_tests": 13,
+    "nominal_count": 1,
+    "bh_count": 0,
+    "nominal_significant": [
+      "ea"
+    ],
+    "bh_significant": []
+  }
+}

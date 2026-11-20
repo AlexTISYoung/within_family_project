@@ -1,0 +1,118 @@
+{
+  "scope": "Dependencies evidenced by retained source or manuscript; unspecified versions are intentionally null",
+  "external_tools": [
+    {
+      "name": "snipar",
+      "repository": "https://github.com/AlexTISYoung/snipar",
+      "commit": "0615057abaca1aa9d2882239fdf671079dc24576",
+      "checkout": "tools/snipar_latest",
+      "package_version": "0.0.23",
+      "evidence": "Local clean checkout and setup.py; exact remote commit availability not checked"
+    },
+    {
+      "name": "LDSC",
+      "manuscript_version": "1.0.0",
+      "commit": null,
+      "evidence": "Main Code availability"
+    },
+    {
+      "name": "PLINK",
+      "manuscript_version": "1.9",
+      "commit": null,
+      "evidence": "Main GWS Methods"
+    },
+    {
+      "name": "PRS-CS",
+      "manuscript_version": null,
+      "commit": null,
+      "evidence": "Main PGI Methods; original PRS-CS calls use automatic shrinkage and seed=1"
+    },
+    {
+      "name": "KING",
+      "manuscript_version": null,
+      "commit": null,
+      "evidence": "Main PGI Methods; sparse kinship for third-degree-or-closer relationships"
+    }
+  ],
+  "r_dependency_groups": [
+    {
+      "purpose": "GenomicSEM and heritability",
+      "packages": [
+        "GenomicSEM",
+        "data.table",
+        "dplyr",
+        "stringr",
+        "readxl",
+        "writexl",
+        "metafor"
+      ],
+      "declared_versions": {
+        "GenomicSEM": "0.0.5"
+      },
+      "source": [
+        "scripts/genomic_sem/cross_trait_genomic_sem.R",
+        "scripts/genomic_sem/single_trait_genomic_sem_local.R",
+        "scripts/package/h2_meta/metaanalyze_h2.r"
+      ]
+    },
+    {
+      "purpose": "Plotting and tables",
+      "packages": [
+        "ggplot2",
+        "ggrepel",
+        "RColorBrewer",
+        "readr",
+        "tidyr",
+        "magrittr",
+        "tidyverse",
+        "cowplot",
+        "scales",
+        "viridis",
+        "MASS",
+        "jsonlite"
+      ],
+      "source": [
+        "scripts/plots",
+        "gws_comparison",
+        "scripts/analysis"
+      ]
+    },
+    {
+      "purpose": "Logistic PGI models and calibration",
+      "packages": [
+        "lme4",
+        "numDeriv",
+        "Matrix"
+      ],
+      "source": [
+        "scripts/fpgs/logistic_direct_population_ratio.R",
+        "scripts/analysis/simulate_logistic_pgs_direct_population_ratio.R"
+      ]
+    },
+    {
+      "purpose": "QC and phenotype preprocessing",
+      "packages": [
+        "EasyQC",
+        "plinkFile",
+        "genio",
+        "purrr",
+        "haven",
+        "tibble",
+        "foreign",
+        "metamisc",
+        "optparse"
+      ],
+      "source": [
+        "scripts/package/qc/run_easyqc.py",
+        "scripts/howe_et_al/compute_correlations.R",
+        "scripts/fpgs/prepare_mcs_phenotypes.R"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Original complete Python and R lockfiles",
+    "Exact LDSC and PRS-CS source revisions",
+    "Reference-panel versions/checksums",
+    "Compiler and native-library configuration for snipar"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "complete": true,
+  "created_utc": "2026-11-20T14:21:18.254370+00:00",
+  "figure_phenotypes": 24,
+  "table_eligible_phenotypes": 32,
+  "singular_eligible_phenotypes": 8,
+  "selected_scenario_ids": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A6",
+    "B3",
+    "C2",
+    "D3",
+    "D4",
+    "D7"
+  ],
+  "metrics": [
+    "r_direct_population",
+    "r_direct_avg_NTC",
+    "sqrt_var_ratio_population_direct"
+  ],
+  "estimates_and_standard_errors_unchanged": true,
+  "no_analysis_refits": true,
+  "input_validation": "Fitted models are validated by the upstream collector and simulation compiler; this renderer validates table schema and selection.",
+  "empirical_source": {
+    "file_name": "empirical_results.tsv",
+    "sha256": "a5b767daaa64ce9d2252766eac715e48bdda8140b049dc1d3351f5ad86b6d1fe"
+  },
+  "simulation_source": {
+    "file_name": "primary_results.tsv",
+    "sha256": "7d23e56b9ef64dae32b4783888dffd18e34331f60fa1ef940fc9d242c2292720"
+  },
+  "generator": {
+    "file_name": "build_selected_coherent_figure.py",
+    "sha256": "61b92e2dd3868d2e7ce484c1ed8bd40e8d0591de827b783b00de7d700da8885c"
+  },
+  "figures": {
+    "pdf": {
+      "file_name": "coherent_selected_scenarios_phenotypes.pdf",
+      "sha256": "c970c1b47ae50fe234de241302a82147f9c241367408c69e614a738a1af90f45"
+    },
+    "png": {
+      "file_name": "coherent_selected_scenarios_phenotypes.png",
+      "sha256": "9a3919ce1b748bff81c58d63745827a85b4b7f16cf44e36be4956834a9b4679a"
+    },
+    "svg": {
+      "file_name": "coherent_selected_scenarios_phenotypes.svg",
+      "sha256": "2bad6b48c905490fc3ad91f0e6cd134b1ce591e3ae37e230227187179c1fb5aa"
+    }
+  },
+  "rms_axis_limits": [
+    0.5,
+    2.1
+  ],
+  "rms_limit_source": "95% intervals of the other 23 displayed phenotypes, rounded outward to 0.1",
+  "other_traits_interval_range": [
+    0.5474120721347149,
+    2.0203923298326103
+  ],
+  "off_scale_estimate": "Household income; label and arrow, no clamped point",
+  "figure_width_inches": 9.7,
+  "row_label_font_points": 7.6,
+  "minimum_row_label_gap_points": 4.924523961661207,
+  "maximum_row_label_width_points": 64.71,
+  "scenario_ids_in_display_labels": false
+}

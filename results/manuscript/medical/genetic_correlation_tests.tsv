@@ -1,0 +1,497 @@
+phenotype1	phenotype2	p	q_bh	medical_count	group	significant
+Age at first birth (women)	BMI	1.28141211468588e-27	6.35580408884197e-25	1	Mixed categories	TRUE
+BMI	Educational attainment	9.36048304373872e-11	2.3213997948472e-8	1	Mixed categories	TRUE
+Age at first birth (women)	Ever-smoker	1.83328008812337e-10	3.03102307903064e-8	0	Other with other	TRUE
+Age at first birth (women)	COPD	5.84452729209728e-10	7.21015012796609e-8	1	Mixed categories	TRUE
+Age at first birth (women)	Educational attainment	7.26829649996582e-10	7.21015012796609e-8	0	Other with other	TRUE
+Age at first birth (women)	Alcohol use disorder	4.27473196793369e-9	3.53377842682518e-7	0	Other with other	TRUE
+Age at first birth (women)	Height	1.38663519629488e-6	9.82530081946087e-5	0	Other with other	TRUE
+BMI	Individual income	4.48356266316861e-6	2.77980885116454e-4	1	Mixed categories	TRUE
+Age at first birth (women)	Cognitive performance	6.72925925378388e-6	3.70856954430756e-4	0	Other with other	TRUE
+Age at first birth (women)	Asthma	8.51432187707324e-6	4.22310365102833e-4	1	Mixed categories	TRUE
+BMI	Cognitive performance	9.48264080363486e-6	4.27580894418445e-4	1	Mixed categories	TRUE
+Age at first birth (women)	Hypertension	2.25946868946218e-5	8.93914546625081e-4	1	Mixed categories	TRUE
+Depressive symptoms	Height	2.34292119075122e-5	8.93914546625081e-4	0	Other with other	TRUE
+Cigarettes per day	Height	6.39164332062715e-5	0.00226446791930791	0	Other with other	TRUE
+Educational attainment	HDL cholesterol	8.63065417438371e-5	0.00285386964699621	1	Mixed categories	TRUE
+Cognitive performance	Ever-smoker	9.54710941188614e-5	0.0029596039176847	0	Other with other	TRUE
+Alcohol use disorder	Height	1.57406570679123e-4	0.00441866751224076	0	Other with other	TRUE
+Depression	Height	1.60354869395834e-4	0.00441866751224076	0	Other with other	TRUE
+Blood pressure (systolic)	Drinks per week	1.76195102612268e-4	0.00459961952082552	1	Mixed categories	TRUE
+Age at first birth (women)	Blood pressure (systolic)	2.27466897181888e-4	0.00564117905011082	1	Mixed categories	TRUE
+Age at first birth (women)	Individual income	2.50485821584393e-4	0.00569311019237925	0	Other with other	TRUE
+Age at first birth (women)	HDL cholesterol	2.52516984339402e-4	0.00569311019237925	1	Mixed categories	TRUE
+Asthma	Morning person	6.04141299718668e-4	0.0130284384634982	1	Mixed categories	TRUE
+Ever-smoker	Individual income	7.30477442674706e-4	0.0145607820825783	0	Other with other	TRUE
+Educational attainment	Self-rated health	7.33910387226727e-4	0.0145607820825783	0	Other with other	TRUE
+Blood pressure (diastolic)	Educational attainment	7.9369541852771e-4	0.0150330208140097	1	Mixed categories	TRUE
+Blood pressure (systolic)	Educational attainment	8.1832976205295e-4	0.0150330208140097	1	Mixed categories	TRUE
+Age at first birth (women)	Blood pressure (diastolic)	0.00142694712571092	0.025277349084022	1	Mixed categories	TRUE
+Educational attainment	Ever-smoker	0.00196876602319957	0.0336726878450685	0	Other with other	TRUE
+BMI	Drinks per week	0.00251418346548274	0.0415678332959813	1	Mixed categories	TRUE
+Blood pressure (systolic)	Cognitive performance	0.00472659418400371	0.0756255069440594	1	Mixed categories	FALSE
+Ever-smoker	Non-HDL cholesterol	0.00558917870586674	0.0866322699409345	1	Mixed categories	FALSE
+COPD	Morning person	0.00833596642708348	0.119323314009455	1	Mixed categories	FALSE
+Cognitive performance	HDL cholesterol	0.00833883619793794	0.119323314009455	1	Mixed categories	FALSE
+Hypertension	Neuroticism	0.00860181558180593	0.119323314009455	1	Mixed categories	FALSE
+Age at first birth (women)	Neuroticism	0.00866056311358947	0.119323314009455	0	Other with other	FALSE
+ADHD	Depressive symptoms	0.00949689563877099	0.127309736130552	0	Other with other	FALSE
+Educational attainment	Myopia	0.0102848339477063	0.134244148370061	1	Mixed categories	FALSE
+Allergic rhinitis	Morning person	0.0106360963446282	0.135269327870143	1	Mixed categories	FALSE
+Age at first birth (women)	Morning person	0.0110720670410127	0.137293631308558	0	Other with other	FALSE
+BMI	Household income	0.0117202497996017	0.139617307667606	1	Mixed categories	FALSE
+Cognitive performance	COPD	0.0118224333105634	0.139617307667606	1	Mixed categories	FALSE
+BMI	Neuroticism	0.0121584365809856	0.140246152189973	1	Mixed categories	FALSE
+Alcohol use disorder	BMI	0.0124902048705696	0.140798673086421	1	Mixed categories	FALSE
+Cognitive performance	Number of children	0.0130541976543127	0.141640145582187	0	Other with other	FALSE
+Blood pressure (diastolic)	Drinks per week	0.0131359812435093	0.141640145582187	1	Mixed categories	FALSE
+Household income	Individual income	0.0134565117821547	0.14200914561593	0	Other with other	FALSE
+Age at first birth (women)	Age at menarche	0.0144859043448831	0.149687678230459	0	Other with other	FALSE
+Asthma	Allergic rhinitis	0.0151488177355184	0.153343134628921	2	Medical with medical	FALSE
+Educational attainment	Household income	0.0172662850236924	0.169593899416054	0	Other with other	FALSE
+Age at first birth (women)	Drinks per week	0.0174380823996346	0.169593899416054	0	Other with other	FALSE
+Height	Individual income	0.017911431774934	0.170847503083986	0	Other with other	FALSE
+Educational attainment	Individual income	0.0183640039438645	0.171859357663336	0	Other with other	FALSE
+BMI	HDL cholesterol	0.0197199562327181	0.181131449841263	2	Medical with medical	FALSE
+Cognitive performance	Drinks per week	0.0213062863238636	0.189379108553043	0	Other with other	FALSE
+Self-rated health	Individual income	0.0215127276803817	0.189379108553043	0	Other with other	FALSE
+Height	Hypertension	0.0217633249748457	0.189379108553043	1	Mixed categories	FALSE
+Self-rated health	Height	0.0223483164850888	0.191116637527656	0	Other with other	FALSE
+Educational attainment	Hypertension	0.0236728483465813	0.199012419998378	1	Mixed categories	FALSE
+COPD	Self-rated health	0.0243679425096907	0.20144165808011	1	Mixed categories	FALSE
+Morning person	Myopia	0.0247764269100779	0.20146078274424	1	Mixed categories	FALSE
+Height	Household income	0.0252238734061075	0.20179098724886	0	Other with other	FALSE
+Age at first birth (women)	Myopia	0.0266815368333769	0.208851313087279	1	Mixed categories	FALSE
+Ever-smoker	Height	0.0274005047349	0.208851313087279	0	Other with other	FALSE
+Age at menarche	Depression	0.0274919281685672	0.208851313087279	0	Other with other	FALSE
+Age at first birth (women)	Eczema	0.028079869244017	0.208851313087279	1	Mixed categories	FALSE
+BMI	Height	0.0283897008496315	0.208851313087279	1	Mixed categories	FALSE
+Household income	Myopia	0.0286328413103528	0.208851313087279	1	Mixed categories	FALSE
+Height	Neuroticism	0.0295356218399676	0.212314035255419	0	Other with other	FALSE
+Blood pressure (systolic)	FEV1	0.0301239661083606	0.213449816996384	2	Medical with medical	FALSE
+Blood pressure (diastolic)	FEV1	0.0306048238751652	0.21380271326876	2	Medical with medical	FALSE
+Individual income	Myopia	0.0311607954782249	0.214663257738883	1	Mixed categories	FALSE
+Depressive symptoms	Neuroticism	0.0326402267020413	0.221774691016609	0	Other with other	FALSE
+Drinks per week	Hypertension	0.0365351590872399	0.244884309557716	1	Mixed categories	FALSE
+FEV1	Height	0.0415235649576703	0.274609176253393	1	Mixed categories	FALSE
+COPD	Household income	0.043317591828528	0.277935058027865	1	Mixed categories	FALSE
+Age at menarche	Allergic rhinitis	0.043350674175363	0.277935058027865	1	Mixed categories	FALSE
+Age at first birth (women)	Household income	0.0437075292866401	0.277935058027865	0	Other with other	FALSE
+COPD	Neuroticism	0.0445338316416816	0.278148556550712	1	Mixed categories	FALSE
+COPD	Drinks per week	0.0448626704114051	0.278148556550712	1	Mixed categories	FALSE
+Household income	Number of children	0.047059167905887	0.286092121318331	0	Other with other	FALSE
+Alcohol use disorder	Allergic rhinitis	0.0472974877985951	0.286092121318331	1	Mixed categories	FALSE
+Age at menarche	Neuroticism	0.0490386217846062	0.293050077170659	0	Other with other	FALSE
+Cognitive performance	Self-rated health	0.0504099853361313	0.297658961032394	0	Other with other	FALSE
+Neuroticism	Non-HDL cholesterol	0.0523121737512392	0.302769096718746	1	Mixed categories	FALSE
+Cognitive performance	Height	0.0524962546730083	0.302769096718746	0	Other with other	FALSE
+Asthma	Drinks per week	0.0532046451425309	0.303327632076958	1	Mixed categories	FALSE
+Alcohol use disorder	Non-HDL cholesterol	0.0570439401243241	0.321520389791645	1	Mixed categories	FALSE
+COPD	Height	0.0602724195988519	0.333053356628569	1	Mixed categories	FALSE
+Depression	Hypertension	0.0610576047388548	0.333053356628569	1	Mixed categories	FALSE
+Age at first birth (women)	Self-rated health	0.061104547284677	0.333053356628569	0	Other with other	FALSE
+Alcohol use disorder	Blood pressure (diastolic)	0.0641597505186129	0.345144059699366	1	Mixed categories	FALSE
+Alcohol use disorder	Eczema	0.0647145111936312	0.345144059699366	1	Mixed categories	FALSE
+Depressive symptoms	Individual income	0.0657075909353881	0.346712394722899	0	Other with other	FALSE
+Blood pressure (diastolic)	Subjective well-being	0.0676988591876089	0.353459306916358	1	Mixed categories	FALSE
+Educational attainment	Non-HDL cholesterol	0.0710877116255792	0.361999818980531	1	Mixed categories	FALSE
+Age at menarche	Cigarettes per day	0.0719830260166643	0.361999818980531	0	Other with other	FALSE
+ADHD	Self-rated health	0.0721808026286923	0.361999818980531	0	Other with other	FALSE
+Alcohol use disorder	Household income	0.0722539961271624	0.361999818980531	0	Other with other	FALSE
+COPD	Ever-smoker	0.0748285282367407	0.371149500054234	1	Mixed categories	FALSE
+Age at menarche	HDL cholesterol	0.0784797824735942	0.382043838848122	1	Mixed categories	FALSE
+Drinks per week	Individual income	0.078565466859896	0.382043838848122	0	Other with other	FALSE
+Age at menarche	Myopia	0.0801422772025072	0.385927859149938	1	Mixed categories	FALSE
+Asthma	Educational attainment	0.0830165775862913	0.395925216180774	1	Mixed categories	FALSE
+Depressive symptoms	Non-HDL cholesterol	0.0857269362315468	0.403103869178384	1	Mixed categories	FALSE
+Morning person	Non-HDL cholesterol	0.0863484827786947	0.403103869178384	1	Mixed categories	FALSE
+Asthma	Hypertension	0.0874471234361161	0.403103869178384	2	Medical with medical	FALSE
+Alcohol use disorder	FEV1	0.0877726166759385	0.403103869178384	1	Mixed categories	FALSE
+COPD	Non-HDL cholesterol	0.0942006365380503	0.421742965746986	2	Medical with medical	FALSE
+Self-rated health	Non-HDL cholesterol	0.096507604031525	0.421742965746986	1	Mixed categories	FALSE
+Age at first birth (women)	FEV1	0.0983136738473158	0.421742965746986	1	Mixed categories	FALSE
+Age at menarche	Blood pressure (systolic)	0.0990361794466432	0.421742965746986	1	Mixed categories	FALSE
+Allergic rhinitis	HDL cholesterol	0.0993808140158663	0.421742965746986	2	Medical with medical	FALSE
+Alcohol use disorder	Drinks per week	0.0993906180996508	0.421742965746986	0	Other with other	FALSE
+Cognitive performance	Cigarettes per day	0.0996441712993652	0.421742965746986	0	Other with other	FALSE
+Asthma	Self-rated health	0.100080334668925	0.421742965746986	1	Mixed categories	FALSE
+BMI	Self-rated health	0.100650212339697	0.421742965746986	1	Mixed categories	FALSE
+Age at menarche	Number of children	0.10123946286707	0.421742965746986	0	Other with other	FALSE
+FEV1	Non-HDL cholesterol	0.101398642303308	0.421742965746986	2	Medical with medical	FALSE
+Cigarettes per day	Morning person	0.102034588487174	0.421742965746986	0	Other with other	FALSE
+Cognitive performance	Eczema	0.102940791734041	0.421972171075077	1	Mixed categories	FALSE
+Ever-smoker	Household income	0.109676328191503	0.441043775655936	0	Other with other	FALSE
+Alcohol use disorder	Blood pressure (systolic)	0.109753232257312	0.441043775655936	1	Mixed categories	FALSE
+Ever-smoker	Allergic rhinitis	0.110260943913984	0.441043775655936	1	Mixed categories	FALSE
+Blood pressure (systolic)	Morning person	0.111638983064555	0.442983484800154	1	Mixed categories	FALSE
+Height	Morning person	0.113888728532926	0.448323883748661	0	Other with other	FALSE
+COPD	HDL cholesterol	0.117391474183767	0.45628315102504	2	Medical with medical	FALSE
+BMI	Myopia	0.117750490587107	0.45628315102504	2	Medical with medical	FALSE
+HDL cholesterol	Height	0.125287370887955	0.47370572900838	1	Mixed categories	FALSE
+Height	Number of children	0.125896359911972	0.47370572900838	0	Other with other	FALSE
+BMI	Blood pressure (systolic)	0.126002451659838	0.47370572900838	2	Medical with medical	FALSE
+Blood pressure (systolic)	Height	0.126066847236101	0.47370572900838	1	Mixed categories	FALSE
+Asthma	Height	0.129005398827862	0.480260616347091	1	Mixed categories	FALSE
+Ever-smoker	Number of children	0.129747827803448	0.480260616347091	0	Other with other	FALSE
+Ever-smoker	Self-rated health	0.131939961238365	0.484757190920215	0	Other with other	FALSE
+Age at first birth (women)	Allergic rhinitis	0.134156940385849	0.489018587858143	1	Mixed categories	FALSE
+Asthma	Myopia	0.135071666404366	0.489018587858143	2	Medical with medical	FALSE
+Individual income	Migraine	0.137027678184448	0.492505278112219	1	Mixed categories	FALSE
+Height	Myopia	0.13818745786501	0.493100569072266	1	Mixed categories	FALSE
+Hypertension	Individual income	0.139799395084636	0.49528928544271	1	Mixed categories	FALSE
+Blood pressure (systolic)	Myopia	0.141205746382231	0.496723760323309	2	Medical with medical	FALSE
+Alcohol use disorder	Number of children	0.145993036567477	0.509947508010342	0	Other with other	FALSE
+Cigarettes per day	Neuroticism	0.148169116155383	0.511530701759725	0	Other with other	FALSE
+Depression	Depressive symptoms	0.149364922717724	0.511530701759725	0	Other with other	FALSE
+Depressive symptoms	Eczema	0.150412600885158	0.511530701759725	1	Mixed categories	FALSE
+Depressive symptoms	Household income	0.150571537211532	0.511530701759725	0	Other with other	FALSE
+COPD	Cigarettes per day	0.153844878736039	0.517462385873205	1	Mixed categories	FALSE
+HDL cholesterol	Neuroticism	0.154404099010553	0.517462385873205	1	Mixed categories	FALSE
+Blood pressure (systolic)	Self-rated health	0.159845669539087	0.532103705311323	1	Mixed categories	FALSE
+Educational attainment	Height	0.161789425870363	0.534858612601184	0	Other with other	FALSE
+Age at menarche	Subjective well-being	0.162829940529796	0.534858612601184	0	Other with other	FALSE
+HDL cholesterol	Household income	0.166103083596539	0.541327613699119	1	Mixed categories	FALSE
+Blood pressure (diastolic)	Depressive symptoms	0.166982106645091	0.541327613699119	1	Mixed categories	FALSE
+ADHD	Individual income	0.175376657113739	0.564849493041653	0	Other with other	FALSE
+Cigarettes per day	Drinks per week	0.17819036377006	0.56899481423149	0	Other with other	FALSE
+Migraine	Neuroticism	0.178958046411517	0.56899481423149	1	Mixed categories	FALSE
+Cigarettes per day	Educational attainment	0.1825155461187	0.576609623406848	0	Other with other	FALSE
+Age at menarche	Individual income	0.187577733791778	0.588443739897078	0	Other with other	FALSE
+Cognitive performance	Educational attainment	0.188634182749265	0.588443739897078	0	Other with other	FALSE
+Blood pressure (diastolic)	Morning person	0.190006426166875	0.589019921117313	1	Mixed categories	FALSE
+COPD	Allergic rhinitis	0.191367442368712	0.589554356614169	2	Medical with medical	FALSE
+Alcohol use disorder	HDL cholesterol	0.194336032962435	0.595004150304739	1	Mixed categories	FALSE
+Age at menarche	COPD	0.198215617287044	0.60093643023447	1	Mixed categories	FALSE
+FEV1	Allergic rhinitis	0.198696722900107	0.60093643023447	2	Medical with medical	FALSE
+Alcohol use disorder	Morning person	0.200101634291002	0.601517640050527	0	Other with other	FALSE
+COPD	Depressive symptoms	0.201685276300689	0.602544548680356	1	Mixed categories	FALSE
+Age at menarche	Non-HDL cholesterol	0.203446728822892	0.602544548680356	1	Mixed categories	FALSE
+Depressive symptoms	Self-rated health	0.204379522667505	0.602544548680356	0	Other with other	FALSE
+Asthma	Non-HDL cholesterol	0.206841202809877	0.602544548680356	2	Medical with medical	FALSE
+ADHD	Household income	0.207689013529057	0.602544548680356	0	Other with other	FALSE
+Blood pressure (diastolic)	Migraine	0.207732092387784	0.602544548680356	2	Medical with medical	FALSE
+Drinks per week	FEV1	0.210084691413154	0.60582562174956	1	Mixed categories	FALSE
+Depression	Individual income	0.213844955761665	0.613104613050785	0	Other with other	FALSE
+COPD	Eczema	0.217538072596108	0.617600921887261	2	Medical with medical	FALSE
+Age at first birth (women)	Depression	0.219181992023459	0.617600921887261	0	Other with other	FALSE
+Self-rated health	Household income	0.220943668309714	0.617600921887261	0	Other with other	FALSE
+Age at menarche	Ever-smoker	0.222155297663036	0.617600921887261	0	Other with other	FALSE
+HDL cholesterol	Individual income	0.22415881709483	0.617600921887261	1	Mixed categories	FALSE
+ADHD	Blood pressure (systolic)	0.224363636408904	0.617600921887261	1	Mixed categories	FALSE
+BMI	Allergic rhinitis	0.226329692237979	0.617600921887261	2	Medical with medical	FALSE
+Blood pressure (diastolic)	Non-HDL cholesterol	0.227634191577309	0.617600921887261	2	Medical with medical	FALSE
+Self-rated health	Number of children	0.228206015545242	0.617600921887261	0	Other with other	FALSE
+Blood pressure (diastolic)	Cognitive performance	0.228909240462648	0.617600921887261	1	Mixed categories	FALSE
+Depressive symptoms	Allergic rhinitis	0.23183122561172	0.617600921887261	1	Mixed categories	FALSE
+Blood pressure (diastolic)	Individual income	0.231952619268967	0.617600921887261	1	Mixed categories	FALSE
+Cigarettes per day	Depressive symptoms	0.232125926679717	0.617600921887261	0	Other with other	FALSE
+Asthma	Individual income	0.232845508856689	0.617600921887261	1	Mixed categories	FALSE
+Eczema	HDL cholesterol	0.235899121110457	0.622153389670593	2	Medical with medical	FALSE
+Asthma	Alcohol use disorder	0.23758476717878	0.622153389670593	1	Mixed categories	FALSE
+Alcohol use disorder	Migraine	0.241206620548964	0.622153389670593	1	Mixed categories	FALSE
+HDL cholesterol	Morning person	0.241641035625685	0.622153389670593	1	Mixed categories	FALSE
+Number of children	Myopia	0.241664138370998	0.622153389670593	1	Mixed categories	FALSE
+Household income	Neuroticism	0.242087911706501	0.622153389670593	0	Other with other	FALSE
+Individual income	Non-HDL cholesterol	0.24563423377147	0.628013298714686	1	Mixed categories	FALSE
+Eczema	Morning person	0.247575424372171	0.629730310197932	1	Mixed categories	FALSE
+BMI	Number of children	0.248906310747378	0.629885357809691	1	Mixed categories	FALSE
+Age at first birth (women)	Cigarettes per day	0.251711443025104	0.632962302916732	0	Other with other	FALSE
+Cognitive performance	Morning person	0.254980796222998	0.632962302916732	0	Other with other	FALSE
+Drinks per week	Migraine	0.256548788184578	0.632962302916732	1	Mixed categories	FALSE
+COPD	Subjective well-being	0.257054687967333	0.632962302916732	1	Mixed categories	FALSE
+HDL cholesterol	Self-rated health	0.257646025581851	0.632962302916732	1	Mixed categories	FALSE
+Cigarettes per day	HDL cholesterol	0.25777900239754	0.632962302916732	1	Mixed categories	FALSE
+Eczema	Hypertension	0.26010528687364	0.635390194357454	2	Medical with medical	FALSE
+Alcohol use disorder	COPD	0.261329838001856	0.635390194357454	1	Mixed categories	FALSE
+Alcohol use disorder	Self-rated health	0.26409687170299	0.637028030987542	0	Other with other	FALSE
+ADHD	Subjective well-being	0.265805429763589	0.637028030987542	0	Other with other	FALSE
+Cigarettes per day	Ever-smoker	0.266843407475445	0.637028030987542	0	Other with other	FALSE
+Blood pressure (diastolic)	Myopia	0.267140787188324	0.637028030987542	2	Medical with medical	FALSE
+Asthma	Eczema	0.269280641070252	0.638564919501628	2	Medical with medical	FALSE
+Eczema	Non-HDL cholesterol	0.270360147369641	0.638564919501628	2	Medical with medical	FALSE
+Educational attainment	FEV1	0.273391237253488	0.639475049643268	1	Mixed categories	FALSE
+Ever-smoker	Hypertension	0.275637494065473	0.639475049643268	1	Mixed categories	FALSE
+Number of children	Neuroticism	0.276654817838845	0.639475049643268	0	Other with other	FALSE
+Depressive symptoms	Educational attainment	0.278704795979855	0.639475049643268	0	Other with other	FALSE
+Hypertension	Subjective well-being	0.278741397444351	0.639475049643268	1	Mixed categories	FALSE
+Blood pressure (systolic)	HDL cholesterol	0.279305585288452	0.639475049643268	2	Medical with medical	FALSE
+Morning person	Neuroticism	0.279912798495737	0.639475049643268	0	Other with other	FALSE
+BMI	Hypertension	0.28105959843192	0.639475049643268	2	Medical with medical	FALSE
+Depressive symptoms	Hypertension	0.283152136880242	0.641294337409133	1	Mixed categories	FALSE
+Age at first birth (women)	ADHD	0.289296741096392	0.65211197906039	0	Other with other	FALSE
+Allergic rhinitis	Number of children	0.292591916604322	0.65211197906039	1	Mixed categories	FALSE
+Drinks per week	Number of children	0.292911124052444	0.65211197906039	0	Other with other	FALSE
+ADHD	Non-HDL cholesterol	0.294768428173277	0.65211197906039	1	Mixed categories	FALSE
+Drinks per week	Ever-smoker	0.294988991190182	0.65211197906039	0	Other with other	FALSE
+Ever-smoker	Morning person	0.295816925985056	0.65211197906039	0	Other with other	FALSE
+Asthma	Cognitive performance	0.298242570900932	0.65455006711001	1	Mixed categories	FALSE
+Blood pressure (systolic)	Depressive symptoms	0.302491068011772	0.657854558046829	1	Mixed categories	FALSE
+Blood pressure (systolic)	Migraine	0.303122296157895	0.657854558046829	2	Medical with medical	FALSE
+Blood pressure (diastolic)	Neuroticism	0.304959889380846	0.657854558046829	1	Mixed categories	FALSE
+Eczema	Number of children	0.306623432357902	0.657854558046829	1	Mixed categories	FALSE
+Age at menarche	Eczema	0.307497220485624	0.657854558046829	1	Mixed categories	FALSE
+Alcohol use disorder	Hypertension	0.308396369082382	0.657854558046829	1	Mixed categories	FALSE
+Myopia	Non-HDL cholesterol	0.31039664163089	0.657854558046829	2	Medical with medical	FALSE
+FEV1	Self-rated health	0.311382711126259	0.657854558046829	1	Mixed categories	FALSE
+Age at first birth (women)	Non-HDL cholesterol	0.311685123268155	0.657854558046829	1	Mixed categories	FALSE
+Educational attainment	Neuroticism	0.318442441270785	0.669268859619955	0	Other with other	FALSE
+Depressive symptoms	Subjective well-being	0.325566526435658	0.679790318748907	0	Other with other	FALSE
+FEV1	HDL cholesterol	0.326189709399677	0.679790318748907	2	Medical with medical	FALSE
+Allergic rhinitis	Height	0.328211898575311	0.681142684909432	1	Mixed categories	FALSE
+Ever-smoker	Neuroticism	0.330529036758126	0.681779448872099	0	Other with other	FALSE
+Blood pressure (systolic)	Allergic rhinitis	0.331267837052774	0.681779448872099	2	Medical with medical	FALSE
+Alcohol use disorder	Myopia	0.333932406472336	0.684423444670573	1	Mixed categories	FALSE
+Household income	Hypertension	0.337609204566007	0.689111792035965	1	Mixed categories	FALSE
+Age at menarche	Depressive symptoms	0.346537260088195	0.695165641333245	0	Other with other	FALSE
+Drinks per week	Subjective well-being	0.346940425929671	0.695165641333245	0	Other with other	FALSE
+Blood pressure (diastolic)	Height	0.347702050955446	0.695165641333245	1	Mixed categories	FALSE
+ADHD	Morning person	0.348152346110684	0.695165641333245	0	Other with other	FALSE
+HDL cholesterol	Number of children	0.350031587375872	0.695165641333245	1	Mixed categories	FALSE
+Ever-smoker	Myopia	0.350163197206378	0.695165641333245	1	Mixed categories	FALSE
+Drinks per week	Household income	0.350385907930063	0.695165641333245	0	Other with other	FALSE
+Cognitive performance	Myopia	0.354224389946567	0.697295737550196	1	Mixed categories	FALSE
+Hypertension	Non-HDL cholesterol	0.354271221497277	0.697295737550196	2	Medical with medical	FALSE
+ADHD	Myopia	0.3646979228004	0.714980907940705	1	Mixed categories	FALSE
+Blood pressure (systolic)	Non-HDL cholesterol	0.36804732235348	0.716728457650856	2	Medical with medical	FALSE
+Hypertension	Morning person	0.368479348187436	0.716728457650856	1	Mixed categories	FALSE
+Number of children	Non-HDL cholesterol	0.372468780287441	0.718155330682219	1	Mixed categories	FALSE
+Alcohol use disorder	Depressive symptoms	0.372496764285064	0.718155330682219	0	Other with other	FALSE
+Allergic rhinitis	Household income	0.374800881792135	0.718155330682219	1	Mixed categories	FALSE
+HDL cholesterol	Subjective well-being	0.375004497271562	0.718155330682219	1	Mixed categories	FALSE
+ADHD	FEV1	0.380792746488394	0.726435393300936	1	Mixed categories	FALSE
+Allergic rhinitis	Myopia	0.382660217006829	0.726504232463965	2	Medical with medical	FALSE
+Depression	Self-rated health	0.383758284083788	0.726504232463965	0	Other with other	FALSE
+BMI	Cigarettes per day	0.390742553525994	0.736913713113662	1	Mixed categories	FALSE
+Asthma	Depressive symptoms	0.395738185898477	0.741478618859713	1	Mixed categories	FALSE
+Blood pressure (diastolic)	Household income	0.396152891124645	0.741478618859713	1	Mixed categories	FALSE
+Allergic rhinitis	Subjective well-being	0.400132040049481	0.743448414212175	1	Mixed categories	FALSE
+Blood pressure (systolic)	Household income	0.400203077811796	0.743448414212175	1	Mixed categories	FALSE
+Depression	Morning person	0.405957993619743	0.749673049474564	0	Other with other	FALSE
+Blood pressure (diastolic)	Hypertension	0.406576714331971	0.749673049474564	2	Medical with medical	FALSE
+Drinks per week	Self-rated health	0.4131656967857	0.759000687428545	0	Other with other	FALSE
+COPD	Number of children	0.415649539048002	0.759675436514442	1	Mixed categories	FALSE
+Cognitive performance	Subjective well-being	0.417821446933716	0.759675436514442	0	Other with other	FALSE
+Blood pressure (diastolic)	Allergic rhinitis	0.418127810823473	0.759675436514442	2	Medical with medical	FALSE
+BMI	FEV1	0.42839025988842	0.775480178484147	2	Medical with medical	FALSE
+BMI	Ever-smoker	0.434986689965916	0.7838272852265	1	Mixed categories	FALSE
+Asthma	COPD	0.436200989927054	0.7838272852265	2	Medical with medical	FALSE
+Eczema	Subjective well-being	0.437742254047864	0.7838272852265	1	Mixed categories	FALSE
+BMI	Depressive symptoms	0.441873833083655	0.788141319389502	1	Mixed categories	FALSE
+Cigarettes per day	Depression	0.443329492156595	0.788141319389502	0	Other with other	FALSE
+Ever-smoker	HDL cholesterol	0.445272724659483	0.788698392197888	1	Mixed categories	FALSE
+Eczema	Neuroticism	0.446823081063723	0.788698392197888	1	Mixed categories	FALSE
+Age at menarche	Self-rated health	0.449349287683286	0.790344846421666	0	Other with other	FALSE
+Depressive symptoms	Number of children	0.451128595300283	0.79067061225774	0	Other with other	FALSE
+Cigarettes per day	Number of children	0.453393584384743	0.791842316390255	0	Other with other	FALSE
+Height	Migraine	0.459378038173718	0.797813252531719	1	Mixed categories	FALSE
+FEV1	Neuroticism	0.460029415774338	0.797813252531719	1	Mixed categories	FALSE
+Individual income	Neuroticism	0.46572506936833	0.804876774936208	0	Other with other	FALSE
+ADHD	Height	0.468047800043891	0.805759557464995	0	Other with other	FALSE
+Depressive symptoms	Drinks per week	0.469889602709152	0.805759557464995	0	Other with other	FALSE
+Household income	Subjective well-being	0.472272643169572	0.805759557464995	0	Other with other	FALSE
+FEV1	Morning person	0.473945015360761	0.805759557464995	1	Mixed categories	FALSE
+Eczema	Height	0.47458600580968	0.805759557464995	1	Mixed categories	FALSE
+ADHD	Migraine	0.480581748664136	0.805759557464995	1	Mixed categories	FALSE
+Depression	Migraine	0.482140851896196	0.805759557464995	1	Mixed categories	FALSE
+Household income	Non-HDL cholesterol	0.484878041009877	0.805759557464995	1	Mixed categories	FALSE
+Age at menarche	Educational attainment	0.487421380727264	0.805759557464995	0	Other with other	FALSE
+Depressive symptoms	Migraine	0.488068559982578	0.805759557464995	1	Mixed categories	FALSE
+Drinks per week	Myopia	0.491846044070387	0.805759557464995	1	Mixed categories	FALSE
+Depression	Neuroticism	0.493807892353945	0.805759557464995	0	Other with other	FALSE
+FEV1	Individual income	0.495219441185375	0.805759557464995	1	Mixed categories	FALSE
+Ever-smoker	Subjective well-being	0.495981898738646	0.805759557464995	0	Other with other	FALSE
+ADHD	BMI	0.496392253393484	0.805759557464995	1	Mixed categories	FALSE
+Ever-smoker	Migraine	0.497183947298349	0.805759557464995	1	Mixed categories	FALSE
+Blood pressure (systolic)	Cigarettes per day	0.497445070955874	0.805759557464995	1	Mixed categories	FALSE
+Self-rated health	Hypertension	0.49744811367818	0.805759557464995	1	Mixed categories	FALSE
+ADHD	Depression	0.49821404517766	0.805759557464995	0	Other with other	FALSE
+Asthma	Ever-smoker	0.500386859577553	0.805759557464995	1	Mixed categories	FALSE
+Blood pressure (diastolic)	Depression	0.50050314113221706	0.805759557464995	1	Mixed categories	FALSE
+FEV1	Household income	0.501975208178797	0.805759557464995	1	Mixed categories	FALSE
+HDL cholesterol	Migraine	0.504308115304222	0.806607979988206	2	Medical with medical	FALSE
+Height	Non-HDL cholesterol	0.505756213258734	0.806607979988206	1	Mixed categories	FALSE
+ADHD	Cognitive performance	0.508692404650861	0.808690489444958	0	Other with other	FALSE
+Depression	Household income	0.513960225154647	0.809974954142745	0	Other with other	FALSE
+Educational attainment	Morning person	0.514984140240903	0.809974954142745	0	Other with other	FALSE
+ADHD	Drinks per week	0.515917939674393	0.809974954142745	0	Other with other	FALSE
+Cigarettes per day	Allergic rhinitis	0.51603243046191	0.809974954142745	1	Mixed categories	FALSE
+Ever-smoker	FEV1	0.520903209600921	0.812752618333288	1	Mixed categories	FALSE
+BMI	COPD	0.524253291673505	0.812752618333288	2	Medical with medical	FALSE
+Asthma	BMI	0.527763735064398	0.812752618333288	2	Medical with medical	FALSE
+Cigarettes per day	Self-rated health	0.528197062147557	0.812752618333288	0	Other with other	FALSE
+Cognitive performance	Neuroticism	0.52848119566386	0.812752618333288	0	Other with other	FALSE
+ADHD	Blood pressure (diastolic)	0.529021570401539	0.812752618333288	1	Mixed categories	FALSE
+Asthma	Depression	0.529449589416324	0.812752618333288	1	Mixed categories	FALSE
+Migraine	Non-HDL cholesterol	0.532730642251506	0.812752618333288	2	Medical with medical	FALSE
+FEV1	Subjective well-being	0.534002500820541	0.812752618333288	1	Mixed categories	FALSE
+Alcohol use disorder	Individual income	0.534188212856153	0.812752618333288	0	Other with other	FALSE
+Blood pressure (diastolic)	Eczema	0.535860191021604	0.812803225525124	2	Medical with medical	FALSE
+Eczema	Allergic rhinitis	0.543585967232701	0.822008048010426	2	Medical with medical	FALSE
+Depressive symptoms	FEV1	0.548899671200851	0.82752047694718	1	Mixed categories	FALSE
+Individual income	Morning person	0.558239107137121	0.839050294363673	0	Other with other	FALSE
+Educational attainment	Allergic rhinitis	0.561834170176284	0.841902563164462	1	Mixed categories	FALSE
+Cigarettes per day	Eczema	0.566319872599933	0.84606824340231	1	Mixed categories	FALSE
+Blood pressure (diastolic)	Ever-smoker	0.568217301853984	0.846353698857586	1	Mixed categories	FALSE
+ADHD	COPD	0.573143852622034	0.851135781139308	1	Mixed categories	FALSE
+Depression	Eczema	0.57664062244957	0.851957141927342	1	Mixed categories	FALSE
+Cigarettes per day	Non-HDL cholesterol	0.577531568872487	0.851957141927342	1	Mixed categories	FALSE
+Cognitive performance	Migraine	0.57884991296273	0.851957141927342	1	Mixed categories	FALSE
+Depressive symptoms	Morning person	0.587126649701513	0.861582302520563	0	Other with other	FALSE
+Allergic rhinitis	Self-rated health	0.590319862944283	0.862665723376369	1	Mixed categories	FALSE
+Individual income	Subjective well-being	0.591343439411221	0.862665723376369	0	Other with other	FALSE
+BMI	Depression	0.59672135720173	0.867958337747971	1	Mixed categories	FALSE
+Age at first birth (women)	Migraine	0.601223438235526	0.871949781768482	1	Mixed categories	FALSE
+Age at menarche	Height	0.606313541976282	0.876768270612933	0	Other with other	FALSE
+Blood pressure (systolic)	Eczema	0.616952120024353	0.883788362145377	2	Medical with medical	FALSE
+Self-rated health	Morning person	0.617522028890064	0.883788362145377	0	Other with other	FALSE
+Age at menarche	Morning person	0.617881603717417	0.883788362145377	0	Other with other	FALSE
+BMI	Non-HDL cholesterol	0.621474048510323	0.883788362145377	2	Medical with medical	FALSE
+Eczema	Myopia	0.622042106345521	0.883788362145377	2	Medical with medical	FALSE
+Cognitive performance	Non-HDL cholesterol	0.622882310571131	0.883788362145377	1	Mixed categories	FALSE
+Alcohol use disorder	Subjective well-being	0.62411470222928	0.883788362145377	0	Other with other	FALSE
+Blood pressure (systolic)	COPD	0.625917871093428	0.883788362145377	2	Medical with medical	FALSE
+Non-HDL cholesterol	Subjective well-being	0.627204644103171	0.883788362145377	1	Mixed categories	FALSE
+Age at menarche	Asthma	0.631074496052885	0.886722238079974	1	Mixed categories	FALSE
+Blood pressure (systolic)	Depression	0.636854721033902	0.888891029328689	1	Mixed categories	FALSE
+Age at menarche	BMI	0.637014481716229	0.888891029328689	1	Mixed categories	FALSE
+Depression	Educational attainment	0.640399253192011	0.888891029328689	0	Other with other	FALSE
+Blood pressure (diastolic)	COPD	0.644513640346513	0.888891029328689	2	Medical with medical	FALSE
+BMI	Migraine	0.644743645246132	0.888891029328689	2	Medical with medical	FALSE
+Asthma	Blood pressure (diastolic)	0.644746855040347	0.888891029328689	2	Medical with medical	FALSE
+COPD	Educational attainment	0.645162843867597	0.888891029328689	1	Mixed categories	FALSE
+Depression	Allergic rhinitis	0.648521037774165	0.889760812938102	1	Mixed categories	FALSE
+Blood pressure (systolic)	Hypertension	0.650822607348204	0.889760812938102	2	Medical with medical	FALSE
+HDL cholesterol	Myopia	0.65268146721485	0.889760812938102	2	Medical with medical	FALSE
+ADHD	Ever-smoker	0.665455181267643	0.889760812938102	0	Other with other	FALSE
+Morning person	Number of children	0.668918372813073	0.889760812938102	0	Other with other	FALSE
+Blood pressure (systolic)	Neuroticism	0.670436809208488	0.889760812938102	1	Mixed categories	FALSE
+Cognitive performance	Hypertension	0.672086857327308	0.889760812938102	1	Mixed categories	FALSE
+Depressive symptoms	Ever-smoker	0.672514130432058	0.889760812938102	0	Other with other	FALSE
+Eczema	FEV1	0.674910156625903	0.889760812938102	2	Medical with medical	FALSE
+Age at first birth (women)	Depressive symptoms	0.675891539584989	0.889760812938102	0	Other with other	FALSE
+Cognitive performance	Allergic rhinitis	0.678283219676661	0.889760812938102	1	Mixed categories	FALSE
+Eczema	Individual income	0.679247772944342	0.889760812938102	1	Mixed categories	FALSE
+Educational attainment	Number of children	0.684341587185045	0.889760812938102	0	Other with other	FALSE
+ADHD	Age at menarche	0.684465508330314	0.889760812938102	0	Other with other	FALSE
+Eczema	Household income	0.686730579999601	0.889760812938102	1	Mixed categories	FALSE
+Alcohol use disorder	Depression	0.689335712908776	0.889760812938102	0	Other with other	FALSE
+ADHD	Hypertension	0.689893069432907	0.889760812938102	1	Mixed categories	FALSE
+Depression	Number of children	0.689920722038094	0.889760812938102	0	Other with other	FALSE
+Age at menarche	Drinks per week	0.690920985080834	0.889760812938102	0	Other with other	FALSE
+Drinks per week	HDL cholesterol	0.69246282529401	0.889760812938102	1	Mixed categories	FALSE
+Depression	Myopia	0.693502510995365	0.889760812938102	1	Mixed categories	FALSE
+HDL cholesterol	Non-HDL cholesterol	0.697422645762849	0.889760812938102	2	Medical with medical	FALSE
+Drinks per week	Educational attainment	0.697779168054557	0.889760812938102	0	Other with other	FALSE
+Educational attainment	Subjective well-being	0.698407037970808	0.889760812938102	0	Other with other	FALSE
+FEV1	Myopia	0.699275442378656	0.889760812938102	2	Medical with medical	FALSE
+Blood pressure (diastolic)	Self-rated health	0.699691727977193	0.889760812938102	1	Mixed categories	FALSE
+Cognitive performance	FEV1	0.702671095345644	0.889760812938102	1	Mixed categories	FALSE
+Depression	FEV1	0.705674789675403	0.889760812938102	1	Mixed categories	FALSE
+Drinks per week	Non-HDL cholesterol	0.706040631150269	0.889760812938102	1	Mixed categories	FALSE
+HDL cholesterol	Hypertension	0.708130422987931	0.889760812938102	2	Medical with medical	FALSE
+ADHD	Cigarettes per day	0.709104024721147	0.889760812938102	0	Other with other	FALSE
+Drinks per week	Height	0.710194926501307	0.889760812938102	0	Other with other	FALSE
+Number of children	Subjective well-being	0.710768461217094	0.889760812938102	0	Other with other	FALSE
+Myopia	Neuroticism	0.712728398976628	0.889760812938102	1	Mixed categories	FALSE
+Depressive symptoms	HDL cholesterol	0.712795620203375	0.889760812938102	1	Mixed categories	FALSE
+FEV1	Number of children	0.713964411362181	0.889760812938102	1	Mixed categories	FALSE
+Blood pressure (diastolic)	Blood pressure (systolic)	0.715262247063794	0.889760812938102	2	Medical with medical	FALSE
+Asthma	Blood pressure (systolic)	0.715604231838686	0.889760812938102	2	Medical with medical	FALSE
+Age at menarche	Alcohol use disorder	0.716269177646784	0.889760812938102	0	Other with other	FALSE
+ADHD	Neuroticism	0.71880134953156	0.889760812938102	0	Other with other	FALSE
+Age at first birth (women)	Subjective well-being	0.720531194927785	0.889760812938102	0	Other with other	FALSE
+Household income	Morning person	0.724806055239381	0.889760812938102	0	Other with other	FALSE
+Eczema	Self-rated health	0.725119933874847	0.889760812938102	1	Mixed categories	FALSE
+Depression	Ever-smoker	0.728155221810562	0.889760812938102	0	Other with other	FALSE
+Cognitive performance	Household income	0.728768630749499	0.889760812938102	0	Other with other	FALSE
+Alcohol use disorder	Cognitive performance	0.729986751185666	0.889760812938102	0	Other with other	FALSE
+Self-rated health	Neuroticism	0.730106150939128	0.889760812938102	0	Other with other	FALSE
+Age at menarche	Hypertension	0.736460344381934	0.8942392358496	1	Mixed categories	FALSE
+Allergic rhinitis	Neuroticism	0.73907418964817	0.8942392358496	1	Mixed categories	FALSE
+BMI	Eczema	0.739382853611522	0.8942392358496	2	Medical with medical	FALSE
+Depression	Drinks per week	0.740992592609245	0.8942392358496	0	Other with other	FALSE
+ADHD	Number of children	0.745732450806718	0.897774989320709	0	Other with other	FALSE
+Age at menarche	Blood pressure (diastolic)	0.748464178091445	0.898401412295624	1	Mixed categories	FALSE
+Self-rated health	Myopia	0.749875372359654	0.898401412295624	1	Mixed categories	FALSE
+Migraine	Number of children	0.753217136166713	0.899045064413438	1	Mixed categories	FALSE
+ADHD	Asthma	0.754037795959658	0.899045064413438	1	Mixed categories	FALSE
+Asthma	Neuroticism	0.756791044279894	0.900163927968411	1	Mixed categories	FALSE
+Age at menarche	Cognitive performance	0.75932279912702	0.901014613318186	0	Other with other	FALSE
+Depressive symptoms	Myopia	0.76357807064561	0.903901486969505	1	Mixed categories	FALSE
+Migraine	Myopia	0.766087906571177	0.904713337284057	2	Medical with medical	FALSE
+Hypertension	Number of children	0.771544095786284	0.908992568907356	1	Mixed categories	FALSE
+ADHD	Allergic rhinitis	0.776493576297084	0.912655956974772	1	Mixed categories	FALSE
+Drinks per week	Neuroticism	0.779981890035419	0.914588693753115	0	Other with other	FALSE
+Household income	Migraine	0.78603883839589	0.916962795141949	1	Mixed categories	FALSE
+Drinks per week	Eczema	0.78652064039458	0.916962795141949	1	Mixed categories	FALSE
+Blood pressure (diastolic)	Cigarettes per day	0.787552723246916	0.916962795141949	1	Mixed categories	FALSE
+Asthma	HDL cholesterol	0.791791999779102	0.919739653139191	2	Medical with medical	FALSE
+Cigarettes per day	Individual income	0.793974283638713	0.920119730571966	0	Other with other	FALSE
+ADHD	Alcohol use disorder	0.79788692913561	0.922290162306196	0	Other with other	FALSE
+Hypertension	Migraine	0.799566068128355	0.922290162306196	2	Medical with medical	FALSE
+Alcohol use disorder	Educational attainment	0.802712618895548	0.923771366524807	0	Other with other	FALSE
+Asthma	Migraine	0.811475363338013	0.930293175057779	2	Medical with medical	FALSE
+Height	Subjective well-being	0.812665320656881	0.930293175057779	0	Other with other	FALSE
+Morning person	Subjective well-being	0.814006528175557	0.930293175057779	0	Other with other	FALSE
+Drinks per week	Morning person	0.819327222980048	0.932933139147161	0	Other with other	FALSE
+Drinks per week	Allergic rhinitis	0.820078323927746	0.932933139147161	1	Mixed categories	FALSE
+COPD	Migraine	0.825896671009294	0.936407292471017	2	Medical with medical	FALSE
+Asthma	FEV1	0.827032412788106	0.936407292471017	2	Medical with medical	FALSE
+Alcohol use disorder	Ever-smoker	0.830601616943633	0.936407292471017	0	Other with other	FALSE
+Migraine	Morning person	0.830683888482354	0.936407292471017	1	Mixed categories	FALSE
+Migraine	Subjective well-being	0.836788862642869	0.941150285421458	1	Mixed categories	FALSE
+Blood pressure (systolic)	Individual income	0.840048825011187	0.942679224446943	1	Mixed categories	FALSE
+Depression	HDL cholesterol	0.84759009953182	0.945122030354433	1	Mixed categories	FALSE
+COPD	FEV1	0.848717979979853	0.945122030354433	2	Medical with medical	FALSE
+COPD	Depression	0.849267958523209	0.945122030354433	1	Mixed categories	FALSE
+Depression	Non-HDL cholesterol	0.851576222244318	0.945122030354433	1	Mixed categories	FALSE
+Cigarettes per day	Subjective well-being	0.851753120097644	0.945122030354433	0	Other with other	FALSE
+BMI	Subjective well-being	0.85469039237093	0.946264362982101	1	Mixed categories	FALSE
+Cognitive performance	Individual income	0.85705868939344	0.946773073361127	0	Other with other	FALSE
+Allergic rhinitis	Hypertension	0.865312087586495	0.947084034088754	2	Medical with medical	FALSE
+Educational attainment	Migraine	0.86582407675155	0.947084034088754	1	Mixed categories	FALSE
+FEV1	Hypertension	0.86663020864801	0.947084034088754	2	Medical with medical	FALSE
+Asthma	Number of children	0.866885739491586	0.947084034088754	1	Mixed categories	FALSE
+Individual income	Number of children	0.866887402169948	0.947084034088754	0	Other with other	FALSE
+Eczema	Migraine	0.869026007616127	0.947333845665053	2	Medical with medical	FALSE
+Asthma	Cigarettes per day	0.873844514549965	0.950497542142067	1	Mixed categories	FALSE
+Cigarettes per day	Myopia	0.877577813831309	0.950514974135162	1	Mixed categories	FALSE
+Myopia	Subjective well-being	0.879476796446937	0.950514974135162	1	Mixed categories	FALSE
+Age at menarche	FEV1	0.879609623242015	0.950514974135162	1	Mixed categories	FALSE
+Neuroticism	Subjective well-being	0.885137451358831	0.954409077986913	0	Other with other	FALSE
+Self-rated health	Migraine	0.887586801218209	0.954784594084648	1	Mixed categories	FALSE
+Allergic rhinitis	Individual income	0.891507863999614	0.954784594084648	1	Mixed categories	FALSE
+Hypertension	Myopia	0.892491366254821	0.954784594084648	2	Medical with medical	FALSE
+Cognitive performance	Depressive symptoms	0.894245013174284	0.954784594084648	0	Other with other	FALSE
+Age at first birth (women)	Number of children	0.895110556954357	0.954784594084648	0	Other with other	FALSE
+Cigarettes per day	FEV1	0.900461692319748	0.958431329164367	1	Mixed categories	FALSE
+Blood pressure (systolic)	Number of children	0.904857370637366	0.961047657036689	1	Mixed categories	FALSE
+BMI	Morning person	0.908433712614139	0.961854755806756	1	Mixed categories	FALSE
+COPD	Myopia	0.910557073646368	0.961854755806756	2	Medical with medical	FALSE
+Cigarettes per day	Hypertension	0.911434950058821	0.961854755806756	1	Mixed categories	FALSE
+ADHD	Educational attainment	0.915574056264408	0.962368887580427	0	Other with other	FALSE
+COPD	Hypertension	0.917470337426499	0.962368887580427	2	Medical with medical	FALSE
+Age at menarche	Household income	0.917742910938593	0.962368887580427	0	Other with other	FALSE
+Depression	Subjective well-being	0.921858694969026	0.964645385452821	0	Other with other	FALSE
+Cigarettes per day	Migraine	0.936234219827308	0.973969377098017	1	Mixed categories	FALSE
+Eczema	Ever-smoker	0.936411430634342	0.973969377098017	1	Mixed categories	FALSE
+Alcohol use disorder	Cigarettes per day	0.936660066281762	0.973969377098017	0	Other with other	FALSE
+Cognitive performance	Depression	0.940828109485392	0.97625678306434	0	Other with other	FALSE
+Blood pressure (systolic)	Ever-smoker	0.943241550608389	0.976717764304303	1	Mixed categories	FALSE
+Cigarettes per day	Household income	0.949239002153398	0.980880302225178	0	Other with other	FALSE
+Alcohol use disorder	Neuroticism	0.954201576790113	0.982941735145983	0	Other with other	FALSE
+Educational attainment	Eczema	0.95519741197654	0.982941735145983	1	Mixed categories	FALSE
+Asthma	Subjective well-being	0.966947043015586	0.987606092170134	1	Mixed categories	FALSE
+Asthma	Household income	0.968261937461196	0.987606092170134	1	Mixed categories	FALSE
+Allergic rhinitis	Migraine	0.968269169222104	0.987606092170134	2	Medical with medical	FALSE
+Self-rated health	Subjective well-being	0.972853016179252	0.987606092170134	0	Other with other	FALSE
+ADHD	Eczema	0.974309749593814	0.987606092170134	1	Mixed categories	FALSE
+ADHD	HDL cholesterol	0.976194557543258	0.987606092170134	1	Mixed categories	FALSE
+Age at menarche	Migraine	0.977445544048362	0.987606092170134	1	Mixed categories	FALSE
+Blood pressure (diastolic)	HDL cholesterol	0.980392052544422	0.987606092170134	2	Medical with medical	FALSE
+COPD	Individual income	0.980647457129594	0.987606092170134	1	Mixed categories	FALSE
+BMI	Blood pressure (diastolic)	0.980800879762433	0.987606092170134	2	Medical with medical	FALSE
+Allergic rhinitis	Non-HDL cholesterol	0.981632668225557	0.987606092170134	2	Medical with medical	FALSE
+Blood pressure (diastolic)	Number of children	0.984311619103488	0.98778266449143	1	Mixed categories	FALSE
+Blood pressure (systolic)	Subjective well-being	0.985791167183988	0.98778266449143	1	Mixed categories	FALSE
+FEV1	Migraine	0.999613230268352	0.999613230268352	2	Medical with medical	FALSE

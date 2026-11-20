@@ -1,0 +1,40 @@
+id	scenario	label	order	metric	estimate	interval_se	n_replicates	full_dn_singular_replicates	undefined_by_model
+A1	direct_only	DGE-only control	0	r_direct_population	0.998891043615148	0.0009975892347362867	5	2	False
+A1	direct_only	DGE-only control	0	r_direct_avg_NTC	NA	NA	5	2	True
+A1	direct_only	DGE-only control	0	sqrt_var_ratio_population_direct	1.0039436871769505	0.008359111156299979	5	2	False
+A2	assortative_mating	AM (r = 0.50)	1	r_direct_population	0.9936836917724634	0.0013041624537029214	5	0	False
+A2	assortative_mating	AM (r = 0.50)	1	r_direct_avg_NTC	0.9147720822333976	0.020191326655734858	5	0	False
+A2	assortative_mating	AM (r = 0.50)	1	sqrt_var_ratio_population_direct	1.3608684779331344	0.015451155148179768	5	0	False
+A3	ige_positive	"Positive IGEs
+(r = +0.50)"	2	r_direct_population	0.9675234830953972	0.0025144896979182644	5	0	False
+A3	ige_positive	"Positive IGEs
+(r = +0.50)"	2	r_direct_avg_NTC	0.5009469760669247	0.024200825211038737	5	0	False
+A3	ige_positive	"Positive IGEs
+(r = +0.50)"	2	sqrt_var_ratio_population_direct	1.2165731094584398	0.0052528678084092255	5	0	False
+A4	ige_negative	"Negative IGEs
+(r = −0.50)"	3	r_direct_population	0.9362288934947652	0.003332328183024205	5	0	False
+A4	ige_negative	"Negative IGEs
+(r = −0.50)"	3	r_direct_avg_NTC	-0.4987517506391781	0.026210856896770933	5	0	False
+A4	ige_negative	"Negative IGEs
+(r = −0.50)"	3	sqrt_var_ratio_population_direct	0.8782823618416724	0.01048320973547128	5	0	False
+A6	above_median_ascertainment	"Asc. + IGEs
+(r = 0)"	4	r_direct_population	0.9497291643780792	0.005194368486807091	5	0	False
+A6	above_median_ascertainment	"Asc. + IGEs
+(r = 0)"	4	r_direct_avg_NTC	-0.2188297283091612	0.07112351846645823	5	0	False
+A6	above_median_ascertainment	"Asc. + IGEs
+(r = 0)"	4	sqrt_var_ratio_population_direct	0.9801769652311612	0.025065925060063304	5	0	False
+B3	height_selection	SS (h₀² = 0.8)	5	r_direct_population	0.9986469771759092	0.000436256298653649	5	1	False
+B3	height_selection	SS (h₀² = 0.8)	5	r_direct_avg_NTC	-0.497193029831951	0.14941177923836704	5	1	False
+B3	height_selection	SS (h₀² = 0.8)	5	sqrt_var_ratio_population_direct	0.9767620665719696	0.006390142767773656	5	1	False
+C2	stratification	PS	6	r_direct_population	0.7476886698171277	0.008501674840742324	5	0	False
+C2	stratification	PS	6	r_direct_avg_NTC	-0.008695680873701097	0.013714570690118513	5	0	False
+C2	stratification	PS	6	sqrt_var_ratio_population_direct	1.3303216672301033	0.028050721916808862	5	0	False
+D3	p0_s1_a0	SS (h₀² = 0.5)	7	r_direct_population	0.9977326357234212	0.00111725484449162	5	1	False
+D3	p0_s1_a0	SS (h₀² = 0.5)	7	r_direct_avg_NTC	-0.04395629972391624	0.2902976466623049	5	1	False
+D3	p0_s1_a0	SS (h₀² = 0.5)	7	sqrt_var_ratio_population_direct	0.9839567362519132	0.008967803139399657	5	1	False
+D4	p1_s1_a0	PS + SS	8	r_direct_population	0.7670032880934944	0.013202781843288502	5	0	False
+D4	p1_s1_a0	PS + SS	8	r_direct_avg_NTC	-0.13977546140170538	0.01981931100860789	5	0	False
+D4	p1_s1_a0	PS + SS	8	sqrt_var_ratio_population_direct	1.1705727080117645	0.0319445199625476	5	0	False
+D7	p0_s1_a1	SS + Asc.	9	r_direct_population	0.9879794217479584	0.006006819005558588	5	1	False
+D7	p0_s1_a1	SS + Asc.	9	r_direct_avg_NTC	-0.5397389223689759	0.12074076197202953	5	1	False
+D7	p0_s1_a1	SS + Asc.	9	sqrt_var_ratio_population_direct	0.9404530342488101	0.012776344099752134	5	1	False
