@@ -1,12 +1,18 @@
-# Reproduction gaps and provenance
+# Reproduction scope and provenance
 
-The release provides manuscript-scoped code and retained aggregate artifacts. The main `meta_v2` summary statistics are available from the [SSGAC December 2026 release](https://thessgac.com/papers/18); [the reproduction guide](ssgac_sumstats.md) explains the supported analyses from those downloads. Full empirical reproduction requires the appropriate inputs for each target. The target inventory distinguishes available components from outputs whose final assembly or input provenance is incomplete. Figure redraws, statistical summaries and selected table assemblies have been verified from submitted or validated aggregates; original cohort-level empirical analyses have not been rerun.
+The release provides manuscript-scoped code and retained aggregate artifacts. The main `meta_v2` summary statistics are available from the [SSGAC December 2026 release](https://thessgac.com/papers/18); [the reproduction guide](ssgac_sumstats.md) explains the supported analyses from those downloads. Public empirical reproduction is limited to eligible targets and does not include CKB or analyses requiring unreleased contributing-cohort GWAS. The target inventory distinguishes available components from outputs whose final assembly or input provenance is incomplete. Figure redraws, statistical summaries and selected table assemblies have been verified from submitted or validated aggregates; original cohort-level empirical analyses have not been rerun.
 
-## Final cohort manifests
+## Analyses outside public empirical reproduction
 
-The final production manifests identifying the exact cohort/trait input files, their checksums, exclusions and analysis versions are not established in this release. Older trait-specific JSON files are not substitutes. The required variants are the main meta-analysis, the non-unified FinnGen/UKB analysis, leave-MCS-out prediction and the relevant independent BOLT and CKB inputs.
+CKB GWAS summary statistics are unavailable for sharing. Contributing-cohort GWAS generally cannot be shared. Their upstream analyses are retained as methods code, not as targets awaiting a future public-data release. This excludes the CKB refit, cohort QC diagnostics and cohort-by-cohort heritability refits from the intended public pipeline. Supplementary Tables 1–2 retain aggregate assembly/checks, and the submitted CKB table remains available.
 
-Record the source file identity, cohort, trait, estimator, release, effect scale, phenotype variance/prevalence, reference ancestry and inclusion decision when the final manifests are recovered. Preserve cohort overlap exclusions and the R12/R10 split. This is a documented provenance gap, not a reason to withhold useful existing code or aggregate results. The separate cohort analysis plan is not required to complete this repository cleanup.
+Released meta-analysis results with a single contributing cohort remain eligible public inputs. This exception applies to the released meta-analysis file, not to other raw, pre-QC or cohort-specific versions. Independent UKB BOLT statistics and the dependent GWS comparisons are outside this restriction and retain their existing reproduction scope. See the [target-by-target scope policy](manuscript_scope.md#public-reproduction-scope).
+
+## Historical cohort manifests
+
+Final cohort/trait manifests would document input identities, checksums, exclusions and analysis versions for the original cohort-to-meta-analysis computation. Older trait-specific JSON files do not establish that provenance. Their absence is a historical provenance limitation, not a requirement to obtain or publish restricted cohort GWAS before using the released meta-analysis workflows.
+
+The main meta-analysis, non-unified covariance meta-analysis and leave-MCS-out prediction analysis remain distinct inputs. For retained reruns, record the identity, release, effect scale and cohort inclusion/exclusion metadata of the appropriate analysis-level inputs. Preserve cohort-overlap exclusions and the R12/R10 split. These requirements do not restore the excluded cohort-level or CKB reruns to the public pipeline.
 
 ## GWS discovery and clumping provenance
 
@@ -16,11 +22,11 @@ Use the manuscript's discovery sources, P < 5e-8, PLINK 1.9, r² = 0.01 and 1,00
 
 ## Verified aggregate reproduction and remaining assembly
 
-Main Figures 1, 3, 4 and 5 and Supplementary Figures 4, 5, 8 and 9 have been regenerated from submitted or validated aggregate inputs. The 30 simulation conditions match Supplementary Table 3, the coherent covariance collector matches 180 numerical and 24 blank/undefined covariance cells in Table S4, and the final Table S11 assembler preserves all 874 numeric/blank cells in its data area. Supplementary Tables 1–2 also have verified aggregate assembly; this does not recover the missing source cohort manifests.
+Main Figures 1, 3, 4 and 5 and Supplementary Figures 4, 5, 8 and 9 have been regenerated from submitted or validated aggregate inputs. The 30 simulation conditions match Supplementary Table 3, the coherent covariance collector matches 180 numerical and 24 blank/undefined covariance cells in Table S4, and the final Table S11 assembler preserves all 874 numeric/blank cells in its data area. Supplementary Tables 1–2 also have verified aggregate assembly; their underlying cohort-GWAS recomputation is outside public scope. The separate cohort-statistics and reference-correlation aggregate TSVs required by their builder are not bundled, so the prior validation does not imply a runnable rebuild from the checkout alone.
 
 The medical comparison now reads the submitted S4/S7/S9 layouts and uses the stated 13-trait category. Explicit helpers reproduce LDSC significance counts and the 13-PGI prediction, NTC and paired-ratio testing families. These are implemented targets rather than outstanding schema adaptations.
 
-Main Table 1 and the complete Table S4 still combine multiple upstream analyses; validated covariance content does not establish a complete final assembler. Supplementary Tables 1, 10 and 12 contain curated metadata. Diagnostic panels for sampling correlations and example QC plots require the precise cohort, trait and pre/post-filter inputs in their captions. The 16-trait Howe comparison also requires confirmation of the current-estimator input. The registry marks these remaining distinctions explicitly.
+Main Table 1 and the complete Table S4 still combine multiple upstream analyses; validated covariance content does not establish a complete final assembler. Supplementary Tables 1, 10 and 12 contain curated metadata. Diagnostic panels for sampling correlations and example cohort QC plots are code-only because their contributing-cohort inputs cannot be shared. The 16-trait Howe comparison also requires confirmation of the current-estimator input. The registry marks these remaining distinctions explicitly.
 
 The PGI weights/scoring launcher, regression helpers and final S11 compiler are available. The eligible numerical scope is 13 PGIs, 17 PGI/outcome combinations and 34 combination/weight rows, with 13 paired comparisons. Separate linear and logistic calibration harnesses include the paired logistic null experiment from Note 6.5, whose fresh 100-replicate run reproduced 98 valid fits, 94.90% coverage and 5.10% two-sided rejection. Numerical tests and reproduction from aggregate estimates do not establish that final discovery manifests or participant inputs have been recovered.
 
@@ -43,4 +49,4 @@ Mathematical expressions extracted from Word can lose radicals or superscripts. 
 
 ## Acceptance for a scientific rerun
 
-After supplying the appropriate inputs, compare target outputs with the submitted figures/tables and retained aggregate results. Check trait and pair membership, exclusions, estimator versions, effect scales, singular/undefined results, uncertainty estimates, hypothesis direction and FDR families. Record seeds and numerical tolerances. Distinguish a clean checkout, passing implementation tests and successful figure regeneration from a complete rerun from the original cohort inputs.
+For a target within the retained reproduction scope, supply its appropriate inputs and compare outputs with the submitted figures/tables and retained aggregate results. Check trait and pair membership, exclusions, estimator versions, effect scales, singular/undefined results, uncertainty estimates, hypothesis direction and FDR families. Record seeds and numerical tolerances. Distinguish a clean checkout, passing implementation tests and successful figure regeneration from an empirical rerun. The excluded cohort-level and CKB analyses are not public-reproduction acceptance requirements.

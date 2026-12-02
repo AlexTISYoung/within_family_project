@@ -4,6 +4,8 @@ Code and aggregate results for the manuscript submitted on 20 November 2026. The
 
 The main European-ancestry `meta_v2` summary statistics (34 phenotypes) are now available from the [SSGAC data portal, December 2026 release](https://thessgac.com/papers/18). [Download and reproduction instructions](docs/ssgac_sumstats.md) cover filename mapping, input checks, heritability, cross-trait correlations, baseline-LD and functional enrichment.
 
+Public empirical reproduction starts from released meta-analysis results. CKB and contributing-cohort GWAS analyses whose summary statistics cannot be shared are outside that scope; their code and relevant aggregate results remain available for methods transparency. Released meta-analysis files remain usable when a phenotype has only one contributing cohort. The independent UKB BOLT and GWS comparisons remain in scope. See [the scope policy](docs/manuscript_scope.md).
+
 GWAS summary-statistic files and participant-level inputs are external. Relevant aggregate statistics, figures, simulation summaries and spreadsheets are included. Cross-mate analyses are maintained in the separate repository identified by the manuscript.
 
 ## Contents
@@ -60,7 +62,7 @@ For mechanism simulations, run the retained drivers for the initial, joint-mecha
 
 For MCS PGIs, follow [the PGI workflow](docs/pgi_workflow.md). It covers the 13 eligible PGIs, leave-MCS-out discovery, PRS-CS weights and SNIPar scoring. The table compiler preserves the 19 submitted metadata rows, including blank numeric cells for cannabis and extraversion, and fills the 17 modeled PGI/outcome pairs. The pinned external SNIPar dependency is documented in `environments/dependencies.json`; it is not bundled with upstream examples or data.
 
-The [reproduction gaps](docs/reproduction_gaps.md) record the missing final cohort manifests and incomplete GWS discovery/clumping provenance, along with environment and output-assembly limitations. No full empirical rerun is claimed while those inputs remain unresolved.
+The [scope and provenance notes](docs/reproduction_gaps.md) distinguish code-only cohort analyses from the input, environment and assembly requirements of retained reproduction targets. Historical cohort manifests describe the original analysis; recovering unavailable cohort GWAS is not part of the public reproduction plan.
 
 ## Check and package a release
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "submission_date": "2026-11-20",
-  "purpose": "Map submitted outputs to retained code, input variants and verified aggregate reproduction. This does not assert a complete rerun from original cohort inputs.",
+  "purpose": "Map all submitted outputs to retained code, input variants and aggregate reproduction, while distinguishing public rerun targets from code-only analyses using unavailable contributing-cohort data.",
   "release_policy": {
     "retain": [
       "Manuscript analysis code and necessary helpers",
@@ -47,7 +47,9 @@
     "external_repository": "Intentionally reproduced in a separately maintained repository.",
     "curated_metadata": "Metadata supplied by the manuscript, not a computed analysis.",
     "documented_derivation": "Manuscript algebra and example documented; no empirical run required.",
-    "validated_from_submitted_aggregates": "Rendering, statistics or final assembly was checked using submitted/validated aggregate inputs; original cohort inputs and upstream provenance are still required for a complete empirical rerun."
+    "validated_from_submitted_aggregates": "Rendering, statistics or final assembly was checked using submitted/validated aggregate inputs. This does not establish an upstream empirical rerun or override the public reproduction policy.",
+    "code_only_restricted_inputs": "Methods code is retained, but the required contributing-cohort or CKB GWAS cannot be shared; an upstream public rerun is outside the intended reproduction scope. Submitted aggregate results may remain available.",
+    "aggregate_only_restricted_inputs": "Assembly or checks from submitted aggregates remain in scope; recomputation from the underlying unavailable contributing-cohort GWAS is outside the intended public reproduction scope."
   },
   "input_variants": {
     "cohort_metadata": {
@@ -55,7 +57,7 @@
         "Final cohort/trait inclusion manifest",
         "Ancestry, PC count, parental genotype availability, phased-imputation and unified-estimator flags"
       ],
-      "availability": "Metadata and aggregate tables may be retained; final production manifests need recovery."
+      "availability": "Submitted metadata and aggregate tables are retained. Recovery of historical cohort manifests is a provenance matter, not a prerequisite for the public workflow from released meta-analysis files."
     },
     "cohort_qc": {
       "requirements": [
@@ -63,7 +65,7 @@
         "HRC reference for EUR; 1000 Genomes EAS frequencies for CKB",
         "INFO >= 0.99; MAF >= 0.01; stated HWE, call-rate, effective-N and sampling-correlation filters"
       ],
-      "availability": "GWAS summary-statistic files are external inputs, excluded from Git."
+      "availability": "Contributing-cohort GWAS generally cannot be shared. Historical QC code is retained, but these cohort-level reruns are outside the public reproduction pipeline. An already released single-cohort meta-analysis result remains usable; it does not replace other unavailable cohort or pre-QC files."
     },
     "eur_main_meta": {
       "requirements": [
@@ -129,7 +131,7 @@
         "CKB-derived snipar LD scores",
         "Sakaue reference GWAS for the four available traits"
       ],
-      "availability": "CKB GWAS files external; submitted aggregate table may be retained."
+      "availability": "CKB GWAS summary statistics are unavailable for sharing. CKB analyses are code-only and excluded from the intended public empirical reproduction pipeline; the submitted aggregate table is retained."
     },
     "mechanism_simulations": {
       "requirements": [
@@ -340,13 +342,15 @@
       "input_variants": [
         "cohort_qc"
       ],
-      "status": "partial_upstream",
+      "status": "code_only_restricted_inputs",
       "notes": [
-        "Requires the UKB sibling sample and recorded per-INFO-bin SNP selection."
+        "Requires the UKB sibling sample and recorded per-INFO-bin SNP selection.",
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
       ],
       "evidence": [
         "Supplementary Figure 1"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_figure_2",
@@ -359,13 +363,15 @@
       "input_variants": [
         "cohort_qc"
       ],
-      "status": "partial_assembly",
+      "status": "code_only_restricted_inputs",
       "notes": [
-        "QC contains sampling-correlation diagnostics; exact FTC/GS BMI two-panel assembly must be identified."
+        "QC contains sampling-correlation diagnostics; exact FTC/GS BMI two-panel assembly must be identified.",
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
       ],
       "evidence": [
         "Supplementary Figure 2"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_figure_3",
@@ -464,13 +470,15 @@
         "cohort_qc",
         "ldsc_references"
       ],
-      "status": "candidate_code_identified",
+      "status": "code_only_restricted_inputs",
       "notes": [
-        "EA only, DGE and population panels; standard error < 0.25."
+        "EA only, DGE and population panels; standard error < 0.25.",
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
       ],
       "evidence": [
         "Supplementary Figure 7"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_figure_8",
@@ -588,14 +596,15 @@
         "cohort_qc",
         "submission_workbook"
       ],
-      "status": "partial_provenance",
+      "status": "aggregate_only_restricted_inputs",
       "notes": [
-        "Builder requires metadata/template input; recover final cohort manifest."
+        "Submitted aggregate assembly/checks remain in scope; upstream recomputation from contributing-cohort GWAS is excluded from public reproduction."
       ],
       "evidence": [
         "Supplementary Table 1"
       ],
-      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete."
+      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete.",
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_table_2",
@@ -612,12 +621,15 @@
         "ldsc_references",
         "submission_workbook"
       ],
-      "status": "partial_provenance",
-      "notes": [],
+      "status": "aggregate_only_restricted_inputs",
+      "notes": [
+        "Submitted aggregate assembly/checks remain in scope; upstream recomputation from contributing-cohort GWAS is excluded from public reproduction."
+      ],
       "evidence": [
         "Supplementary Table 2"
       ],
-      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete."
+      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete.",
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_table_3",
@@ -694,11 +706,14 @@
         "ckb",
         "ldsc_references"
       ],
-      "status": "candidate_code_identified",
-      "notes": [],
+      "status": "code_only_restricted_inputs",
+      "notes": [
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
+      ],
       "evidence": [
         "Supplementary Table 6"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_table_7",
@@ -828,13 +843,15 @@
       "input_variants": [
         "cohort_qc"
       ],
-      "status": "partial_assembly",
+      "status": "code_only_restricted_inputs",
       "notes": [
-        "UKB versus HRC allele-frequency diagnostic."
+        "UKB versus HRC allele-frequency diagnostic.",
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
       ],
       "evidence": [
         "Supplementary Note Figure 1"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_note_figure_2",
@@ -847,13 +864,15 @@
       "input_variants": [
         "cohort_qc"
       ],
-      "status": "partial_assembly",
+      "status": "code_only_restricted_inputs",
       "notes": [
-        "Non-unified UKB EA, DGE and population QQ panels."
+        "Non-unified UKB EA, DGE and population QQ panels.",
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
       ],
       "evidence": [
         "Supplementary Note Figure 2"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_note_figure_3",
@@ -865,13 +884,15 @@
       "input_variants": [
         "cohort_qc"
       ],
-      "status": "candidate_code_identified",
+      "status": "code_only_restricted_inputs",
       "notes": [
-        "Framingham BMI: DGE standard error versus allele frequency."
+        "Framingham BMI: DGE standard error versus allele frequency.",
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
       ],
       "evidence": [
         "Supplementary Note Figure 3"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_note_figure_4",
@@ -883,13 +904,15 @@
       "input_variants": [
         "cohort_qc"
       ],
-      "status": "candidate_code_identified",
+      "status": "code_only_restricted_inputs",
       "notes": [
-        "Framingham BMI: DGE effective sample size versus allele frequency."
+        "Framingham BMI: DGE effective sample size versus allele frequency.",
+        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
       ],
       "evidence": [
         "Supplementary Note Figure 4"
-      ]
+      ],
+      "public_upstream_rerun": false
     },
     {
       "id": "supplementary_note_figure_5",
@@ -1078,5 +1101,15 @@
         "Supplementary Note section 7.2"
       ]
     }
-  ]
+  ],
+  "public_reproduction_policy": {
+    "public_entrypoint": "docs/ssgac_sumstats.md",
+    "excluded_upstream_inputs": [
+      "CKB GWAS summary statistics",
+      "Unreleased contributing-cohort GWAS summary statistics"
+    ],
+    "scope": "CKB and unreleased contributing-cohort analyses are excluded from the intended public empirical reproduction pipeline. Their methods code and relevant submitted aggregate results are retained; obtaining these restricted GWAS files is not a public-reproduction action item.",
+    "single_cohort_exception": "A meta-analysis result already released publicly remains eligible even when it contains only one cohort. This exception does not permit sharing the underlying cohort GWAS or imply that other cohort files are available.",
+    "independent_bolt": "The independent UKB BOLT comparison statistics are outside this restriction; BOLT and GWS comparison targets remain in scope with their existing input and provenance requirements."
+  }
 }

@@ -20,7 +20,7 @@ The cleanup and validation used the four submitted November 20 reference files i
 
 Numerical/CLI checks of the continuous and logistic paired-ratio methods also passed. Relevant model-based effect SEs remain distinct from the sandwich SEs used for ratios. The signed one-sided empirical tests and the two-sided simulation calibration tests retain their different hypotheses.
 
-No full empirical rerun from original cohort GWAS or participant data was performed. Missing final cohort manifests, incomplete GWS selection provenance, output-assembly limits and manuscript ambiguities remain documented in [reproduction_gaps.md](reproduction_gaps.md). The release archive includes its own file hashes and final content-audit report. Existing Git history is outside this archive and has not been scrubbed.
+No full empirical rerun from original cohort GWAS or participant data was performed. Historical cohort provenance, exclusions from public reproduction, incomplete GWS selection provenance, output-assembly limits and manuscript ambiguities are documented in [reproduction_gaps.md](reproduction_gaps.md). The release archive includes its own file hashes and final content-audit report. Existing Git history is outside this archive and has not been scrubbed.
 
 ## SSGAC workflow update, 2 December 2026
 
@@ -31,3 +31,7 @@ The Python suite passed 195 tests with the pinned SNIPar checkout; two checks re
 The guide's liability conversion and figure/table commands were exercised using retained analysis aggregates. The released prevalence metadata reproduced the existing 32-trait liability results exactly across 13 numeric columns. The cross-trait output contained 561 successful pairs, with 496 eligible for the submitted multiple-testing family. The S-LDSC preflight checked all chromosome-level annotations and its 16 generated jobs used the explicit input directory. These checks are distinct from downloading and rerunning the full portal GWAS release.
 
 The release-content audit and classified snapshot check passed with no findings. Downloaded GWAS files, local receipts, private input audits and machine-specific locations remain outside the release.
+
+## Public scope clarification, 2 December 2026
+
+CKB and contributing-cohort GWAS refits are outside the public reproduction pipeline because their inputs cannot be shared. Their code and submitted aggregate results remain available. The registry labels eight targets as code-only and two as aggregate-only; historical provenance gaps for these analyses are not public-reproduction blockers. Already released single-cohort meta-analysis results remain usable. Independent UKB BOLT and GWS comparisons retain their previous scope. No statistical results or analysis implementations changed in this clarification.

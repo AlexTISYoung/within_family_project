@@ -4,6 +4,22 @@ This release covers the manuscript submitted on 20 November 2026. The machine-re
 
 The numbered outputs are main Figures 1–5 and Table 1, Supplementary Figures 1–12, Supplementary Tables 1–12 and Supplementary Note Figures 1–5. Scope includes results reported in prose and the simulations reported in the Supplementary Note.
 
+## Public reproduction scope
+
+The code inventory covers the submitted manuscript, including methods that cannot be rerun from public inputs. Public empirical reproduction starts from released meta-analysis results; it does not aim to reconstruct the entire study from its contributing cohorts.
+
+CKB summary statistics cannot be shared. Contributing-cohort GWAS summary statistics generally cannot be shared either. CKB and analyses requiring those unreleased cohort inputs are therefore **code-only** for public reproduction. These are scope exclusions, not missing-data tasks to resolve in a later public release. Methods code and relevant aggregate results remain in the repository.
+
+The exception is a **meta-analysis result already released publicly that happens to contain one cohort**: it remains a valid input to the public meta-analysis workflows. This does not make the underlying cohort GWAS, other cohort releases or pre-QC files available. The independent UKB BOLT comparison statistics are outside the restriction; their genome-wide and GWS comparison targets remain in scope with their existing provenance requirements.
+
+| Output | Public scope |
+| --- | --- |
+| Supplementary Table 6 (CKB) | Methods code and submitted aggregate table retained; no public refit from CKB GWAS |
+| Supplementary Figures 1, 2 and 7; Note Figures 1–4 | Cohort/QC methods code retained; no intended public upstream rerun |
+| Supplementary Tables 1–2 | Submitted metadata and aggregate assembly/checks retained; no public recomputation from cohort GWAS |
+
+The numbered inventory below describes manuscript coverage, not a promise of public empirical reproduction for every output. The SSGAC guide, aggregate redraws and simulations retain their documented scope. MCS analyses continue to require authorized MCS access.
+
 ## What belongs in this release
 
 Keep the code and necessary helpers for submitted analyses, together with relevant aggregate statistics, figures, intermediate results, simulation outputs and spreadsheets. Exclude GWAS summary-statistic files, including per-SNP GWAS files generated during simulations. These inputs can be supplied or generated locally outside version control. Do not treat every TSV, CSV or workbook as a GWAS summary-statistic file: the unit represented by a row and its contents determine the classification.
@@ -38,10 +54,10 @@ The Howe shrinkage discussion is an algebraic derivation, not authorization to r
 
 ## Input variants must remain distinct
 
-The main European meta-analysis, the non-unified FinnGen/UKB covariance analysis, leave-MCS-out prediction analysis, external BOLT comparison and CKB analysis use different inputs. They must not share a generic `meta_latest` input. The registry describes each variant, the relevant filters and the external data required.
+The main European meta-analysis, the non-unified FinnGen/UKB covariance analysis, leave-MCS-out prediction analysis, external BOLT comparison and CKB analysis use different inputs. Their code must not share a generic `meta_latest` input; retaining the CKB input definition documents the historical analysis and does not make it a public reproduction target. The registry describes each variant, the relevant filters and the external data required.
 
 The primary meta-analysis combines FinnGen R12 unified HapMap3 results with R10 non-HapMap3 results and applies the stated cohort-overlap exclusions. The covariance analysis instead uses non-unified FinnGen and UKB inputs. PGI discovery excludes MCS. The GWS analysis uses the stated discovery-selected SNP sets and independent BOLT population effects.
 
 ## Meaning of reproduction status
 
-`candidate_code_identified` means relevant source is present; it does not certify a fresh run or numerical agreement with the submission. `validated_from_submitted_aggregates` identifies checked figure regeneration, numerical summaries or table assembly from submitted/validated aggregate inputs. Other statuses distinguish incomplete input provenance, remaining final assembly, curated metadata and externally maintained work. See [reproduction gaps](reproduction_gaps.md) before interpreting a successful code or import check as full scientific reproduction.
+`candidate_code_identified` means relevant source is present; it does not certify a fresh run or numerical agreement with the submission. `validated_from_submitted_aggregates` identifies checked figure regeneration, numerical summaries or table assembly from submitted/validated aggregate inputs. `code_only_restricted_inputs` marks analyses excluded from public upstream reruns; `aggregate_only_restricted_inputs` preserves aggregate checks while excluding recomputation from cohort GWAS. Other statuses distinguish incomplete input provenance, remaining final assembly, curated metadata and externally maintained work. See [reproduction gaps](reproduction_gaps.md) before interpreting a successful code or import check as full scientific reproduction.
