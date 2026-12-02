@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "portal_url": "https://thessgac.com/papers/18",
+  "release": "December 2026",
+  "input_variant": "eur_main_meta",
+  "source_readme": {
+    "filename": "tan_2024_readme.txt",
+    "sha256": "2a41f0047e8e4cf3e799dfab1dde5464a23cf69ca363891a7044166b799e907b"
+  },
+  "phenotypes": {
+    "height": {
+      "portal_filename": "tan_2024_height.gz",
+      "analysis_filename": "height_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "depression": {
+      "portal_filename": "tan_2024_depression.gz",
+      "analysis_filename": "depression_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "bmi": {
+      "portal_filename": "tan_2024_bmi.gz",
+      "analysis_filename": "bmi_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "eversmoker": {
+      "portal_filename": "tan_2024_eversmoker.gz",
+      "analysis_filename": "eversmoker_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "nchildren": {
+      "portal_filename": "tan_2024_number_of_children.gz",
+      "analysis_filename": "nchildren_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "aafb": {
+      "portal_filename": "tan_2024_age_at_first_birth_women.gz",
+      "analysis_filename": "aafb_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "hypertension": {
+      "portal_filename": "tan_2024_hypertension.gz",
+      "analysis_filename": "hypertension_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "eczema": {
+      "portal_filename": "tan_2024_eczema.gz",
+      "analysis_filename": "eczema_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "asthma": {
+      "portal_filename": "tan_2024_asthma.gz",
+      "analysis_filename": "asthma_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "ea": {
+      "portal_filename": "tan_2024_educational_attainment.gz",
+      "analysis_filename": "ea_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "migraine": {
+      "portal_filename": "tan_2024_migraine.gz",
+      "analysis_filename": "migraine_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "nonhdl": {
+      "portal_filename": "tan_2024_non_hdl_cholesterol.gz",
+      "analysis_filename": "nonhdl_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "hdl": {
+      "portal_filename": "tan_2024_hdl_cholesterol.gz",
+      "analysis_filename": "hdl_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "bps": {
+      "portal_filename": "tan_2024_systolic_blood_pressure.gz",
+      "analysis_filename": "bps_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "bpd": {
+      "portal_filename": "tan_2024_diastolic_blood_pressure.gz",
+      "analysis_filename": "bpd_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "neuroticism": {
+      "portal_filename": "tan_2024_neuroticism.gz",
+      "analysis_filename": "neuroticism_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "fev": {
+      "portal_filename": "tan_2024_fev1.gz",
+      "analysis_filename": "fev_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "health": {
+      "portal_filename": "tan_2024_health.gz",
+      "analysis_filename": "health_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "depsymp": {
+      "portal_filename": "tan_2024_depsymp.gz",
+      "analysis_filename": "depsymp_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "nearsight": {
+      "portal_filename": "tan_2024_myopia.gz",
+      "analysis_filename": "nearsight_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "hayfever": {
+      "portal_filename": "tan_2024_hayfever.gz",
+      "analysis_filename": "hayfever_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "morningperson": {
+      "portal_filename": "tan_2024_morning_person.gz",
+      "analysis_filename": "morningperson_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "hhincome": {
+      "portal_filename": "tan_2024_household_income.gz",
+      "analysis_filename": "hhincome_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "aud": {
+      "portal_filename": "tan_2024_alcohol_use_disorder.gz",
+      "analysis_filename": "aud_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "cognition": {
+      "portal_filename": "tan_2024_cognitive_performance.gz",
+      "analysis_filename": "cognition_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "copd": {
+      "portal_filename": "tan_2024_chronic_obstructive_pulmonary_disease.gz",
+      "analysis_filename": "copd_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "income": {
+      "portal_filename": "tan_2024_income.gz",
+      "analysis_filename": "income_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "swb": {
+      "portal_filename": "tan_2024_subjective_wellbeing.gz",
+      "analysis_filename": "swb_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "agemenarche": {
+      "portal_filename": "tan_2024_age_at_menarche.gz",
+      "analysis_filename": "agemenarche_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "dpw": {
+      "portal_filename": "tan_2024_drinks_per_week.gz",
+      "analysis_filename": "dpw_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "cpd": {
+      "portal_filename": "tan_2024_cigarettes_per_day.gz",
+      "analysis_filename": "cpd_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    },
+    "adhd": {
+      "portal_filename": "tan_2024_adhd.gz",
+      "analysis_filename": "adhd_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "cannabis": {
+      "portal_filename": "tan_2024_cannabis.gz",
+      "analysis_filename": "cannabis_meta_v2.sumstats.gz",
+      "trait_type": "binary"
+    },
+    "extraversion": {
+      "portal_filename": "tan_2024_extraversion.gz",
+      "analysis_filename": "extraversion_meta_v2.sumstats.gz",
+      "trait_type": "continuous"
+    }
+  }
+}

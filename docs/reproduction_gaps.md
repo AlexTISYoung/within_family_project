@@ -1,6 +1,6 @@
 # Reproduction gaps and provenance
 
-The release provides manuscript-scoped code and retained aggregate artifacts. Full empirical reproduction requires external GWAS and participant-level inputs. The target inventory distinguishes available components from outputs whose final assembly or input provenance is incomplete. Figure redraws, statistical summaries and selected table assemblies have been verified from submitted or validated aggregates; original cohort-level empirical analyses have not been rerun.
+The release provides manuscript-scoped code and retained aggregate artifacts. The main `meta_v2` summary statistics are available from the [SSGAC December 2026 release](https://thessgac.com/papers/18); [the reproduction guide](ssgac_sumstats.md) explains the supported analyses from those downloads. Full empirical reproduction requires the appropriate inputs for each target. The target inventory distinguishes available components from outputs whose final assembly or input provenance is incomplete. Figure redraws, statistical summaries and selected table assemblies have been verified from submitted or validated aggregates; original cohort-level empirical analyses have not been rerun.
 
 ## Final cohort manifests
 

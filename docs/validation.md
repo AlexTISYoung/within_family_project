@@ -21,3 +21,13 @@ The cleanup and validation used the four submitted November 20 reference files i
 Numerical/CLI checks of the continuous and logistic paired-ratio methods also passed. Relevant model-based effect SEs remain distinct from the sandwich SEs used for ratios. The signed one-sided empirical tests and the two-sided simulation calibration tests retain their different hypotheses.
 
 No full empirical rerun from original cohort GWAS or participant data was performed. Missing final cohort manifests, incomplete GWS selection provenance, output-assembly limits and manuscript ambiguities remain documented in [reproduction_gaps.md](reproduction_gaps.md). The release archive includes its own file hashes and final content-audit report. Existing Git history is outside this archive and has not been scrubbed.
+
+## SSGAC workflow update, 2 December 2026
+
+The December 2026 portal filename mapping and native schema are recorded in `config/ssgac_meta_v2_files.json`. The new preparation helper validates complete gzip streams and required headers, records file hashes and stages local analysis filenames. Its synthetic tests cover mismatched names, truncated/corrupt inputs, existing outputs and failed-stage rollback.
+
+The Python suite passed 195 tests with the pinned SNIPar checkout; two checks requiring optional cached simulation outputs were skipped. Nine of these tests exercise the real R/GenomicSEM preparation modes on synthetic inputs. The optional R reference-equivalence test also passed: adding either a complete or sparsely observed third reference trait changed none of the direct/population S, V or intercept entries under GenomicSEM 0.0.5.
+
+The guide's liability conversion and figure/table commands were exercised using retained analysis aggregates. The released prevalence metadata reproduced the existing 32-trait liability results exactly across 13 numeric columns. The cross-trait output contained 561 successful pairs, with 496 eligible for the submitted multiple-testing family. The S-LDSC preflight checked all chromosome-level annotations and its 16 generated jobs used the explicit input directory. These checks are distinct from downloading and rerunning the full portal GWAS release.
+
+The release-content audit and classified snapshot check passed with no findings. Downloaded GWAS files, local receipts, private input audits and machine-specific locations remain outside the release.

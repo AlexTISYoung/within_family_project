@@ -16,6 +16,7 @@
 # GWAS outputs. Aggregate results and submitted spreadsheets are permitted.
 *.sumstats
 *.sumstats.*
+tan_2024_*.gz
 *_sumstats.tsv
 *_sumstats.tsv.gz
 *_sumstats.csv

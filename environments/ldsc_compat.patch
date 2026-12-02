@@ -1,0 +1,78 @@
+diff --git a/ldscore/parse.py b/ldscore/parse.py
+index 78b6e0c..cb4c638 100644
+--- a/ldscore/parse.py
++++ b/ldscore/parse.py
+@@ -18,31 +18,10 @@ def series_eq(x, y):
+     return len(x) == len(y) and (x == y).all()
+ 
+ def read_csv(fh, **kwargs):
+-    '''Read CSV file with optional compression handling.'''
+-    #print(fh)
+-    if fh.endswith('.gz'):
+-        try:
+-            f = gzip.open(fh, 'rt')
+-            #print(f)
+-           
+-            try:
+-                with warnings.catch_warnings(record=True) as w:
+-                    warnings.simplefilter("always")
+-                    df = pd.read_csv(f, sep=r'\s+', na_values='.', **kwargs)
+-                    if any("compression has no effect" in str(warning.message) for warning in w):
+-                        print(f"RuntimeWarning: compression has no effect when passing a non-binary object as input for file {fh}")
+-                        #return (f"An error occurred while reading the file {fh} with pandas: {e}")
+-                #print(f"DataFrame shape: {df.shape}")  # Print the shape of the DataFrame
+-                return df
+-         
+-            except Exception as e:
+-                print(f"An error occurred while reading the file {fh} with pandas: {e}")
+-                return (f"An error occurred while reading the file {fh} with pandas: {e}")
+-        except Exception as e:
+-            print(f"An error occurred while reading the file {fh}: {e}")
+-            return None
+-    else:
+-        return pd.read_csv(fh,  sep='\s+', na_values='.', **kwargs)
++    '''Read whitespace-delimited LDSC files with pandas-managed compression.'''
++    kwargs.setdefault('sep', r'\s+')
++    kwargs.setdefault('na_values', '.')
++    return pd.read_csv(fh, **kwargs)
+ 
+ def sub_chr(s, chrom):
+     '''Substitute chr for @, else append chr to the end of str.'''
+@@ -62,7 +41,13 @@ def get_present_chrs(fh, num):
+ 
+ def which_compression(fh):
+     '''Given a file prefix, figure out what sort of compression to use.'''
+-    if os.access(fh + '.bz2', 4):
++    if fh.endswith('.gz') and os.access(fh, 4):
++        suffix = ''
++        compression = 'gzip'
++    elif fh.endswith('.bz2') and os.access(fh, 4):
++        suffix = ''
++        compression = 'bz2'
++    elif os.access(fh + '.bz2', 4):
+         suffix = '.bz2'
+         compression = 'bz2'
+     elif os.access(fh + '.gz', 4):
+@@ -220,7 +205,7 @@ def annot(fh_list, num=None, frqfile=None):
+     annot_suffix = ['.annot' for fh in fh_list]
+     annot_compression = []
+     if num is not None:  # 22 files, one for each chromosome
+-        chrs = get_present_chrs(fh, num+1)
++        chrs = get_present_chrs(fh_list[0], num+1)
+         for i, fh in enumerate(fh_list):
+             first_fh = sub_chr(fh, chrs[0]) + annot_suffix[i]
+             annot_s, annot_comp_single = which_compression(first_fh)
+diff --git a/ldscore/sumstats.py b/ldscore/sumstats.py
+index 5bd6a1c..8868263 100644
+--- a/ldscore/sumstats.py
++++ b/ldscore/sumstats.py
+@@ -360,6 +360,9 @@ def estimate_h2(args, log):
+         _print_part_delete_values(hsqhat, args.out + '.part_delete', log)
+ 
+     log.log(hsqhat.summary(ref_ld_cnames, P=args.samp_prev, K=args.pop_prev, overlap = args.overlap_annot))
++    if os.environ.get('LDSC_TOTAL_H2_ONLY') == '1':
++        return hsqhat
++
+     if args.overlap_annot:
+         overlap_matrix, M_tot = _read_annot(args, log)
+ 

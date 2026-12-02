@@ -1,0 +1,27 @@
+{
+  "scope": "BaselineLD and S-LDSC implementation observed in the local reproduction environment; not a claim about every historical LDSC run.",
+  "repository": "https://github.com/CBIIT/ldsc",
+  "commit": "6c673952cee74bd5c57aef1555a03b1c015399a0",
+  "commit_url": "https://github.com/CBIIT/ldsc/commit/6c673952cee74bd5c57aef1555a03b1c015399a0",
+  "public_commit_verified_on": "2026-12-02",
+  "patch": "environments/ldsc_compat.patch",
+  "patch_sha256": "2af27b7edc9f596c8e6f03ffb9efbda956ab5405a11f9aa04812650cbc634bc9",
+  "files": [
+    {
+      "path": "ldscore/parse.py",
+      "upstream_sha256": "6135c9a287994669e472c49d109a2f8b302eab918f49c957ace2e9b53ca5f3bc",
+      "patched_sha256": "a770ff2c778b8b1bdb4195100cb46a46e8433021658f6361f6b42e13117ba2dc"
+    },
+    {
+      "path": "ldscore/sumstats.py",
+      "upstream_sha256": "56d1fc8b76b26ff0f93257610c5c2f20298f261747ae6d1ca07e139b0fd4936e",
+      "patched_sha256": "c4f8fc9623dc9c557c98a06e344d1f1801cd83dc01c7eeebed467528d034f7c8"
+    }
+  ],
+  "changes": [
+    "Use pandas-managed compressed whitespace parsing and handle already-suffixed compressed filenames.",
+    "Fix annotation chromosome discovery to use the first annotation prefix.",
+    "Return after h2 estimation/logging when LDSC_TOTAL_H2_ONLY=1; skip only annotation overlap reporting."
+  ],
+  "behavior": "The baseline total-h2 driver sets LDSC_TOTAL_H2_ONLY. The S-LDSC enrichment driver removes it because annotation results and deletion estimates are required."
+}

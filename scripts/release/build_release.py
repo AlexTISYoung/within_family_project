@@ -72,6 +72,8 @@ def excluded(relative: Path) -> bool:
 
 def classify(relative: Path) -> str:
     name = relative.as_posix()
+    if name == 'environments/ldsc_compat.patch':
+        return 'dependency-compatibility-patch'
     if name in ROOT_FILES:
         return "repository-metadata"
     for prefix, suffixes, category in RULES:

@@ -80,6 +80,12 @@ def parse_args() -> argparse.Namespace:
         help="path to ldsc.py",
     )
     parser.add_argument(
+        "--input-dir",
+        type=Path,
+        default=root / "processed" / "genomic_sem_local" / "single_trait_v2_filters",
+        help="directory containing <phenotype>/<effect>.sumstats.gz from v2 preparation",
+    )
+    parser.add_argument(
         "--output-dir",
         type=Path,
         default=root / "processed" / "ldsc" / "stratified_ldsc_v2",
@@ -120,19 +126,13 @@ def validate_inputs(root: Path, args: argparse.Namespace) -> None:
 
     for phenotype in args.phenotypes:
         for effect in args.effects:
-            assert_exists(
-                root
-                / "processed"
-                / "genomic_sem_local"
-                / "single_trait_v2_filters"
-                / phenotype
-                / f"{effect}.sumstats.gz"
-            )
+            assert_exists(args.input_dir / phenotype / f"{effect}.sumstats.gz")
 
     for chromosome in range(1, 23):
         assert_exists(Path(f"{baseline}{chromosome}.l2.ldscore.gz"))
         assert_exists(Path(f"{baseline}{chromosome}.l2.M"))
         assert_exists(Path(f"{baseline}{chromosome}.l2.M_5_50"))
+        assert_exists(Path(f"{baseline}{chromosome}.annot.gz"))
         assert_exists(Path(f"{frequency}{chromosome}.frq"))
         assert_exists(Path(f"{weights}{chromosome}.l2.ldscore.gz"))
         for cahoy_id in (*CAHOY_LABELS, "control"):
@@ -140,6 +140,7 @@ def validate_inputs(root: Path, args: argparse.Namespace) -> None:
             assert_exists(Path(f"{prefix}.ldscore.gz"))
             assert_exists(Path(f"{prefix}.M"))
             assert_exists(Path(f"{prefix}.M_5_50"))
+            assert_exists(cahoy / f"Cahoy.{cahoy_id}.{chromosome}.annot.gz")
 
 
 def build_jobs(root: Path, args: argparse.Namespace) -> list[Job]:
@@ -165,14 +166,7 @@ def build_jobs(root: Path, args: argparse.Namespace) -> list[Job]:
 
     for phenotype in args.phenotypes:
         for effect in args.effects:
-            sumstats = (
-                root
-                / "processed"
-                / "genomic_sem_local"
-                / "single_trait_v2_filters"
-                / phenotype
-                / f"{effect}.sumstats.gz"
-            )
+            sumstats = args.input_dir / phenotype / f"{effect}.sumstats.gz"
             out_dir = args.output_dir / phenotype
             common = (
                 str(args.python),

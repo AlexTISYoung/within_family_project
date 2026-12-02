@@ -73,7 +73,9 @@
         "Exclude Botnia EA and FinnGen ADHD",
         "Retain separate DGE, average NTC, population and sampling-covariance fields"
       ],
-      "availability": "Aggregate outputs may be retained; cohort manifests and GWAS files are required for a full rerun."
+      "availability": "Main meta_v2 summary statistics released through the SSGAC portal (December 2026); GWAS files remain excluded from Git. See docs/ssgac_sumstats.md for download mapping and analysis instructions.",
+      "download_url": "https://thessgac.com/papers/18",
+      "download_mapping": "config/ssgac_meta_v2_files.json"
     },
     "eur_covariance_meta": {
       "requirements": [

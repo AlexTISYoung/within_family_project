@@ -81,7 +81,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", required=True, type=Path, help="cross_trait_results_numeric.tsv")
     parser.add_argument("--output", required=True, type=Path, help="XLSX output path")
-    parser.add_argument("--sheet-name", default="Supplementary Table 7", help="Worksheet title")
+    parser.add_argument("--sheet-name", default="Supplementary Table 9", help="Worksheet title")
     return parser.parse_args()
 
 

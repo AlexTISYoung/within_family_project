@@ -1,0 +1,10 @@
+{
+  "description": "Trait-level population prevalences used for the 11 eligible binary-trait liability conversions; no SNP or participant records.",
+  "source_artifact": "h2_liability_prevalence_factors.tsv",
+  "source_sha256": "a92231e1998faa850266b2881b073f535bbc5934f6ab11c9bf8ade2d00ef9ff4",
+  "file": "liability_prevalences.tsv",
+  "sha256": "99b4d25278a8298df92693dabeba4f1ab24f3af6a76b8f7b3d2dccde7a37bf3c",
+  "sample_prevalence": 0.5,
+  "scope": "The submitted effective-N > 5000 analysis excludes cannabis; mdd is not a registry trait. Only the 11 binary traits used by the manuscript fits are included.",
+  "validation": "All values agree with the recorded analysis prevalence input. The alcohol_use_disorder key maps to aud in the existing code."
+}

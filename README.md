@@ -2,6 +2,8 @@
 
 Code and aggregate results for the manuscript submitted on 20 November 2026. The release is limited to analyses reported in the main text, supplementary figures, supplementary tables and supplementary note. [The target inventory](config/manuscript_targets.json) maps 43 numbered and narrative targets to code, inputs and known limitations.
 
+The main European-ancestry `meta_v2` summary statistics (34 phenotypes) are now available from the [SSGAC data portal, December 2026 release](https://thessgac.com/papers/18). [Download and reproduction instructions](docs/ssgac_sumstats.md) cover filename mapping, input checks, heritability, cross-trait correlations, baseline-LD and functional enrichment.
+
 GWAS summary-statistic files and participant-level inputs are external. Relevant aggregate statistics, figures, simulation summaries and spreadsheets are included. Cross-mate analyses are maintained in the separate repository identified by the manuscript.
 
 ## Contents

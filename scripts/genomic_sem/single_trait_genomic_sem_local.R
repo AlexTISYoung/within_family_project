@@ -12,16 +12,36 @@ script_path <- normalizePath(script_path, mustWork = TRUE)
 project_root <- normalizePath(file.path(dirname(script_path), "..", ".."), mustWork = TRUE)
 
 args <- commandArgs(trailingOnly = TRUE)
+if ("--help" %in% args) {
+  cat(paste(
+    "Usage: Rscript single_trait_genomic_sem_local.R [options]",
+    "  --phenotypes=height,bmi  Select phenotype codes (default: all 34)",
+    "  --v2-filters            Use submitted S4 effective-N, MAF and P filters",
+    "  --munge-only            Write direct/population sumstats; skip LDSC and h2 compilation",
+    "  --without-reference     Fit only direct/population effects, without reference GWAS",
+    "  --check-files           Check only the inputs required by the selected mode",
+    "  --force-munge           Rebuild existing direct/population sumstats",
+    "  --force-ldsc            Refit existing LDSC/h2 outputs",
+    "Inputs: GENOMIC_SEM_META_V2_DIR (default: repository data/meta_v2),",
+    "        GENOMIC_SEM_REF_DIR (HM3 and, for fits, LD scores), SHEET3_V2_XLSX",
+    "Outputs: GENOMIC_SEM_OUT_DIR (use a separate directory for each analysis mode).",
+    "Meta inputs: <trait>_meta_v2.sumstats.gz or <trait>/meta_v2.sumstats.gz;",
+    "            providing both for the same trait is an error.",
+    "Native columns include direct_P and population_P; other schemas are not inferred.",
+    sep = "\n"), "\n")
+  quit(status = 0)
+}
 check_only <- "--check-files" %in% args
+munge_only <- "--munge-only" %in% args
+without_reference <- "--without-reference" %in% args
 force_munge <- "--force-munge" %in% args
 force_ldsc <- "--force-ldsc" %in% args
 use_v2_filters <- "--v2-filters" %in% args
 phenotype_arg <- grep("^--phenotypes=", args, value = TRUE)
 
-home <- Sys.getenv("HOME")
 meta_dir <- Sys.getenv(
   "GENOMIC_SEM_META_V2_DIR",
-  unset = file.path(home, "Dropbox", "Within-Family Project", "meta_v2")
+  unset = file.path(project_root, "data", "meta_v2")
 )
 ref_dir <- Sys.getenv(
   "GENOMIC_SEM_REF_DIR",
@@ -33,6 +53,9 @@ out_base <- Sys.getenv(
 )
 if (use_v2_filters && !nzchar(Sys.getenv("GENOMIC_SEM_OUT_DIR"))) {
   out_base <- file.path(project_root, "processed", "genomic_sem_local", "single_trait_v2_filters")
+}
+if (without_reference && !nzchar(Sys.getenv("GENOMIC_SEM_OUT_DIR"))) {
+  out_base <- paste0(out_base, "_without_reference")
 }
 meta_results_path <- Sys.getenv(
   "META_RESULTS_XLSX",
@@ -95,9 +118,19 @@ reference_path <- function(pheno) {
 }
 
 meta_path <- function(pheno) {
-  override <- file.path(ref_dir, "meta_v2_overrides", paste0(pheno, "_meta_v2.sumstats.gz"))
-  if (file.exists(override)) return(override)
-  file.path(meta_dir, paste0(pheno, "_meta_v2.sumstats.gz"))
+  candidates <- c(
+    file.path(meta_dir, paste0(pheno, "_meta_v2.sumstats.gz")),
+    file.path(meta_dir, pheno, "meta_v2.sumstats.gz")
+  )
+  present <- candidates[file.exists(candidates)]
+  if (length(present) > 1L) {
+    stop("Ambiguous meta_v2 inputs for ", pheno, ": ", paste(present, collapse = "; "),
+         ". Keep exactly one flat or nested input in GENOMIC_SEM_META_V2_DIR.")
+  }
+  if (length(present)) return(present[[1]])
+  # Use the flat path in missing-file diagnostics; both accepted layouts are
+  # described by --help. Never substitute a file from the reference directory.
+  candidates[[1]]
 }
 
 required_files <- c(
@@ -107,10 +140,12 @@ required_files <- c(
 if (use_v2_filters) {
   required_files <- c(required_files, sheet3_v2 = sheet3_v2_path)
 }
-ref_files <- vapply(phenotypes, reference_path, character(1))
-ref_files <- ref_files[!is.na(ref_files)]
-required_files <- c(required_files, setNames(ref_files, paste0(names(ref_files), "_reference")))
-required_dirs <- c(ldsc_reference_dir = ldsc_dir)
+if (!munge_only && !without_reference) {
+  ref_files <- vapply(phenotypes, reference_path, character(1))
+  ref_files <- ref_files[!is.na(ref_files)]
+  required_files <- c(required_files, setNames(ref_files, paste0(names(ref_files), "_reference")))
+}
+required_dirs <- if (munge_only) character() else c(ldsc_reference_dir = ldsc_dir)
 
 missing_files <- required_files[!file.exists(required_files)]
 missing_dirs <- required_dirs[!dir.exists(required_dirs)]
@@ -128,12 +163,15 @@ if (length(missing_files) || length(missing_dirs)) {
 message("meta_v2 directory: ", meta_dir)
 message("Reference dir: ", ref_dir)
 message("Output base: ", out_base)
+message("Mode: ", if (munge_only) "munge only" else if (without_reference) "direct/population LDSC" else "LDSC with available reference GWAS")
 if (use_v2_filters) {
   message("Using v2 LDSC-style filters from: ", sheet3_v2_path)
 }
-if (file.exists(meta_results_path)) {
+if (!munge_only && file.exists(meta_results_path)) {
   message("Metadata workbook: ", meta_results_path)
-} else {
+} else if (!munge_only && use_v2_filters) {
+  message("Compile step uses effective-N eligibility from the submitted S4 workbook.")
+} else if (!munge_only) {
   message("Metadata workbook not found; compile step will skip n_eff_median_direct filtering.")
 }
 
@@ -143,7 +181,13 @@ if (check_only) {
 }
 
 dir.create(out_base, recursive = TRUE, showWarnings = FALSE)
-ldsc <- paste0(normalizePath(ldsc_dir, mustWork = TRUE), .Platform$file.sep)
+out_base <- normalizePath(out_base, mustWork = TRUE)
+meta_dir <- normalizePath(meta_dir, mustWork = TRUE)
+ref_dir <- normalizePath(ref_dir, mustWork = TRUE)
+hm3 <- normalizePath(hm3, mustWork = TRUE)
+if (!munge_only) {
+  ldsc <- paste0(normalizePath(ldsc_dir, mustWork = TRUE), .Platform$file.sep)
+}
 
 format_sheet3_phenotype <- function(label) {
   normalized <- str_to_lower(str_squish(label))
@@ -273,6 +317,12 @@ munge_meta_v2 <- function(pheno, meta_file, out_dir, hm3_file, force = FALSE) {
     "SNP", "freq", "A1", "A2", "direct_N", "direct_Z", "direct_P",
     "population_N", "population_Z", "population_P"
   )
+  missing_columns <- setdiff(needed, names(fread(meta_file, nrows = 0)))
+  if (length(missing_columns)) {
+    stop("Missing native meta_v2 column(s) in ", meta_file, ": ",
+         paste(missing_columns, collapse = ", "),
+         ". Expected direct_P/population_P; alternative schemas are not inferred.")
+  }
   meta <- fread(meta_file, select = needed)
 
   direct_temp <- file.path(out_dir, "directmunged_temp.sumstats")
@@ -364,7 +414,7 @@ run_single_trait <- function(pheno) {
 
   munged <- munge_meta_v2(pheno, meta_path(pheno), out_dir, hm3, force = force_munge)
   ref_ss <- reference_path(pheno)
-  has_reference <- !is.na(ref_ss)
+  has_reference <- !without_reference && !is.na(ref_ss)
   traits <- c(unname(munged[["direct"]]), unname(munged[["population"]]))
   trait_names <- c(paste0(pheno, "_direct"), paste0(pheno, "_pop"))
   if (has_reference) {
@@ -490,9 +540,18 @@ compile_h2_results <- function() {
 
 for (pheno in phenotypes) {
   message("Starting ", pheno)
-  run_single_trait(pheno)
+  if (munge_only) {
+    munge_meta_v2(pheno, meta_path(pheno), file.path(out_base, pheno), hm3,
+                  force = force_munge)
+  } else {
+    run_single_trait(pheno)
+  }
   message("Finished ", pheno)
 }
 
-compiled <- compile_h2_results()
-print(compiled)
+if (!munge_only) {
+  compiled <- compile_h2_results()
+  print(compiled)
+} else {
+  message("Munging complete; no LDSC fits or h2 result compilation were run.")
+}
