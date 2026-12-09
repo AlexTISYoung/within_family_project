@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "manifest_id": "additional-meta-inputs-2026-12-09",
+  "description": "Additional old_finn_ukb covariance and leave-MCS-out PGI meta-analysis inputs. GWAS files remain external to Git.",
+  "additional_file_count": 40,
+  "additional_total_bytes": 57808172943,
+  "checksum_scope": "Additional file hashes cover exact compressed bytes. Portal aliases require exact decompressed-text SHA-256 and byte-count matches.",
+  "provenance_limitations": [
+    "Checksums identify recovered input bytes; they do not independently establish historical cohort composition.",
+    "Current leave-MCS-out configurations and historical PGI launchers were recovered; original meta-generation execution logs and checksummed creation manifests were not located.",
+    "The two portal alias checksums identify the expected analysis content; a matching portal download must be verified before use."
+  ],
+  "portal_url": "https://thessgac.com/papers/18",
+  "additional_files": [
+    {
+      "variant": "nomcs",
+      "trait": "adhd",
+      "path": "nomcs/adhd/meta_v2_nomcs.sumstats.gz",
+      "bytes": 607469907,
+      "sha256": "ba6fe84b12f959bdb93ffa6cc81294e0c6c904dc45b45dbd0eca9fce4c13e415"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "agemenarche",
+      "path": "nomcs/agemenarche/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1572331086,
+      "sha256": "c526e4c7ce86e18ddda5756da773d29e0509c6bc1cbb757a4283ee3876a0624a"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "bmi",
+      "path": "nomcs/bmi/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1911235930,
+      "sha256": "c069f2488db97decdfc0ecb950c1011991b3ec77d4179dbe6af8a2c5321db244"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "cognition",
+      "path": "nomcs/cognition/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1717124663,
+      "sha256": "34f1090c98982121ea61aa22bf08be4df8a7ec6ba711d82eea72c73a2f75a2f5"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "depsymp",
+      "path": "nomcs/depsymp/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1621200052,
+      "sha256": "65594883d7f0fd0308a3ef19b38bcafb0a2fd3030b92c357b1534e2783ade684"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "dpw",
+      "path": "nomcs/dpw/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1649602290,
+      "sha256": "c71e16472d4cb3c701d2547e53c37a82d43342de20ba5e41019d7ff33da673d1"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "eversmoker",
+      "path": "nomcs/eversmoker/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1912045404,
+      "sha256": "3ec811a08c7d794dc2f50cf83d5e08e105d9da58119b74921a83b7c04c9ac400"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "health",
+      "path": "nomcs/health/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1424339249,
+      "sha256": "3d60ab655dbe64df936078f2192d811836fb1df5ff9a4bc71b39fc0ac167138c"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "height",
+      "path": "nomcs/height/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1913813889,
+      "sha256": "cab145cc8a1631d4e0aefc458a0a44583c3a4441a76dd6772a496c3c7e275382"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "hhincome",
+      "path": "nomcs/hhincome/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1284742533,
+      "sha256": "28d5a3551d0ba2371db89bcb474deeeb5f904b5263871462ba566159513c54a8"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "neuroticism",
+      "path": "nomcs/neuroticism/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1712865735,
+      "sha256": "6157045aa450370267fa76230df5f144387803be475d619a8ea07e3e865e05a8"
+    },
+    {
+      "variant": "nomcs",
+      "trait": "swb",
+      "path": "nomcs/swb/meta_v2_nomcs.sumstats.gz",
+      "bytes": 1658000703,
+      "sha256": "4dc3020415d266acd64ba83e7ebd53984aabfa51ead17b92af7672e7b1097933"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "aafb",
+      "path": "old_finn_ukb/aafb/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1605731132,
+      "sha256": "3317fea1fa64cfee2d4d3e3d92c26a8e0746f4da1d3f8e17be63887b446118bd"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "agemenarche",
+      "path": "old_finn_ukb/agemenarche/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1272855374,
+      "sha256": "a96d0acb90101e6aff1c0481c1e87cbb5a111b8887b944ee3601b90c8cc19545"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "asthma",
+      "path": "old_finn_ukb/asthma/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1349748473,
+      "sha256": "81e9afda6b81e919a58798e97dbcf2b27ba9ae4682cafce1136defc5d1ac99c4"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "bmi",
+      "path": "old_finn_ukb/bmi/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1813161540,
+      "sha256": "7f2662e827c8555fc4064528fb1549b1108965de14ee1e38aaf4cd8e78cbc158"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "bpd",
+      "path": "old_finn_ukb/bpd/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1390559564,
+      "sha256": "d254f4fff65535a1eff80695dc631e6e339335e06f0a0a06c71adbb10decb018"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "bps",
+      "path": "old_finn_ukb/bps/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1464616140,
+      "sha256": "813e7adc63c116f0dc624f6492002af04fd7212c2ac60f7f720a7636abbf2766"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "cognition",
+      "path": "old_finn_ukb/cognition/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1539163426,
+      "sha256": "3ba2e3dfc7002fdcec7e26b79020771be61a61a29168a16d0e4c39df84fca2ce"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "cpd",
+      "path": "old_finn_ukb/cpd/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1318691614,
+      "sha256": "c599be6eddbaad0d8711b63268c401d2954c21d57c1fcefe2dcefc67dffd4c1c"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "depression",
+      "path": "old_finn_ukb/depression/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1948170084,
+      "sha256": "7308439fe204bf9b03b38136797d2de07ce835a9e47feb420091baf721d5ba43"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "depsymp",
+      "path": "old_finn_ukb/depsymp/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1422177519,
+      "sha256": "0f4aa06adda6e3eed2115143946680242ccfa3ceb2612a515b28baadba69fdab"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "dpw",
+      "path": "old_finn_ukb/dpw/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1461567214,
+      "sha256": "12d24ae88ae0e23f161b5095de6f90094caa2ed4b353d6d4c5f276e6f7a4319a"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "ea",
+      "path": "old_finn_ukb/ea/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1732150657,
+      "sha256": "466e42b8e2b04520dff305036285065614f519e68b0adb9ca650aa75a3750446"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "eczema",
+      "path": "old_finn_ukb/eczema/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1397788801,
+      "sha256": "d8fbfff78bc042677eae464ace456f903c5453bdfcd88b9842af75e96712e88e"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "eversmoker",
+      "path": "old_finn_ukb/eversmoker/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1912774502,
+      "sha256": "1376b481693631f504ec7ecb2383f352066bab3b660a4f827ba18bef0042f52a"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "fev",
+      "path": "old_finn_ukb/fev/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 899328619,
+      "sha256": "e09bea5800cf9ca3b41a54ec953759436aa4978ff6a94433578f23e392119b18"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "hayfever",
+      "path": "old_finn_ukb/hayfever/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1388509395,
+      "sha256": "f869ef8e8c4da4c6cac1fb81de954cb19c3dd6149c9b8469b0a42b22c9b3f593"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "hdl",
+      "path": "old_finn_ukb/hdl/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1638290768,
+      "sha256": "91b5fbd66ff630c1cc404e0b1436b6f90d1c3a749f23edd36518b352c78493ab"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "health",
+      "path": "old_finn_ukb/health/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1057381842,
+      "sha256": "e0aac11ceed4e7f6a21105cd1c4812fef0a840cd4209e5d12c8afd39a97915c1"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "height",
+      "path": "old_finn_ukb/height/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1816267100,
+      "sha256": "54a5e21a3c1eb71645b3ac6b2c5accf757e7b55b3af58e96ce964fceaac215d3"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "hhincome",
+      "path": "old_finn_ukb/hhincome/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 734322114,
+      "sha256": "0177950c243fd67da98ff3595932cacd83986960a5a77e4052b4b170b80f803a"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "income",
+      "path": "old_finn_ukb/income/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 726198603,
+      "sha256": "655416602ce2d1c8c25ebb0b35efa409f5e4c5623a355fd142c77a7595a4bae5"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "migraine",
+      "path": "old_finn_ukb/migraine/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1349447411,
+      "sha256": "a04bc15c005744b5672df838e4a1b85eaa0a7caa5c1e7ccb5844c009dc6da1fd"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "morningperson",
+      "path": "old_finn_ukb/morningperson/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 359876382,
+      "sha256": "c81f60aa7451ea25cba567ec9be5f9ead204cb930e9b90bbccf2ecda01e0cea2"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "nchildren",
+      "path": "old_finn_ukb/nchildren/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1496331013,
+      "sha256": "89e31c82f3a03e2d1b3582f78cb09512c71d6bbeebd86ea5c3c238aa69900b70"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "nearsight",
+      "path": "old_finn_ukb/nearsight/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 872073798,
+      "sha256": "97c61546376963d62b483ff4d6dfc1f4d8f3a3499928faab9f706f0679a0658b"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "neuroticism",
+      "path": "old_finn_ukb/neuroticism/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1527212930,
+      "sha256": "caf88436e92adb12a2866828458ff7c476ca4359cf523b1f7e5ff3e4a0c9bd98"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "nonhdl",
+      "path": "old_finn_ukb/nonhdl/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1883018996,
+      "sha256": "3c1d18d9ddf514e368c4135c612371f1e269721c87b0bc5279afdc8f76043d92"
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "swb",
+      "path": "old_finn_ukb/swb/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 1445986491,
+      "sha256": "a0658a205d5c0f3f76c4218b2ffbaabf4c058c8106423837485e375c94ecdff0"
+    }
+  ],
+  "portal_aliases": [
+    {
+      "variant": "nomcs",
+      "trait": "ea",
+      "path": "nomcs/ea/meta_v2_nomcs.sumstats.gz",
+      "portal_filename": "tan_2024_educational_attainment.gz",
+      "uncompressed_bytes": 4184188104,
+      "uncompressed_sha256": "0d2c824970aa07e1c3ea2956ebec6131f692def95237456006d3ec477236f56b",
+      "distribution_identity": "Requires matching a downloaded portal file; not yet verified against a distribution copy."
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "adhd",
+      "path": "old_finn_ukb/adhd/meta_v2_old_finn_ukb.sumstats.gz",
+      "portal_filename": "tan_2024_adhd.gz",
+      "uncompressed_bytes": 2590513137,
+      "uncompressed_sha256": "3357022cd4b35cfb2e85a0f893e0e87c3991240c4c99cb023b51839aafe3917e",
+      "distribution_identity": "Requires matching a downloaded portal file; not yet verified against a distribution copy."
+    }
+  ],
+  "covariance": {
+    "traits": [
+      "aafb",
+      "adhd",
+      "agemenarche",
+      "asthma",
+      "bmi",
+      "bpd",
+      "bps",
+      "cognition",
+      "cpd",
+      "depression",
+      "depsymp",
+      "dpw",
+      "ea",
+      "eczema",
+      "eversmoker",
+      "fev",
+      "hayfever",
+      "hdl",
+      "health",
+      "height",
+      "hhincome",
+      "income",
+      "migraine",
+      "morningperson",
+      "nchildren",
+      "nearsight",
+      "neuroticism",
+      "nonhdl",
+      "swb"
+    ],
+    "average_basis_traits": [
+      "income"
+    ],
+    "scope": "29 of the 32 submitted covariance traits; not a complete reproduction of Figure 1/Table S4."
+  },
+  "variant_provenance": {
+    "old_finn_ukb": "Recovered covariance configurations use the non-unified FinnGen and UKB analysis variant, distinct from the main meta_v2 release.",
+    "nomcs": "Recovered configurations omit MCS. For depressive symptoms, another contributor also differs from the main configuration; this input is not reconstructed by simply dropping MCS from the main release."
+  }
+}

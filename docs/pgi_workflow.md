@@ -2,6 +2,8 @@
 
 `workflows/pgi.py` replaces the historical trait-specific PRS-CS and scoring launchers for the submitted MCS validation. It constructs both direct-effect and population-effect PGIs for the 13 eligible traits. It does not run the older UKB, SBayesR or clumped-PGI analyses.
 
+Verify the 13 discovery inputs with the [additional input guide](additional_meta_inputs.md).
+
 Copy `config/pgi.example.json` to a local configuration and supply the external input paths and Python environments. Relative paths in this configuration resolve against the configuration file's directory. Keep the local configuration and all GWAS inputs outside the release. `discovery_provenance` must identify the actual leave-MCS-out discovery manifest; the assertion and filename alone cannot prove that MCS was excluded.
 
 The recovered leave-MCS-out files use the layout `<trait>/meta_v2_nomcs.sumstats.gz`. Set each configuration `sumstats` entry to its corresponding file; these are distinct from the main `meta_v2` release. Inputs must have whitespace-separated columns `SNP`, `A1`, `A2`, `chromosome`, `pos`, `direct_Beta`, `direct_N`, `population_Beta` and `population_N`, plus `direct_P` and `population_P`. The historical names `direct_pval` and `population_pval` are also accepted, independently for each effect; `_P` takes precedence if both names are present.

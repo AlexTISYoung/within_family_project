@@ -6,6 +6,8 @@ The filenames retain `tan_2024_` even for this December 2026 release. For exampl
 
 This guide starts from the released meta-analysis. It covers direct/population heritability and cross-trait genetic correlations, the baseline-LD comparison, and EA/height functional enrichment. It preserves the effect definitions and filters used by the manuscript code. The existing [target inventory](../config/manuscript_targets.json) describes the scope of the other analysis entry points. CKB and analyses requiring unreleased contributing-cohort GWAS are outside the intended public rerun pipeline; their methods code is retained separately. Released single-cohort meta-analysis results remain usable in this guide. The independent UKB BOLT comparison is outside that restriction. See [public reproduction scope](manuscript_scope.md#public-reproduction-scope). A successful rerun of the steps below does not establish that every manuscript analysis has been reproduced.
 
+For covariance fits and PGI discovery, follow the [additional input guide](additional_meta_inputs.md). Two of those inputs can use a main SSGAC file after the helper checks its decompressed content.
+
 ## 1. Prepare the downloaded files
 
 Run commands from the repository root, using Bash or a compatible shell. Keep the unmodified portal downloads in `data/ssgac_downloads/` or another local directory. Both `data/` and `processed/` are ignored by Git. No GWAS files should be committed, including the intermediate files generated below.

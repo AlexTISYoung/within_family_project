@@ -86,7 +86,9 @@
         "Inverse-LD weighting; 200 refitted blocks",
         "24 nonsingular eligible traits for tests; retain all 32 eligible traits in tables"
       ],
-      "availability": "Preserve aggregate fits, covariance matrices, jackknife summaries and plots; exclude per-SNP GWAS files."
+      "availability": "Preserve aggregate fits, covariance matrices, jackknife summaries and plots; exclude per-SNP GWAS files.",
+      "input_manifest": "config/additional_meta_inputs.json",
+      "input_guide": "docs/additional_meta_inputs.md"
     },
     "eur_no_mcs": {
       "requirements": [
@@ -94,7 +96,9 @@
         "Both DGE and population PRS-CS weights",
         "EUR UKB PRS-CS LD reference and matching SNP identities"
       ],
-      "availability": "GWAS inputs external; weight provenance must identify leave-MCS-out discovery."
+      "availability": "GWAS inputs external; weight provenance must identify leave-MCS-out discovery.",
+      "input_manifest": "config/additional_meta_inputs.json",
+      "input_guide": "docs/additional_meta_inputs.md"
     },
     "external_bolt": {
       "requirements": [
