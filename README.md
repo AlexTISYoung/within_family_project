@@ -39,6 +39,8 @@ python workflows/reproduce.py summaries
 
 `tables` rebuilds Supplementary Tables 3 and 11 from the released simulation and PGI aggregates, using the submitted workbook for metadata and formatting. It preserves the submission's blank and undefined cells.
 
+Supplementary Tables 1–2 and Supplementary Figure 7 have separate [reproduction commands](docs/cohort_aggregate_reproduction.md) using the included cohort aggregates. The table builder reproduces all submitted cells, preserving Table 1 metadata and three effective sample sizes from the workbook. The figure command refits the two random-effects models from the seven displayed cohorts. These routes do not require cohort GWAS; upstream cohort estimation remains outside public scope.
+
 The repository workbook has exactly the submitted worksheet contents and formatting. Only Excel's embedded absolute-folder metadata was removed; original and release checksums are recorded in [its provenance receipt](results/submitted/provenance.json). Original source documents were left unchanged.
 
 ## Rerun analyses with external inputs

@@ -1,0 +1,205 @@
+phenotype	input_key	source_file	median_effective_n_direct_hm3	median_effective_n_population_hm3	n_hm3_rows	n_source_rows	n_snps_pre_qc	n_snps_post_qc	status	effective_n_method
+aafb	ipsych	aggregate:aafb:ipsych	620.0	1765.0	334601		1571201	1559156	ok	source_n_columns_or_population_covariance
+aafb	R12	aggregate:aafb:R12	53507.0	214130.0	978427		1168452	978465	ok	source_n_columns_or_population_covariance
+adhd	geisinger	aggregate:adhd:geisinger	2896.0	5856.0	172241		11141361	706711	ok	v2_binary_scaled_saved_median
+adhd	ipsych	aggregate:adhd:ipsych	25460.0	53260.0	334784		1575963	1562010	ok	v2_binary_scaled_saved_median
+agemenarche	dutchtwin	aggregate:agemenarche:dutchtwin	1816.0	3366.0	251819		3520061	955172	ok	source_n_columns_or_population_covariance
+adhd	ft	aggregate:adhd:ft	168.0	456.0	745977		4041471	4013935	ok	v2_binary_scaled_saved_median
+aafb	eb	aggregate:aafb:eb	9723.0	25651.0	546462		8381066	3264352	ok	source_n_columns_or_population_covariance
+asthma	R12	aggregate:asthma:R12	28456.0	151784.0	978550		1168452	978587	ok	v2_binary_scaled_saved_median
+aafb	qimr	aggregate:aafb:qimr	1835.0	3646.0	792819		4555909	4478898	ok	source_n_columns_or_population_covariance
+asthma	geisinger	aggregate:asthma:geisinger	10208.0	26272.0	172250		11141361	706766	ok	v2_binary_scaled_saved_median
+asthma	dutchtwin	aggregate:asthma:dutchtwin	800.0	1652.0	251772		3520061	954648	ok	v2_binary_scaled_saved_median
+asthma	ipsych	aggregate:asthma:ipsych	1916.0	5276.0	334784		1571201	1562002	ok	v2_binary_scaled_saved_median
+aud	R12	aggregate:aud:R12	17444.0	95952.0	978591		1168452	978628	ok	v2_binary_scaled_saved_median
+asthma	eb	aggregate:asthma:eb	11136.0	29272.0	546616		8381066	3268086	ok	v2_binary_scaled_saved_median
+bmi	R12	aggregate:bmi:R12	68774.0	341874.0	978522		1168452	978560	ok	source_n_columns_or_population_covariance
+bmi	str	aggregate:bmi:str	1752.0	4598.0	256882		2104496	1456720	ok	source_n_columns_or_population_covariance
+agemenarche	qimr	aggregate:agemenarche:qimr	2454.0	4843.0	793182		4555909	4484641	ok	source_n_columns_or_population_covariance
+bmi	geisinger	aggregate:bmi:geisinger	16544.0	35380.0	172689		11141361	706808	ok	source_n_columns_or_population_covariance
+bmi	dutchtwin	aggregate:bmi:dutchtwin	2933.0	5083.0	251809		3520061	955214	ok	source_n_columns_or_population_covariance
+bmi	ll	aggregate:bmi:ll	5961.0	12637.0	533645		2891216	2855318	ok	source_n_columns_or_population_covariance
+bmi	mt	aggregate:bmi:mt	568.0	1636.0	694343		2830495	2809999	ok	source_n_columns_or_population_covariance
+bmi	eb	aggregate:bmi:eb	23496.0	56315.0	546571		8381066	3266821	ok	source_n_columns_or_population_covariance
+bpd	dutchtwin	aggregate:bpd:dutchtwin	617.0	1051.0	251658		3520061	953509	ok	source_n_columns_or_population_covariance
+bpd	geisinger	aggregate:bpd:geisinger	14614.0	38040.0	172690		11141361	706813	ok	source_n_columns_or_population_covariance
+bmi	fhs	aggregate:bmi:fhs	2939.0	5137.0	619386		2830053	2808363	ok	source_n_columns_or_population_covariance
+bps	dutchtwin	aggregate:bps:dutchtwin	588.0	1058.0	251656		3520061	953446	ok	source_n_columns_or_population_covariance
+bpd	botnia	aggregate:bpd:botnia	2930.0	5336.0	800654		4631028	4573978	ok	source_n_columns_or_population_covariance
+bmi	qimr	aggregate:bmi:qimr	5787.0	8927.0	793097		4555909	4485805	ok	source_n_columns_or_population_covariance
+bps	geisinger	aggregate:bps:geisinger	14669.0	37906.0	172690		11141361	706813	ok	source_n_columns_or_population_covariance
+bpd	fhs	aggregate:bpd:fhs	2775.0	5441.0	619410		2830053	2808426	ok	source_n_columns_or_population_covariance
+bps	mt	aggregate:bps:mt	450.0	1613.0	694231		2830495	2809278	ok	source_n_columns_or_population_covariance
+bps	ft	aggregate:bps:ft	266.0	501.0	745944		4046219	4017925	ok	source_n_columns_or_population_covariance
+cannabis	dt	aggregate:cannabis:dt	1120.0	2088.0	251783		3520061	955157	ok	v2_binary_scaled_saved_median
+cognition	lifelines	aggregate:cognition:lifelines	3273.0	7847.0	533504		2891216	2852552	ok	source_n_columns_or_population_covariance
+bps	botnia	aggregate:bps:botnia	2850.0	5467.0	800664		4631028	4574190	ok	source_n_columns_or_population_covariance
+cognition	str	aggregate:cognition:str	1215.0	3169.0	256744		2102019	1455615	ok	source_n_columns_or_population_covariance
+bps	fhs	aggregate:bps:fhs	2768.0	5457.0	619410		2830053	2808429	ok	source_n_columns_or_population_covariance
+copd	R12	aggregate:copd:R12	15492.0	85236.0	978597		1168452	978635	ok	v2_binary_scaled_saved_median
+cognition	mt	aggregate:cognition:mt	418.0	620.0	696695		2830495	2806031	ok	source_n_columns_or_population_covariance
+cognition	ft	aggregate:cognition:ft	338.0	648.0	745832		4047374	4017925	ok	source_n_columns_or_population_covariance
+cpd	dutchtwin	aggregate:cpd:dutchtwin	721.0	1438.0	251680		3520061	953713	ok	source_n_columns_or_population_covariance
+cpd	str	aggregate:cpd:str	1068.0	3138.0	256801		2103459	1455081	ok	source_n_columns_or_population_covariance
+cpd	ft	aggregate:cpd:ft	1006.0	2223.0	746728		4063031	4033255	ok	source_n_columns_or_population_covariance
+cpd	mt	aggregate:cpd:mt	503.0	236.0	695317		2830495	2785359	ok	source_n_columns_or_population_covariance
+depression	R12	aggregate:depression:R12	39980.0	213612.0	978585		1168452	978623	ok	v2_binary_scaled_saved_median
+cognition	qimr	aggregate:cognition:qimr	1741.0	2723.0	791094		4555909	4476903	ok	source_n_columns_or_population_covariance
+cpd	fhs	aggregate:cpd:fhs	2887.0	5108.0	619361		2830053	2808210	ok	source_n_columns_or_population_covariance
+depression	ipsych	aggregate:depression:ipsych	3824.0	10584.0	689508		3640649	3608475	ok	v2_binary_scaled_saved_median
+depression	eb	aggregate:depression:eb	20436.0	53312.0	546615		8381066	3268005	ok	v2_binary_scaled_saved_median
+dpw	dutchtwin	aggregate:dpw:dutchtwin	1539.0	3076.0	251827		3520061	954700	ok	source_n_columns_or_population_covariance
+depsymp	fhs	aggregate:depsymp:fhs	2694.0	5517.0	619410		2830053	2808531	ok	source_n_columns_or_population_covariance
+dpw	str	aggregate:dpw:str	2679.0	7390.0	256986		2107221	1457715	ok	source_n_columns_or_population_covariance
+depression	geisinger	aggregate:depression:geisinger	13708.0	34268.0	909114		11141361	5621719	ok	v2_binary_scaled_saved_median
+depsymp	qimr	aggregate:depsymp:qimr	1634.0	3624.0	792998		4555909	4479745	ok	source_n_columns_or_population_covariance
+dpw	mt	aggregate:dpw:mt	282.0	1773.0	694046		2830495	2806976	ok	source_n_columns_or_population_covariance
+ea	str	aggregate:ea:str	4204.0	9438.0	257052		2108779	1459748	ok	source_n_columns_or_population_covariance
+ea	ft	aggregate:ea:ft	4068.0	5282.0	746890		4067790	4038012	ok	source_n_columns_or_population_covariance
+dpw	fhs	aggregate:dpw:fhs	2600.0	5262.0	619399		2830053	2808314	ok	source_n_columns_or_population_covariance
+ea	dutchtwin	aggregate:ea:dutchtwin	1497.0	2345.0	251767		3520061	954797	ok	source_n_columns_or_population_covariance
+ea	ll	aggregate:ea:ll	4792.0	9579.0	533590		2891216	2854156	ok	source_n_columns_or_population_covariance
+dpw	qimr	aggregate:dpw:qimr	2755.0	5971.0	792715		4555909	4484020	ok	source_n_columns_or_population_covariance
+ea	eb	aggregate:ea:eb	15093.0	36516.0	546447		8381066	3264119	ok	source_n_columns_or_population_covariance
+ea	geisinger	aggregate:ea:geisinger	2261.0	5825.0	172698		11141361	706735	ok	source_n_columns_or_population_covariance
+ea	ipsych	aggregate:ea:ipsych	1662.0	4173.0	334730		1571201	1560622	ok	source_n_columns_or_population_covariance
+eczema	R12	aggregate:eczema:R12	39760.0	220436.0	978604		1168452	978641	ok	v2_binary_scaled_saved_median
+ea	mt	aggregate:ea:mt	420.0	598.0	696861		2830495	2808203	ok	source_n_columns_or_population_covariance
+eczema	geisinger	aggregate:eczema:geisinger	14100.0	37044.0	172257		11141361	706769	ok	v2_binary_scaled_saved_median
+eczema	ipsych	aggregate:eczema:ipsych	376.0	1040.0	334784		1571201	1562002	ok	v2_binary_scaled_saved_median
+eversmoker	R12	aggregate:eversmoker:R12	48676.0	260032.0	978529		1168452	978569	ok	v2_binary_scaled_saved_median
+eversmoker	mt	aggregate:eversmoker:mt	264.0	600.0	696563		2830495	2803822	ok	v2_binary_scaled_saved_median
+eczema	eb	aggregate:eczema:eb	9332.0	24532.0	546583		8381066	3267475	ok	v2_binary_scaled_saved_median
+ea	qimr	aggregate:ea:qimr	3117.0	5168.0	793113		4555909	4484391	ok	source_n_columns_or_population_covariance
+eversmoker	geisinger	aggregate:eversmoker:geisinger	14892.0	34844.0	172690		11141361	706812	ok	v2_binary_scaled_saved_median
+eversmoker	dutchtwin	aggregate:eversmoker:dutchtwin	2420.0	4452.0	251826		3520061	955144	ok	v2_binary_scaled_saved_median
+eversmoker	lifelines	aggregate:eversmoker:lifelines	5388.0	12040.0	533641		2891216	2855308	ok	v2_binary_scaled_saved_median
+eversmoker	eb	aggregate:eversmoker:eb	20924.0	52368.0	546578		8381066	3266797	ok	v2_binary_scaled_saved_median
+extraversion	str	aggregate:extraversion:str	888.0	2550.0	256703		2101122	1454378	ok	source_n_columns_or_population_covariance
+fev	geisinger	aggregate:fev:geisinger	3410.0	8652.0	172613		11141361	706287	ok	source_n_columns_or_population_covariance
+extraversion	dt	aggregate:extraversion:dt	1993.0	3906.0	251805		3520061	955423	ok	source_n_columns_or_population_covariance
+hayfever	R12	aggregate:hayfever:R12	10232.0	57064.0	978601		1168452	978638	ok	v2_binary_scaled_saved_median
+hayfever	geisinger	aggregate:hayfever:geisinger	13412.0	34676.0	172251		11141361	706767	ok	v2_binary_scaled_saved_median
+hayfever	ipsych	aggregate:hayfever:ipsych	384.0	1172.0	334784		1571201	1562002	ok	v2_binary_scaled_saved_median
+eversmoker	qimr	aggregate:eversmoker:qimr	1492.0	2580.0	792260		4555909	4481184	ok	v2_binary_scaled_saved_median
+hayfever	eb	aggregate:hayfever:eb	4684.0	11788.0	546528		8381066	3266803	ok	v2_binary_scaled_saved_median
+hdl	geisinger	aggregate:hdl:geisinger	11666.0	26703.0	172696		11141361	707024	ok	source_n_columns_or_population_covariance
+hdl	ll	aggregate:hdl:ll	6451.0	13051.0	533641		2891216	2855391	ok	source_n_columns_or_population_covariance
+hdl	ft	aggregate:hdl:ft	349.0	771.0	745988		4050770	4021083	ok	source_n_columns_or_population_covariance
+hdl	dutchtwin	aggregate:hdl:dutchtwin	1831.0	3137.0	251777		3520061	954654	ok	source_n_columns_or_population_covariance
+health	str	aggregate:health:str	1861.0	5204.0	256856		2105482	1456814	ok	source_n_columns_or_population_covariance
+hdl	botnia	aggregate:hdl:botnia	2920.0	4881.0	800517		4631028	4571502	ok	source_n_columns_or_population_covariance
+health	dt	aggregate:health:dt	2622.0	5280.0	251832		3520061	955310	ok	source_n_columns_or_population_covariance
+hdl	fhs	aggregate:hdl:fhs	3084.0	5053.0	619377		2830053	2808151	ok	source_n_columns_or_population_covariance
+height	R12	aggregate:height:R12	82112.0	340696.0	978423		1168452	978461	ok	source_n_columns_or_population_covariance
+height	str	aggregate:height:str	2570.0	5346.0	256882		2104535	1458193	ok	source_n_columns_or_population_covariance
+hdl	qimr	aggregate:hdl:qimr	4838.0	7383.0	793237		4555909	4486115	ok	source_n_columns_or_population_covariance
+health	fhs	aggregate:health:fhs	2767.0	5349.0	619403		2830053	2808416	ok	source_n_columns_or_population_covariance
+height	geisinger	aggregate:height:geisinger	18910.0	35435.0	172232		11141361	706786	ok	source_n_columns_or_population_covariance
+height	mt	aggregate:height:mt	978.0	1500.0	694492		2830495	2810585	ok	source_n_columns_or_population_covariance
+height	ll	aggregate:height:ll	8066.0	12617.0	533958		2891216	2854887	ok	source_n_columns_or_population_covariance
+height	dt	aggregate:height:dt	3786.0	5477.0	251811		3520061	955175	ok	source_n_columns_or_population_covariance
+hhincome	str	aggregate:hhincome:str	936.0	2672.0	256728		2101341	1453781	ok	source_n_columns_or_population_covariance
+height	fhs	aggregate:height:fhs	3780.0	4783.0	619368		2830053	2808033	ok	source_n_columns_or_population_covariance
+hypertension	R12	aggregate:hypertension:R12	60384.0	323944.0	978567		1168452	978604	ok	v2_binary_scaled_saved_median
+height	qimr	aggregate:height:qimr	6854.0	8453.0	793060		4555909	4485732	ok	source_n_columns_or_population_covariance
+height	eb	aggregate:height:eb	36019.0	74147.0	546574		8381066	3268008	ok	source_n_columns_or_population_covariance
+income	mt	aggregate:income:mt	203.0	587.0	696445		2830495	2800992	ok	source_n_columns_or_population_covariance
+income	str	aggregate:income:str	5786.0	14046.0	257036		2108446	1458698	ok	source_n_columns_or_population_covariance
+migraine	R12	aggregate:migraine:R12	17120.0	93884.0	978606		1168452	978644	ok	v2_binary_scaled_saved_median
+migraine	geisinger	aggregate:migraine:geisinger	9368.0	24028.0	172230		11141361	706811	ok	v2_binary_scaled_saved_median
+migraine	ipsych	aggregate:migraine:ipsych	456.0	1392.0	334784		1571201	1562002	ok	v2_binary_scaled_saved_median
+migraine	dt	aggregate:migraine:dt	1284.0	2552.0	251808		3520061	955014	ok	v2_binary_scaled_saved_median
+income	ft	aggregate:income:ft	1492.0	3349.0	746743		4063799	4034095	ok	source_n_columns_or_population_covariance
+morningperson	dutchtwin	aggregate:morningperson:dutchtwin	107.0	221.0	251700		3520061	954323	ok	source_n_columns_or_population_covariance
+nchildren	R12	aggregate:nchildren:R12	50388.0	297630.0	978188		1168452	978225	ok	source_n_columns_or_population_covariance
+nchildren	dutchtwin	aggregate:nchildren:dutchtwin	422.0	761.0	251563		3520061	952696	ok	source_n_columns_or_population_covariance
+nchildren	str	aggregate:nchildren:str	2294.0	6535.0	256945		2106222	1456702	ok	source_n_columns_or_population_covariance
+migraine	eb	aggregate:migraine:eb	103884.0	272136.0	546578		8381066	3267638	ok	v2_binary_scaled_saved_median
+nearsight	ipsych	aggregate:nearsight:ipsych	132.0	408.0	334775		1571201	1561774	ok	v2_binary_scaled_saved_median
+neuroticism	mt	aggregate:neuroticism:mt	392.0	1851.0	694190		2830495	2809971	ok	source_n_columns_or_population_covariance
+neuroticism	ft	aggregate:neuroticism:ft	1572.0	3992.0	746801		4064798	4035109	ok	source_n_columns_or_population_covariance
+nearsight	eb	aggregate:nearsight:eb	21904.0	55324.0	546614		8381066	3268231	ok	v2_binary_scaled_saved_median
+neuroticism	dutchtwin	aggregate:neuroticism:dutchtwin	1984.0	3901.0	251820		3520061	955364	ok	source_n_columns_or_population_covariance
+nonhdl	dutchtwin	aggregate:nonhdl:dutchtwin	1827.0	3139.0	251776		3520061	954653	ok	source_n_columns_or_population_covariance
+nchildren	qimr	aggregate:nchildren:qimr	855.0	1619.0	792537		4555909	4471756	ok	source_n_columns_or_population_covariance
+swb	dutchtwin	aggregate:swb:dutchtwin	1990.0	4009.0	251820		3520061	955496	ok	source_n_columns_or_population_covariance
+nonhdl	botnia	aggregate:nonhdl:botnia	2860.0	4905.0	800551		4631028	4572481	ok	source_n_columns_or_population_covariance
+neuroticism	qimr	aggregate:neuroticism:qimr	2371.0	4557.0	791528		4555909	4476983	ok	source_n_columns_or_population_covariance
+swb	ft	aggregate:swb:ft	1968.0	5357.0	746849		4066308	4036515	ok	source_n_columns_or_population_covariance
+swb	str	aggregate:swb:str	934.0	2669.0	256671		2100453	1453910	ok	source_n_columns_or_population_covariance
+swb	mt	aggregate:swb:mt	414.0	1793.0	694234		2830495	2809981	ok	source_n_columns_or_population_covariance
+nonhdl	geisinger	aggregate:nonhdl:geisinger	11061.0	26730.0	908937		11141361	5623258	ok	source_n_columns_or_population_covariance
+swb	qimr	aggregate:swb:qimr	3250.0	6315.0	793042		4555909	4481081	ok	source_n_columns_or_population_covariance
+agemenarche	mcs	aggregate:agemenarche:mcs	1117.0	2774.2920009671443	439577		2305964	2271405	ok	source_n_columns_or_population_covariance
+adhd	mcs	aggregate:adhd:mcs	8536.0	20160.334646764335	439592		2305964	2272298	ok	v2_binary_scaled_saved_median
+bmi	gs	aggregate:bmi:gs	8160.0	16425.18158179716	731897		3200904	3166573	ok	source_n_columns_or_population_covariance
+aafb	ukb	aggregate:aafb:ukb	7586.0	149998.6217354567	812131		5292641	4670401	ok	source_n_columns_or_population_covariance
+asthma	ukb	aggregate:asthma:ukb	9768.0	213111.56880324264	812225		5292641	4672158	ok	v2_binary_scaled_saved_median
+agemenarche	ukb	aggregate:agemenarche:ukb	10868.0	211854.1351013609	812222		5292641	4671507	ok	source_n_columns_or_population_covariance
+bmi	ukb	aggregate:bmi:ukb	20321.0	399325.5983909325	812223		5292641	4671722	ok	source_n_columns_or_population_covariance
+bmi	mcs	aggregate:bmi:mcs	2054.0	4839.192903722327	439600		2305964	2271857	ok	source_n_columns_or_population_covariance
+bpd	gs	aggregate:bpd:gs	7099.0	17769.390935495052	731912		3200904	3166691	ok	source_n_columns_or_population_covariance
+cannabis	mcs	aggregate:cannabis:mcs	1928.0	4769.629167554752	439646		2305964	2272751	ok	v2_binary_scaled_saved_median
+bps	gs	aggregate:bps:gs	7124.0	17797.628969392565	731908		3200904	3166693	ok	source_n_columns_or_population_covariance
+cognition	gs	aggregate:cognition:gs	7873.0	16218.440945760718	731880		3200904	3166163	ok	source_n_columns_or_population_covariance
+bpd	ukb	aggregate:bpd:ukb	19035.0	392632.3248686854	812217		5292641	4671941	ok	source_n_columns_or_population_covariance
+cognition	mcs	aggregate:cognition:mcs	1948.0	4589.622445965701	439641		2305964	2272783	ok	source_n_columns_or_population_covariance
+bps	ukb	aggregate:bps:ukb	19057.0	393247.77362564666	812217		5292641	4671923	ok	source_n_columns_or_population_covariance
+cannabis	ukb	aggregate:cannabis:ukb	3752.0	79976.31503576528	812078		5292641	4668834	ok	v2_binary_scaled_saved_median
+cognition	ukb	aggregate:cognition:ukb	7686.0	159381.93844170283	812034		5292641	4668523	ok	source_n_columns_or_population_covariance
+cpd	gs	aggregate:cpd:gs	2894.0	8002.343092106175	731548		3200904	3161209	ok	source_n_columns_or_population_covariance
+copd	R10	aggregate:copd:R10	7160.0	18568.0	9577	3726853	4799452	4501644	ok	v2_binary_scaled_saved_median
+aud	R10	aggregate:aud:R10	7848.0	20540.0	9563	3726713	4799452	4501511	ok	v2_binary_scaled_saved_median
+depression	R10	aggregate:depression:R10	18512.0	47540.0	9582	3726978	4799452	4501817	ok	v2_binary_scaled_saved_median
+asthma	R10	aggregate:asthma:R10	13660.0	34752.0	9588	3725654	4799452	4500338	ok	v2_binary_scaled_saved_median
+bmi	R10	aggregate:bmi:R10	34972.0	81864.0	9665	3725814	4799452	4500557	ok	source_n_columns_or_population_covariance
+aafb	R10	aggregate:aafb:R10	24251.0	58914.0	9686	3725503	4799452	4500097	ok	source_n_columns_or_population_covariance
+cpd	ukb	aggregate:cpd:ukb	5541.0	123618.78576279986	812091	4668205	5292641	4668224	ok	source_n_columns_or_population_covariance
+depression	ukb	aggregate:depression:ukb	71588.0	1560950.8145600732	812235	4672059	5292641	4672082	ok	v2_binary_scaled_saved_median
+depression	mcs	aggregate:depression:mcs	888.0	2196.0863344106424	439651	2272559	2305964	2272763	ok	v2_binary_scaled_saved_median
+depsymp	mcs	aggregate:depsymp:mcs	2176.0	5144.008894201875	439644	2272695	2305964	2272904	ok	source_n_columns_or_population_covariance
+dpw	mcs	aggregate:dpw:mcs	1966.0	4850.765643300088	439544	2271786	2305964	2271835	ok	source_n_columns_or_population_covariance
+ea	gs	aggregate:ea:gs	6646.0	13687.685287939477	731789	3164560	3200904	3164560	ok	source_n_columns_or_population_covariance
+eczema	mcs	aggregate:eczema:mcs	12.0	30.66094617030147	435875	2247796	2305964	2260917	ok	v2_binary_scaled_saved_median
+eczema	R10	aggregate:eczema:R10	18664.0	49076.0	9556	3726788	4799452	4501605	ok	v2_binary_scaled_saved_median
+depsymp	ukb	aggregate:depsymp:ukb	17346.0	379973.64504157007	812198	4671917	5292641	4671939	ok	source_n_columns_or_population_covariance
+dpw	ukb	aggregate:dpw:ukb	6080.0	130794.34331815927	812089	4669064	5292641	4669079	ok	source_n_columns_or_population_covariance
+ea	ukb	aggregate:ea:ukb	22818.0	393986.7938850125	812206	4671562	5292641	4671591	ok	source_n_columns_or_population_covariance
+eversmoker	mcs	aggregate:eversmoker:mcs	2224.0	5498.426164999299	439686	2273103	2305964	2273322	ok	v2_binary_scaled_saved_median
+eversmoker	R10	aggregate:eversmoker:R10	24352.0	59788.0	9607	3724414	4799452	4499118	ok	v2_binary_scaled_saved_median
+eczema	ukb	aggregate:eczema:ukb	1956.0	43174.80057642467	812194	4671472	5292641	4671487	ok	v2_binary_scaled_saved_median
+extraversion	mcs	aggregate:extraversion:mcs	2234.0	5531.555956210641	439684	2273174	2305964	2273380	ok	source_n_columns_or_population_covariance
+eversmoker	gs	aggregate:eversmoker:gs	6888.0	16676.76280349089	731897	3166203	3200904	3166203	ok	v2_binary_scaled_saved_median
+fev	gs	aggregate:fev:gs	5992.0	15037.041380805113	731805	3164706	3200904	3164706	ok	source_n_columns_or_population_covariance
+eversmoker	ukb	aggregate:eversmoker:ukb	18436.0	388101.1226653184	812216	4671802	5292641	4671827	ok	v2_binary_scaled_saved_median
+hayfever	mcs	aggregate:hayfever:mcs	12.0	30.66094617030147	435875	2247796	2305964	2260917	ok	v2_binary_scaled_saved_median
+fev	ukb	aggregate:fev:ukb	17661.0	368526.6070531873	812225	4671707	5292641	4671735	ok	source_n_columns_or_population_covariance
+hayfever	R10	aggregate:hayfever:R10	4752.0	12508.0	9556	3726851	4799452	4501635	ok	v2_binary_scaled_saved_median
+hdl	gs	aggregate:hdl:gs	7798.0	15991.363955618493	731864	3166242	3200904	3166242	ok	source_n_columns_or_population_covariance
+health	mcs	aggregate:health:mcs	2160.0	5101.135676384596	439606	2272501	2305964	2272710	ok	source_n_columns_or_population_covariance
+hayfever	ukb	aggregate:hayfever:ukb	8676.0	188621.90220797842	812172	4671123	5292641	4671144	ok	v2_binary_scaled_saved_median
+height	mcs	aggregate:height:mcs	2054.0	4843.111922406068	439614	2271939	2305964	2272183	ok	source_n_columns_or_population_covariance
+hdl	ukb	aggregate:hdl:ukb	17328.0	344606.61952822213	812210	4671855	5292641	4671878	ok	source_n_columns_or_population_covariance
+health	ukb	aggregate:health:ukb	18864.0	401502.84907102544	812220	4671792	5292641	4671818	ok	source_n_columns_or_population_covariance
+height	gs	aggregate:height:gs	11334.0	15859.288791986333	731885	3166351	3200904	3166351	ok	source_n_columns_or_population_covariance
+hhincome	mcs	aggregate:hhincome:mcs	2364.0	5855.549817641188	439652	2272609	2305964	2272821	ok	source_n_columns_or_population_covariance
+height	R10	aggregate:height:R10	42241.0	81042.0	9733	3725765	4799452	4500429	ok	source_n_columns_or_population_covariance
+height	ukb	aggregate:height:ukb	26650.0	398638.33089568163	812193	4671370	5292641	4671407	ok	source_n_columns_or_population_covariance
+hhincome	ukb	aggregate:hhincome:ukb	17131.0	346446.710633632	812217	4671597	5292641	4671628	ok	source_n_columns_or_population_covariance
+hypertension	R10	aggregate:hypertension:R10	30084.0	75156.0	9586	3726875	4799452	4501666	ok	v2_binary_scaled_saved_median
+migraine	R10	aggregate:migraine:R10	8312.0	21892.0	9569	3726713	4799452	4501478	ok	v2_binary_scaled_saved_median
+income	ukb	aggregate:income:ukb	12889.0	252531.68641401705	812174	4671197	5292641	4671221	ok	source_n_columns_or_population_covariance
+nchildren	R10	aggregate:nchildren:R10	27476.0	65294.0	9892	3725524	4799452	4499961	ok	source_n_columns_or_population_covariance
+migraine	ukb	aggregate:migraine:ukb	6432.0	142060.93433996264	812227	4672017	5292641	4672038	ok	v2_binary_scaled_saved_median
+morningperson	ukb	aggregate:morningperson:ukb	18415.0	399352.3632227037	812231	4671940	5292641	4671964	ok	source_n_columns_or_population_covariance
+nchildren	ukb	aggregate:nchildren:ukb	18582.0	402251.10284222726	812233	4671805	5292641	4671829	ok	source_n_columns_or_population_covariance
+neuroticism	mcs	aggregate:neuroticism:mcs	2236.0	5541.395701735037	439637	2272421	2305964	2272631	ok	source_n_columns_or_population_covariance
+neuroticism	gs	aggregate:neuroticism:gs	7183.0	17533.48593057248	731917	3166762	3200904	3166762	ok	source_n_columns_or_population_covariance
+nearsight	ukb	aggregate:nearsight:ukb	6520.0	138943.43798493236	812155	4670453	5292641	4670475	ok	v2_binary_scaled_saved_median
+nonhdl	gs	aggregate:nonhdl:gs	7125.0	16575.980831679644	731862	3166222	3200904	3166222	ok	source_n_columns_or_population_covariance
+neuroticism	ukb	aggregate:neuroticism:ukb	15255.0	328272.444522606	812221	4671961	5292641	4671976	ok	source_n_columns_or_population_covariance
+swb	mcs	aggregate:swb:mcs	2230.0	5527.401705802536	439673	2272967	2305964	2273183	ok	source_n_columns_or_population_covariance
+nonhdl	ukb	aggregate:nonhdl:ukb	18466.0	375008.2694816849	812204	4671662	5292641	4671690	ok	source_n_columns_or_population_covariance
+swb	ukb	aggregate:swb:ukb	7224.0	163949.16677838034	812029	4669058	5292641	4669082	ok	source_n_columns_or_population_covariance
+depsymp	dt	aggregate:depsymp:dt	1559.0	3147.0	250798	1003217	3773821	1003229	ok	source_n_columns_or_population_covariance

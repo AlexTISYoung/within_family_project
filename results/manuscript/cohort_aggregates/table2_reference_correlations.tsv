@@ -1,0 +1,205 @@
+phenotype	input_key	source_file	reference_rg	reference_rg_se	status
+aafb	R12	aggregate:aafb:R12	0.8822	0.0273	ok
+aafb	R10	aggregate:aafb:R10			no_estimate
+aafb	ukb	aggregate:aafb:ukb	0.9207	0.0226	ok
+aafb	eb	aggregate:aafb:eb	1.0678	0.1861	ok
+aafb	qimr	aggregate:aafb:qimr	0.7332	0.2841	ok
+aafb	ipsych	aggregate:aafb:ipsych	0.6888	1.8488	ok
+adhd	geisinger	aggregate:adhd:geisinger	0.3176	0.3618	ok
+adhd	ipsych	aggregate:adhd:ipsych	0.7992	0.0901	ok
+adhd	mcs	aggregate:adhd:mcs			no_estimate
+adhd	ft	aggregate:adhd:ft	0.2708	0.2493	ok
+agemenarche	dutchtwin	aggregate:agemenarche:dutchtwin	0.984	0.3651	ok
+agemenarche	ukb	aggregate:agemenarche:ukb	0.9965	0.0015	ok
+agemenarche	qimr	aggregate:agemenarche:qimr	1.0478	0.246	ok
+agemenarche	mcs	aggregate:agemenarche:mcs			no_estimate
+asthma	R12	aggregate:asthma:R12	0.7935	0.0224	ok
+asthma	R10	aggregate:asthma:R10	0.2436	0.2172	ok
+asthma	eb	aggregate:asthma:eb	0.9905	0.1331	ok
+asthma	geisinger	aggregate:asthma:geisinger	0.7971	0.1804	ok
+asthma	dutchtwin	aggregate:asthma:dutchtwin	0.6846	0.4473	ok
+asthma	ukb	aggregate:asthma:ukb	0.976	0.007	ok
+asthma	ipsych	aggregate:asthma:ipsych	0.7184	0.3061	ok
+aud	R12	aggregate:aud:R12	-0.5081	0.0275	ok
+aud	R10	aggregate:aud:R10	0.0791	0.1806	ok
+bmi	R12	aggregate:bmi:R12	0.9036	0.0099	ok
+bmi	R10	aggregate:bmi:R10	0.7259	0.1065	ok
+bmi	str	aggregate:bmi:str			no_estimate
+bmi	ukb	aggregate:bmi:ukb	0.9812	0.0016	ok
+bmi	gs	aggregate:bmi:gs	1.0328	0.0704	ok
+bmi	eb	aggregate:bmi:eb	0.9076	0.0269	ok
+bmi	ll	aggregate:bmi:ll	0.8979	0.0766	ok
+bmi	geisinger	aggregate:bmi:geisinger	0.9385	0.043	ok
+bmi	dutchtwin	aggregate:bmi:dutchtwin	0.8849	0.192	ok
+bmi	mt	aggregate:bmi:mt	1.1502	0.9726	ok
+bmi	qimr	aggregate:bmi:qimr	0.9256	0.1162	ok
+bmi	fhs	aggregate:bmi:fhs	0.7925	0.1342	ok
+bmi	mcs	aggregate:bmi:mcs	0.8459	0.1745	ok
+bpd	dutchtwin	aggregate:bpd:dutchtwin			no_estimate
+bpd	geisinger	aggregate:bpd:geisinger	0.7212	0.1415	ok
+bpd	gs	aggregate:bpd:gs	0.7543	0.0767	ok
+bpd	botnia	aggregate:bpd:botnia	0.4089	0.1199	ok
+bpd	ukb	aggregate:bpd:ukb	0.9185	0.0061	ok
+bpd	fhs	aggregate:bpd:fhs			no_estimate
+bps	dutchtwin	aggregate:bps:dutchtwin			no_estimate
+bps	ft	aggregate:bps:ft	0.4869	0.3672	ok
+bps	geisinger	aggregate:bps:geisinger	0.7163	0.1492	ok
+bps	gs	aggregate:bps:gs	0.7489	0.0818	ok
+bps	mt	aggregate:bps:mt			no_estimate
+bps	botnia	aggregate:bps:botnia	0.4789	0.121	ok
+bps	ukb	aggregate:bps:ukb	0.9534	0.005	ok
+bps	fhs	aggregate:bps:fhs			no_estimate
+cannabis	ukb	aggregate:cannabis:ukb			no_estimate
+cannabis	dt	aggregate:cannabis:dt			no_estimate
+cannabis	mcs	aggregate:cannabis:mcs			no_estimate
+cognition	lifelines	aggregate:cognition:lifelines	0.6606	0.23	ok
+cognition	ukb	aggregate:cognition:ukb	0.9484	0.015	ok
+cognition	gs	aggregate:cognition:gs	0.8452	0.072	ok
+cognition	str	aggregate:cognition:str			no_estimate
+cognition	ft	aggregate:cognition:ft	0.1798	0.118	ok
+cognition	mt	aggregate:cognition:mt			no_estimate
+cognition	qimr	aggregate:cognition:qimr			no_estimate
+cognition	mcs	aggregate:cognition:mcs			no_estimate
+copd	R12	aggregate:copd:R12	-0.3753	0.0267	ok
+copd	R10	aggregate:copd:R10			no_estimate
+cpd	dutchtwin	aggregate:cpd:dutchtwin			no_estimate
+cpd	ft	aggregate:cpd:ft	-0.5958	0.2701	ok
+cpd	gs	aggregate:cpd:gs	-0.9692	0.2941	ok
+cpd	str	aggregate:cpd:str	-0.6227	0.3069	ok
+cpd	mt	aggregate:cpd:mt	0.1711	0.6192	ok
+cpd	ukb	aggregate:cpd:ukb	-0.9281	0.0222	ok
+cpd	fhs	aggregate:cpd:fhs	-0.4765	0.2125	ok
+depression	R12	aggregate:depression:R12	0.7927	0.0246	ok
+depression	R10	aggregate:depression:R10	0.6118	0.2043	ok
+depression	eb	aggregate:depression:eb			no_estimate
+depression	geisinger	aggregate:depression:geisinger	0.8593	0.0885	ok
+depression	ukb	aggregate:depression:ukb	0.9738	0.0051	ok
+depression	ipsych	aggregate:depression:ipsych	0.5424	0.1147	ok
+depression	mcs	aggregate:depression:mcs	1.0249	1.0366	ok
+depsymp	ukb	aggregate:depsymp:ukb	0.9674	0.0248	ok
+depsymp	qimr	aggregate:depsymp:qimr	0.7925	0.3807	ok
+depsymp	fhs	aggregate:depsymp:fhs			no_estimate
+depsymp	mcs	aggregate:depsymp:mcs	0.5439	0.2885	ok
+dpw	dutchtwin	aggregate:dpw:dutchtwin	-0.5275	0.4949	ok
+dpw	str	aggregate:dpw:str	-0.1422	0.1408	ok
+dpw	mt	aggregate:dpw:mt			no_estimate
+dpw	ukb	aggregate:dpw:ukb	-0.8205	0.0272	ok
+dpw	qimr	aggregate:dpw:qimr	-0.3367	0.1544	ok
+dpw	fhs	aggregate:dpw:fhs	-0.9108	0.824	ok
+dpw	mcs	aggregate:dpw:mcs	-0.256	0.2323	ok
+ea	str	aggregate:ea:str	0.882	0.6266	ok
+ea	ukb	aggregate:ea:ukb	0.9683	0.0031	ok
+ea	ft	aggregate:ea:ft			no_estimate
+ea	gs	aggregate:ea:gs	0.8347	0.0769	ok
+ea	eb	aggregate:ea:eb	0.9642	0.0649	ok
+ea	ll	aggregate:ea:ll	0.7734	0.1243	ok
+ea	dutchtwin	aggregate:ea:dutchtwin	0.9782	0.9729	ok
+ea	geisinger	aggregate:ea:geisinger	0.9524	0.3587	ok
+ea	mt	aggregate:ea:mt	0.5781	0.2653	ok
+ea	qimr	aggregate:ea:qimr	0.8429	0.2369	ok
+ea	ipsych	aggregate:ea:ipsych	0.6945	0.1763	ok
+eczema	R12	aggregate:eczema:R12	0.6846	0.0859	ok
+eczema	R10	aggregate:eczema:R10			no_estimate
+eczema	eb	aggregate:eczema:eb	1.0916	0.4003	ok
+eczema	geisinger	aggregate:eczema:geisinger	0.2947	0.3938	ok
+eczema	ukb	aggregate:eczema:ukb	0.8702	0.1796	ok
+eczema	ipsych	aggregate:eczema:ipsych	1.0358	0.8976	ok
+eczema	mcs	aggregate:eczema:mcs			no_estimate
+eversmoker	R12	aggregate:eversmoker:R12	-0.8568	0.0181	ok
+eversmoker	R10	aggregate:eversmoker:R10			no_estimate
+eversmoker	ukb	aggregate:eversmoker:ukb	-0.9763	0.0059	ok
+eversmoker	mcs	aggregate:eversmoker:mcs	-0.7257	0.5923	ok
+eversmoker	gs	aggregate:eversmoker:gs	-0.9449	0.1318	ok
+eversmoker	mt	aggregate:eversmoker:mt			no_estimate
+eversmoker	eb	aggregate:eversmoker:eb	-0.8873	0.0391	ok
+eversmoker	geisinger	aggregate:eversmoker:geisinger	-1.0985	0.1331	ok
+eversmoker	lifelines	aggregate:eversmoker:lifelines	-0.7975	0.1031	ok
+eversmoker	dutchtwin	aggregate:eversmoker:dutchtwin			no_estimate
+eversmoker	qimr	aggregate:eversmoker:qimr	-0.9217	0.6958	ok
+extraversion	str	aggregate:extraversion:str			no_estimate
+extraversion	dt	aggregate:extraversion:dt	0.5928	0.2942	ok
+extraversion	mcs	aggregate:extraversion:mcs	0.588	0.2168	ok
+fev	ukb	aggregate:fev:ukb	0.9796	0.0035	ok
+fev	geisinger	aggregate:fev:geisinger	0.669	0.1159	ok
+fev	gs	aggregate:fev:gs	0.9112	0.1173	ok
+hayfever	R12	aggregate:hayfever:R12	0.8538	0.0506	ok
+hayfever	R10	aggregate:hayfever:R10			no_estimate
+hayfever	eb	aggregate:hayfever:eb			no_estimate
+hayfever	geisinger	aggregate:hayfever:geisinger	0.5516	0.2129	ok
+hayfever	ukb	aggregate:hayfever:ukb	0.8789	0.0213	ok
+hayfever	ipsych	aggregate:hayfever:ipsych			no_estimate
+hayfever	mcs	aggregate:hayfever:mcs			no_estimate
+hdl	ft	aggregate:hdl:ft			no_estimate
+hdl	gs	aggregate:hdl:gs	0.8974	0.1018	ok
+hdl	ll	aggregate:hdl:ll	1.1496	0.298	ok
+hdl	geisinger	aggregate:hdl:geisinger	0.9336	0.0843	ok
+hdl	dutchtwin	aggregate:hdl:dutchtwin	1.0059	0.5228	ok
+hdl	botnia	aggregate:hdl:botnia	1.128	0.5851	ok
+hdl	ukb	aggregate:hdl:ukb	0.9708	0.0267	ok
+hdl	qimr	aggregate:hdl:qimr			no_estimate
+hdl	fhs	aggregate:hdl:fhs	0.7449	0.266	ok
+health	str	aggregate:health:str			no_estimate
+health	dt	aggregate:health:dt	-0.3206	0.2853	ok
+health	ukb	aggregate:health:ukb	-1.0131	0.0182	ok
+health	fhs	aggregate:health:fhs	-0.5901	0.2364	ok
+health	mcs	aggregate:health:mcs			no_estimate
+height	R12	aggregate:height:R12	0.9174	0.0108	ok
+height	R10	aggregate:height:R10	0.8885	0.0911	ok
+height	str	aggregate:height:str			no_estimate
+height	ukb	aggregate:height:ukb	0.9847	0.0019	ok
+height	gs	aggregate:height:gs	0.9781	0.0347	ok
+height	ll	aggregate:height:ll	0.996	0.0529	ok
+height	geisinger	aggregate:height:geisinger	0.9807	0.0357	ok
+height	mt	aggregate:height:mt	0.8709	0.2495	ok
+height	qimr	aggregate:height:qimr	1.0842	0.1069	ok
+height	fhs	aggregate:height:fhs	0.8953	0.1294	ok
+height	eb	aggregate:height:eb	0.9493	0.0161	ok
+height	dt	aggregate:height:dt	1.0454	0.1341	ok
+height	mcs	aggregate:height:mcs	0.8494	0.0732	ok
+hhincome	str	aggregate:hhincome:str	0.6433	0.8571	ok
+hhincome	ukb	aggregate:hhincome:ukb	0.9969	0.003	ok
+hhincome	mcs	aggregate:hhincome:mcs	0.747	0.1572	ok
+hypertension	R12	aggregate:hypertension:R12	0.6685	0.017	ok
+hypertension	R10	aggregate:hypertension:R10	0.6059	0.2735	ok
+income	mt	aggregate:income:mt			no_estimate
+income	str	aggregate:income:str			no_estimate
+income	ft	aggregate:income:ft			no_estimate
+income	ukb	aggregate:income:ukb	0.9981	0.0017	ok
+migraine	R12	aggregate:migraine:R12	0.835	0.0279	ok
+migraine	R10	aggregate:migraine:R10			no_estimate
+migraine	geisinger	aggregate:migraine:geisinger	0.6379	0.1292	ok
+migraine	eb	aggregate:migraine:eb	1.0093	0.0993	ok
+migraine	dt	aggregate:migraine:dt			no_estimate
+migraine	ukb	aggregate:migraine:ukb	0.9811	0.0218	ok
+migraine	ipsych	aggregate:migraine:ipsych	0.2983	0.1783	ok
+morningperson	dutchtwin	aggregate:morningperson:dutchtwin			no_estimate
+morningperson	ukb	aggregate:morningperson:ukb	1.0009	0.0009	ok
+nchildren	R10	aggregate:nchildren:R10			no_estimate
+nchildren	R12	aggregate:nchildren:R12	0.8574	0.0471	ok
+nchildren	dutchtwin	aggregate:nchildren:dutchtwin			no_estimate
+nchildren	str	aggregate:nchildren:str			no_estimate
+nchildren	ukb	aggregate:nchildren:ukb	0.893	0.0313	ok
+nchildren	qimr	aggregate:nchildren:qimr			no_estimate
+nearsight	eb	aggregate:nearsight:eb	-0.4473	0.2544	ok
+nearsight	ukb	aggregate:nearsight:ukb	-0.7925	0.314	ok
+nearsight	ipsych	aggregate:nearsight:ipsych			no_estimate
+neuroticism	ukb	aggregate:neuroticism:ukb	0.9752	0.0073	ok
+neuroticism	gs	aggregate:neuroticism:gs	1.0368	0.1668	ok
+neuroticism	ft	aggregate:neuroticism:ft			no_estimate
+neuroticism	mt	aggregate:neuroticism:mt	0.6757	0.7071	ok
+neuroticism	dutchtwin	aggregate:neuroticism:dutchtwin	0.7751	0.4504	ok
+neuroticism	qimr	aggregate:neuroticism:qimr			no_estimate
+neuroticism	mcs	aggregate:neuroticism:mcs	0.457	0.1076	ok
+nonhdl	dutchtwin	aggregate:nonhdl:dutchtwin	0.5585	0.2081	ok
+nonhdl	geisinger	aggregate:nonhdl:geisinger	0.827	0.1247	ok
+nonhdl	gs	aggregate:nonhdl:gs	0.7907	0.1111	ok
+nonhdl	botnia	aggregate:nonhdl:botnia			no_estimate
+nonhdl	ukb	aggregate:nonhdl:ukb	0.9638	0.0277	ok
+swb	dutchtwin	aggregate:swb:dutchtwin			no_estimate
+swb	ft	aggregate:swb:ft			no_estimate
+swb	str	aggregate:swb:str	0.4098	0.3494	ok
+swb	mt	aggregate:swb:mt	0.6792	0.307	ok
+swb	ukb	aggregate:swb:ukb	0.7998	0.0466	ok
+swb	qimr	aggregate:swb:qimr			no_estimate
+swb	mcs	aggregate:swb:mcs			no_estimate
+depsymp	dt	aggregate:depsymp:dt	0.6834	0.4568	ok

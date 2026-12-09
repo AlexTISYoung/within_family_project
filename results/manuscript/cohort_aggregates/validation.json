@@ -1,0 +1,106 @@
+{
+  "validated_on": "2026-12-09",
+  "scope": "Only submitted cohort aggregate rows; no participant records or variant-level GWAS statistics.",
+  "files": [
+    {
+      "file": "ea_h2_forest.tsv",
+      "sha256": "753553ae5a9787098401e178215bb5ee71ee1a28a6e5a921b4502cf9ebff22cb",
+      "rows": 7,
+      "columns": [
+        "phenotype",
+        "cohort",
+        "direct_h2",
+        "direct_h2_se",
+        "population_h2",
+        "population_h2_se",
+        "source"
+      ]
+    },
+    {
+      "file": "table2_cohort_statistics.tsv",
+      "sha256": "19f9d7a48c22a0e965d48d944d8131fd9379c4e8b36a831a3bee4459af2b8614",
+      "rows": 204,
+      "columns": [
+        "phenotype",
+        "input_key",
+        "source_file",
+        "median_effective_n_direct_hm3",
+        "median_effective_n_population_hm3",
+        "n_hm3_rows",
+        "n_source_rows",
+        "n_snps_pre_qc",
+        "n_snps_post_qc",
+        "status",
+        "effective_n_method"
+      ]
+    },
+    {
+      "file": "table2_reference_correlations.tsv",
+      "sha256": "c5c43aae03e5d1329e963cc8bd40a5dc5b01ae15cba5713f969150984d734c81",
+      "rows": 204,
+      "columns": [
+        "phenotype",
+        "input_key",
+        "source_file",
+        "reference_rg",
+        "reference_rg_se",
+        "status"
+      ]
+    }
+  ],
+  "submitted_workbook": {
+    "file": "Tan_supplementary_tables_revision_Nov_20_2026.xlsx",
+    "sha256": "aedaab6144f5d31a799cd7f1f0faa57946403eb88dc3d41a201412ca5357117b"
+  },
+  "supplementary_tables": {
+    "source": "Saved cohort effective-sample-size/count aggregates and saved reference-correlation aggregates.",
+    "table_1": {
+      "cells_compared": 140,
+      "numeric_cells": 33,
+      "mismatches": 0,
+      "qualification": "Cohort metadata and effective N for Finnish Twin Cohort, Botnia Family Study, and China Kadoorie Biobank are preserved from the submitted workbook."
+    },
+    "table_2": {
+      "cells_compared": 2060,
+      "numeric_cells": 1114,
+      "mismatches": 0,
+      "rows": 204,
+      "cohort_labels": 16,
+      "phenotypes": 34,
+      "usable_reference_correlations": 149,
+      "blank_reference_correlations": 55
+    },
+    "numeric_relative_tolerance": 1e-13,
+    "numeric_absolute_tolerance": 1e-13,
+    "strings_and_blanks": "exact equality"
+  },
+  "supplementary_figure_7": {
+    "source": "Saved per-cohort EA LDSC heritability estimates and standard errors.",
+    "included_cohorts": [
+      "eb",
+      "ft",
+      "gs",
+      "ll",
+      "qimr",
+      "str",
+      "ukb"
+    ],
+    "input_numeric_cells": 28,
+    "cohort_output_numeric_cells_compared": 56,
+    "model_summary_numeric_cells_compared": 24,
+    "saved_manuscript_output_numeric_mismatches": 0,
+    "numeric_relative_tolerance": 1e-12,
+    "numeric_absolute_tolerance": 1e-12,
+    "submitted_figure_visual_check": "Cohort order, estimates, 95% confidence intervals and REML model labels match the submitted Supplementary Figure 7.",
+    "direct_reml_mean": 0.0609837641910841,
+    "direct_reml_se": 0.07169116464502567,
+    "population_reml_mean": 0.15631833069932055,
+    "population_reml_se": 0.02445634164827753,
+    "negative_heritability_estimates_retained": true,
+    "unsubmitted_cohort_estimates_distributed": false
+  },
+  "limitations": [
+    "Aggregate reconstruction does not independently re-estimate upstream GWAS or LDSC results.",
+    "The original production manifests and upstream files remain necessary to rerun the cohort analyses."
+  ]
+}

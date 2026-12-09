@@ -171,6 +171,17 @@
         "Cross-mate identification, cross-phenotype correlations and Bayesian measurement-error models"
       ],
       "availability": "Handled by the separate FGWAS_meta_xAM repository; not a local implementation requirement."
+    },
+    "cohort_aggregates": {
+      "requirements": [
+        "results/manuscript/cohort_aggregates/table2_cohort_statistics.tsv: 204 submitted cohort-phenotype effective-sample-size/count records",
+        "results/manuscript/cohort_aggregates/table2_reference_correlations.tsv: 204 matching correlation records (149 estimates, 55 blanks)",
+        "results/manuscript/cohort_aggregates/ea_h2_forest.tsv: seven displayed EA cohort heritability estimates and standard errors",
+        "Submitted workbook supplies S1 metadata, three preserved effective sample sizes and table formatting"
+      ],
+      "availability": "Included and verified for S1/S2 assembly and SF7 REML refitting/rendering. No participant records, variant-level GWAS statistics or excluded cohort estimates are included. These inputs do not support upstream cohort GWAS or LDSC recomputation.",
+      "guide": "docs/cohort_aggregate_reproduction.md",
+      "validation_receipt": "results/manuscript/cohort_aggregates/validation.json"
     }
   },
   "targets": [
@@ -468,17 +479,34 @@
       ],
       "input_variants": [
         "cohort_qc",
-        "ldsc_references"
+        "ldsc_references",
+        "cohort_aggregates"
       ],
-      "status": "code_only_restricted_inputs",
+      "status": "aggregate_only_restricted_inputs",
       "notes": [
         "EA only, DGE and population panels; standard error < 0.25.",
-        "Code retained for methods transparency. The required contributing-cohort or CKB inputs cannot be shared, so this is not an intended public empirical rerun target."
+        "Seven submitted cohort estimates are included for verified random-effects fits and figure rendering; the four cohort estimates not displayed are excluded.",
+        "Upstream cohort LDSC code is retained for methods transparency; its unavailable contributing-cohort inputs remain outside public reproduction scope."
       ],
       "evidence": [
         "Supplementary Figure 7"
       ],
-      "public_upstream_rerun": false
+      "public_upstream_rerun": false,
+      "validation": "All 56 cohort-level numerical outputs and 24 REML summary values match the saved manuscript outputs within 1e-12 relative or absolute tolerance; cohort order, estimates, intervals and model labels were visually checked against the submitted figure.",
+      "aggregate_reproduction": {
+        "status": "validated_from_submitted_aggregates",
+        "entrypoint": "scripts/plots/plot_ea_ldsc_h2_forest_v2.R",
+        "inputs": [
+          "results/manuscript/cohort_aggregates/ea_h2_forest.tsv"
+        ],
+        "environment": {
+          "EA_LDSC_H2_V2_TSV": "results/manuscript/cohort_aggregates/ea_h2_forest.tsv",
+          "EA_LDSC_H2_V2_OUT_DIR": "processed/cohort_aggregate_reproduction/figure_s7"
+        },
+        "guide": "docs/cohort_aggregate_reproduction.md#supplementary-figure-7",
+        "validation_receipt": "results/manuscript/cohort_aggregates/validation.json",
+        "limitation": "REML models and figure rebuilt from saved cohort estimates; no upstream cohort LDSC refit."
+      }
     },
     {
       "id": "supplementary_figure_8",
@@ -594,17 +622,32 @@
       "input_variants": [
         "cohort_metadata",
         "cohort_qc",
-        "submission_workbook"
+        "submission_workbook",
+        "cohort_aggregates"
       ],
       "status": "aggregate_only_restricted_inputs",
       "notes": [
-        "Submitted aggregate assembly/checks remain in scope; upstream recomputation from contributing-cohort GWAS is excluded from public reproduction."
+        "The included cohort aggregates support a runnable table rebuild; upstream contributing-cohort GWAS recomputation remains outside public scope.",
+        "S1 metadata and effective sample sizes for Finnish Twin Cohort, Botnia Family Study and CKB are preserved from the submitted workbook; S2 numerical cells are rebuilt from the aggregate TSVs."
       ],
       "evidence": [
         "Supplementary Table 1"
       ],
-      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete.",
-      "public_upstream_rerun": false
+      "validation": "All 140 submitted S1 cells match: exact strings/blanks and numerical values within 1e-13 relative or absolute tolerance. Final production cohort/input provenance remains incomplete.",
+      "public_upstream_rerun": false,
+      "aggregate_reproduction": {
+        "status": "validated_from_submitted_aggregates",
+        "entrypoint": "scripts/analysis/build_supplementary_tables_1_2_v2_workbook.py",
+        "inputs": [
+          "results/submitted/Tan_supplementary_tables_revision_Nov_20_2026.xlsx",
+          "results/manuscript/cohort_aggregates/table2_cohort_statistics.tsv",
+          "results/manuscript/cohort_aggregates/table2_reference_correlations.tsv"
+        ],
+        "output": "processed/cohort_aggregate_reproduction/Supplementary_Tables_1_2.xlsx",
+        "guide": "docs/cohort_aggregate_reproduction.md#supplementary-tables-12",
+        "validation_receipt": "results/manuscript/cohort_aggregates/validation.json",
+        "limitation": "Uses saved effective sample sizes, counts and correlations plus submitted S1 metadata; no upstream cohort GWAS or reference-correlation refit."
+      }
     },
     {
       "id": "supplementary_table_2",
@@ -619,17 +662,32 @@
         "cohort_qc",
         "cohort_metadata",
         "ldsc_references",
-        "submission_workbook"
+        "submission_workbook",
+        "cohort_aggregates"
       ],
       "status": "aggregate_only_restricted_inputs",
       "notes": [
-        "Submitted aggregate assembly/checks remain in scope; upstream recomputation from contributing-cohort GWAS is excluded from public reproduction."
+        "The included cohort aggregates support a runnable table rebuild; upstream contributing-cohort GWAS recomputation remains outside public scope.",
+        "S1 metadata and effective sample sizes for Finnish Twin Cohort, Botnia Family Study and CKB are preserved from the submitted workbook; S2 numerical cells are rebuilt from the aggregate TSVs."
       ],
       "evidence": [
         "Supplementary Table 2"
       ],
-      "validation": "Submitted aggregate assembly matches table content, including labels and blanks; final production cohort/input provenance is still incomplete.",
-      "public_upstream_rerun": false
+      "validation": "All 2060 submitted S2 cells match: exact strings/blanks and numerical values within 1e-13 relative or absolute tolerance. Final production cohort/input provenance remains incomplete.",
+      "public_upstream_rerun": false,
+      "aggregate_reproduction": {
+        "status": "validated_from_submitted_aggregates",
+        "entrypoint": "scripts/analysis/build_supplementary_tables_1_2_v2_workbook.py",
+        "inputs": [
+          "results/submitted/Tan_supplementary_tables_revision_Nov_20_2026.xlsx",
+          "results/manuscript/cohort_aggregates/table2_cohort_statistics.tsv",
+          "results/manuscript/cohort_aggregates/table2_reference_correlations.tsv"
+        ],
+        "output": "processed/cohort_aggregate_reproduction/Supplementary_Tables_1_2.xlsx",
+        "guide": "docs/cohort_aggregate_reproduction.md#supplementary-tables-12",
+        "validation_receipt": "results/manuscript/cohort_aggregates/validation.json",
+        "limitation": "Uses saved effective sample sizes, counts and correlations plus submitted S1 metadata; no upstream cohort GWAS or reference-correlation refit."
+      }
     },
     {
       "id": "supplementary_table_3",

@@ -177,7 +177,7 @@ def validate_inputs(config, plan):
                 raise ValueError(f"Script not found: {arg}")
     if plan["stage"] in {"weights", "all"}:
         fields = {"SNP", "A1", "A2", "chromosome", "pos"}
-        fields.update(f"{effect}_{suffix}" for effect in EFFECTS for suffix in ("Beta", "pval", "N"))
+        fields.update(f"{effect}_{suffix}" for effect in EFFECTS for suffix in ("Beta", "N"))
         for trait in plan["traits"]:
             path = config["sumstats"][trait]
             opener = gzip.open if path.endswith(".gz") else open
@@ -185,6 +185,9 @@ def validate_inputs(config, plan):
                 header = set(handle.readline().split())
             if fields - header:
                 raise ValueError(f"{trait} summary input lacks columns: {sorted(fields - header)}")
+            for effect in EFFECTS:
+                if not {f"{effect}_P", f"{effect}_pval"} & header:
+                    raise ValueError(f"{trait} summary input requires {effect}_P or {effect}_pval")
     return {"validated_input_count": len(set(needed)), "methodological_note":
             "File checks do not verify the scientific provenance of leave-MCS-out inputs."}
 

@@ -1,5 +1,6 @@
 """Check manuscript scope, external command contracts and safe preflight failures."""
 import importlib.util
+import gzip
 import json
 from pathlib import Path
 import subprocess
@@ -87,6 +88,38 @@ class PgiWorkflowTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Missing PRS-CS"):
             pgi.execute(config, pgi.make_plan(config, "weights", ["height"]))
         self.assertFalse((self.base / "run").exists())
+
+    def weights_input(self, direct_suffix, population_suffix):
+        reference = self.base / "reference"
+        reference.mkdir(exist_ok=True)
+        for filename in [f"ldblk_ukbb_chr{chrom}.hdf5" for chrom in range(1, 23)] + ["snpinfo_ukbb_hm3"]:
+            (reference / filename).write_text("synthetic preflight placeholder\n")
+        (self.base / "PRSCS.py").write_text("# synthetic executable placeholder\n")
+        source = self.base / "input/height/meta_v2_nomcs.sumstats.gz"
+        source.parent.mkdir(parents=True, exist_ok=True)
+        with gzip.open(source, "wt") as handle:
+            handle.write(f"SNP A1 A2 chromosome pos direct_Beta direct_{direct_suffix} direct_N "
+                         f"population_Beta population_{population_suffix} population_N\n")
+        self.raw["sumstats"]["height"] = str(source)
+        self.save()
+        return self.config()
+
+    def test_preflight_accepts_native_and_historical_p_columns(self):
+        for direct, population in (("P", "P"), ("pval", "pval"), ("P", "pval")):
+            with self.subTest(direct=direct, population=population):
+                config = self.weights_input(direct, population)
+                result = pgi.validate_inputs(config, pgi.make_plan(config, "weights", ["height"]))
+                self.assertEqual(result["validated_input_count"], 24)
+                self.assertFalse((self.base / "run").exists())
+
+    def test_preflight_requires_p_column_for_each_effect(self):
+        for direct, population, missing in (("unsupported", "P", "direct"),
+                                            ("P", "unsupported", "population")):
+            with self.subTest(missing=missing):
+                config = self.weights_input(direct, population)
+                with self.assertRaisesRegex(ValueError, f"{missing}_P or {missing}_pval"):
+                    pgi.execute(config, pgi.make_plan(config, "weights", ["height"]))
+                self.assertFalse((self.base / "run").exists())
 
     def test_effective_n_is_read_from_the_generated_file(self):
         path = self.base / "direct_median_n.txt"

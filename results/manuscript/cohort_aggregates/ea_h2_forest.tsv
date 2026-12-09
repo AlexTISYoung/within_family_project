@@ -1,0 +1,8 @@
+phenotype	cohort	direct_h2	direct_h2_se	population_h2	population_h2_se	source
+ea	str	-0.219	0.1502	0.0694	0.079	aggregate:ea:str
+ea	ukb	0.074	0.0199	0.1952	0.0059	aggregate:ea:ukb
+ea	ft	-0.251	0.1135	-0.0861	0.1032	aggregate:ea:ft
+ea	gs	0.1011	0.0773	0.215	0.0421	aggregate:ea:gs
+ea	eb	0.0859	0.0359	0.1262	0.0216	aggregate:ea:eb
+ea	ll	0.2081	0.1082	0.1825	0.06	aggregate:ea:ll
+ea	qimr	0.4622	0.1718	0.1803	0.1017	aggregate:ea:qimr

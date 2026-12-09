@@ -286,18 +286,18 @@ def build_review_notes(wb, stats: list[Dict[str, str]], rg: list[Dict[str, str]]
     notes = [
         ("Generated", date.today().isoformat()),
         ("Source workbook", "Submitted November 20 2026 supplementary tables (source not modified)"),
-        ("Meta-analysis inputs", "34 v2 European-ancestry phenotype manifests"),
+        ("Input records", "Aggregate cohort-by-phenotype measurements for the 34 submitted European-ancestry phenotypes"),
         ("FinnGen", "R12 and R10 are separate rows; the R10 input contains only SNPs whose cptid is absent from R12."),
         ("Effective N", "HapMap3 median effective N. Binary phenotypes follow the v2 meta-analysis: N = 2/[f(1-f)SE^2] on the analysis scale; continuous traits retain N = 1/[2f(1-f)SE^2]."),
         ("Binary N precision", "Saved cohort medians were multiplied by four, retaining original per-SNP rounding precision. A fresh SNP-level calculation may differ by up to 2." if any(r.get("effective_n_method") == "v2_binary_scaled_saved_median" for r in stats) else "Binary effective N was recalculated from SNP-level standard errors before rounding."),
         ("SNP counts", "Pre/post-QC counts come from clean.rep, except FinnGen R10 post-QC counts use the actual manifest file rows after removal of R12-overlapping SNPs."),
         ("Reference correlation", "LDSC genetic correlation between cohort population effects and the phenotype reference GWAS."),
         ("LD scores", "European LD scores for all cohort/reference correlations, matching the logs used for the source table."),
-        ("Exclusions", "HUNT and MoBa are omitted following the v2 production runner and submitted meta-analysis scope."),
-        ("Legacy HUNT entry", "The archived ever-smoker v2 manifest contains one HUNT entry; it is retained in Source audit as excluded."),
+        ("Table 2 scope", "The 204 submitted cohort-by-phenotype rows. Any excluded legacy input rows supplied to this builder appear only in Source audit."),
+        ("Source identifiers", "The public aggregate inputs use opaque row identifiers in source_file; these are not paths to cohort GWAS files."),
         ("Blank correlations", "A blank indicates LDSC did not return a usable estimate; see Source audit for status and logs."),
-        ("Rows", f"{len(stats)} manifest rows audited; {sum(r['input_key'].lower() not in EXCLUDED_INPUT_KEYS for r in stats)} rows shown in Table 2."),
-        ("Reference results", f"{sum(clean_float(r.get('reference_rg')) is not None for r in rg)} usable estimates across manifest rows."),
+        ("Rows", f"{len(stats)} aggregate input records audited; {sum(r['input_key'].lower() not in EXCLUDED_INPUT_KEYS for r in stats)} rows shown in Table 2."),
+        ("Reference results", f"{sum(clean_float(r.get('reference_rg')) is not None for r in rg)} usable estimates across input records."),
     ]
     for row_index, (label, value) in enumerate(notes, start=3):
         ws.cell(row_index, 1, label).font = Font(bold=True)
@@ -391,8 +391,8 @@ def validate_inputs(stats: list[Dict[str, str]], rg: list[Dict[str, str]]) -> No
             BINARY_N_METHOD, "v2_binary_scaled_saved_median"
         }:
             raise ValueError("Recalculate binary effective N before building Table 2")
-    if len(stats) != 205:
-        raise ValueError(f"Expected 205 manifest rows, found {len(stats)}")
+    if len(stats) not in {204, 205}:
+        raise ValueError(f"Expected 204 submitted aggregate rows or 205 legacy manifest rows, found {len(stats)}")
     included = [
         row for row in stats if row["input_key"].lower() not in EXCLUDED_INPUT_KEYS
     ]
@@ -415,6 +415,8 @@ def validate_inputs(stats: list[Dict[str, str]], rg: list[Dict[str, str]]) -> No
         raise ValueError(f"Cohort-stat extraction has {len(bad)} failed rows")
     stats_keys = {key(row) for row in stats}
     rg_keys = {key(row) for row in rg}
+    if len(stats_keys) != len(stats) or len(rg_keys) != len(rg):
+        raise ValueError("Duplicate cohort-statistic or reference-correlation keys")
     if stats_keys != rg_keys:
         raise ValueError(
             f"Reference-rg keys differ from cohort stats: "

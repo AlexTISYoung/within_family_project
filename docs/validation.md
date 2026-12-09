@@ -10,7 +10,7 @@ The cleanup and validation used the four submitted November 20 reference files i
 | Coherent covariance | All 204 S4 cells agree: 180 numerical cells at relative tolerance 1e-11 and 24 blank/undefined cells. Cannabis/extraversion have metadata only; their covariance fits are outside the release scope. |
 | Biological simulations | All 30 conditions and 150 saved fits compiled; submitted S3 means/Monte Carlo SEs agree at relative tolerance 1e-11. A separate relocated fixture verified compilation of current-code outputs without historical absolute paths. |
 | S3/S11 aggregate rebuild | `workflows/reproduce.py tables` ran successfully in the clean extracted snapshot using release files alone. All 180 S3 statistic/undefined cells and all 874 S11 numeric/blank cells agree with the submission. |
-| Cohort table assembly | S1 cell values agree exactly; all 204 keyed S2 rows agree numerically, including fractional effective N for binary outcomes. This does not recover final input manifests. |
+| Cohort table assembly | The released cohort aggregates reproduce all 140 S1 cells and 2,060 S2 cells, including labels and blanks; numerical tolerance is 1e-13. S1 metadata and three effective sample sizes remain sourced from the submitted workbook. This does not recover final input manifests. |
 | Cross-trait results | 496 eligible S9 pairs; 31 AAFB and 31 BMI comparisons in SF9. |
 | Narrative results | Medical/non-behavioural comparisons, LDSC intercept counts (17 DGE, 29 population), and all four 13-PGI testing families reproduce the reported summaries. |
 | Paired PGI ratios | All 65 submitted difference/SE/signed-Z/P/BH values agree at relative tolerance 1e-11. |
@@ -34,4 +34,12 @@ The release-content audit and classified snapshot check passed with no findings.
 
 ## Public scope clarification, 2 December 2026
 
-CKB and contributing-cohort GWAS refits are outside the public reproduction pipeline because their inputs cannot be shared. Their code and submitted aggregate results remain available. The registry labels eight targets as code-only and two as aggregate-only; historical provenance gaps for these analyses are not public-reproduction blockers. Already released single-cohort meta-analysis results remain usable. Independent UKB BOLT and GWS comparisons retain their previous scope. No statistical results or analysis implementations changed in this clarification.
+CKB and contributing-cohort GWAS refits are outside the public reproduction pipeline because their inputs cannot be shared. Their code and submitted aggregate results remain available. The clarification initially labeled eight targets as code-only and two as aggregate-only; the subsequent cohort-aggregate update below moves Supplementary Figure 7 to aggregate-only, leaving seven code-only and three aggregate-only targets. Historical provenance gaps for these analyses are not public-reproduction blockers. Already released single-cohort meta-analysis results remain usable. Independent UKB BOLT and GWS comparisons retain their previous scope. No statistical results or analysis implementations changed in this clarification.
+
+## Cohort aggregate routes, 9 December 2026
+
+The package now includes the 204 submitted cohort–phenotype rows needed by the S1/S2 builder and their 204 reference-correlation records (149 estimates and 55 blanks). The builder accepts these prefiltered aggregates without requiring the excluded legacy row and rejects duplicate keys. All 2,200 cells across S1/S2 match the submitted workbook: strings and blanks exactly, numerical values within 1e-13 relative or absolute tolerance. Cohort metadata and effective sample sizes for the Finnish Twin Cohort, Botnia Family Study and CKB are preserved from the submitted S1.
+
+The seven EA cohort rows displayed in Supplementary Figure 7 support a fresh REML fit and figure rendering. All 56 cohort-level numerical outputs and 24 model-summary values match the saved manuscript outputs within 1e-12 relative or absolute tolerance. The rendered cohort order, estimates, confidence intervals and model labels were checked against the submitted figure. The four cohort estimates omitted from that figure are not included in this package.
+
+Eight targeted cohort-input and effective-sample-size tests passed. The [input receipt](../results/manuscript/cohort_aggregates/validation.json) records hashes and verification details; the [guide](cohort_aggregate_reproduction.md) provides the tested commands. Only saved aggregates were used, and no upstream cohort GWAS or LDSC analysis was rerun.

@@ -15,8 +15,11 @@ The exception is a **meta-analysis result already released publicly that happens
 | Output | Public scope |
 | --- | --- |
 | Supplementary Table 6 (CKB) | Methods code and submitted aggregate table retained; no public refit from CKB GWAS |
-| Supplementary Figures 1, 2 and 7; Note Figures 1–4 | Cohort/QC methods code retained; no intended public upstream rerun |
-| Supplementary Tables 1–2 | Submitted metadata and aggregate assembly/checks retained; no public recomputation from cohort GWAS |
+| Supplementary Figures 1–2; Note Figures 1–4 | Cohort/QC methods code retained; no intended public upstream rerun |
+| Supplementary Figure 7 | Seven included cohort estimates support verified plotting and random-effects fits; no public upstream cohort heritability refit |
+| Supplementary Tables 1–2 | Included aggregate inputs support verified table assembly; Table 1 retains submitted metadata and three effective sample sizes; no public recomputation from cohort GWAS |
+
+The [cohort aggregate guide](cohort_aggregate_reproduction.md) gives executable commands for Supplementary Tables 1–2 and Figure 7. Their inputs contain only the submitted cohort rows, with no participant records or variant-level GWAS statistics. Their registry status remains `aggregate_only_restricted_inputs` to distinguish these validated aggregate routes from the excluded upstream analyses.
 
 The numbered inventory below describes manuscript coverage, not a promise of public empirical reproduction for every output. The SSGAC guide, aggregate redraws and simulations retain their documented scope. MCS analyses continue to require authorized MCS access.
 

@@ -4,7 +4,7 @@ The release provides manuscript-scoped code and retained aggregate artifacts. Th
 
 ## Analyses outside public empirical reproduction
 
-CKB GWAS summary statistics are unavailable for sharing. Contributing-cohort GWAS generally cannot be shared. Their upstream analyses are retained as methods code, not as targets awaiting a future public-data release. This excludes the CKB refit, cohort QC diagnostics and cohort-by-cohort heritability refits from the intended public pipeline. Supplementary Tables 1–2 retain aggregate assembly/checks, and the submitted CKB table remains available.
+CKB GWAS summary statistics are unavailable for sharing. Contributing-cohort GWAS generally cannot be shared. Their upstream analyses are retained as methods code, not as targets awaiting a future public-data release. This excludes the CKB refit, cohort QC diagnostics and cohort-by-cohort heritability refits from the intended public pipeline. Supplementary Tables 1–2 and Figure 7 have runnable aggregate reproduction routes, and the submitted CKB table remains available.
 
 Released meta-analysis results with a single contributing cohort remain eligible public inputs. This exception applies to the released meta-analysis file, not to other raw, pre-QC or cohort-specific versions. Independent UKB BOLT statistics and the dependent GWS comparisons are outside this restriction and retain their existing reproduction scope. See the [target-by-target scope policy](manuscript_scope.md#public-reproduction-scope).
 
@@ -22,7 +22,9 @@ Use the manuscript's discovery sources, P < 5e-8, PLINK 1.9, r² = 0.01 and 1,00
 
 ## Verified aggregate reproduction and remaining assembly
 
-Main Figures 1, 3, 4 and 5 and Supplementary Figures 4, 5, 8 and 9 have been regenerated from submitted or validated aggregate inputs. The 30 simulation conditions match Supplementary Table 3, the coherent covariance collector matches 180 numerical and 24 blank/undefined covariance cells in Table S4, and the final Table S11 assembler preserves all 874 numeric/blank cells in its data area. Supplementary Tables 1–2 also have verified aggregate assembly; their underlying cohort-GWAS recomputation is outside public scope. The separate cohort-statistics and reference-correlation aggregate TSVs required by their builder are not bundled, so the prior validation does not imply a runnable rebuild from the checkout alone.
+Main Figures 1, 3, 4 and 5 and Supplementary Figures 4, 5, 7, 8 and 9 have been regenerated from submitted or validated aggregate inputs. The 30 simulation conditions match Supplementary Table 3, the coherent covariance collector matches 180 numerical and 24 blank/undefined covariance cells in Table S4, and the final Table S11 assembler preserves all 874 numeric/blank cells in its data area.
+
+The included cohort-statistics and reference-correlation TSVs now support reconstruction of all 140 S1 cells and 2,060 S2 cells from the checkout. S1 retains cohort metadata and effective sample sizes for FTC, Botnia and CKB from the submitted workbook. Seven included EA cohort estimates also reproduce all 80 numerical cohort/model outputs for Supplementary Figure 7. See the [commands and validation details](cohort_aggregate_reproduction.md). These routes use saved aggregate estimates; they do not recompute the underlying cohort GWAS, effective sample sizes or LDSC estimates. Final production-manifest provenance remains incomplete and upstream cohort recomputation remains outside public scope.
 
 The medical comparison now reads the submitted S4/S7/S9 layouts and uses the stated 13-trait category. Explicit helpers reproduce LDSC significance counts and the 13-PGI prediction, NTC and paired-ratio testing families. These are implemented targets rather than outstanding schema adaptations.
 
