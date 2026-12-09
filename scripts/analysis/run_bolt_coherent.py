@@ -73,7 +73,8 @@ def read_ld(directory):
 
 def prepare(identifier, args, ld):
     phenotype, bolt_name, row = TRAITS[identifier]
-    meta = args.project_root / 'processed/package_output' / identifier / 'meta_v2_old_finn_ukb.sumstats.gz'
+    meta_root = getattr(args, 'meta_root', None) or args.project_root / 'processed/package_output'
+    meta = meta_root / identifier / 'meta_v2_old_finn_ukb.sumstats.gz'
     bolt_path = args.bolt_dir / (bolt_name + '.tab')
     before = (meta.stat().st_size, meta.stat().st_mtime_ns, bolt_path.stat().st_size, bolt_path.stat().st_mtime_ns)
     hashes = {'meta': digest(meta), 'bolt': digest(bolt_path)}
@@ -193,6 +194,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--project-root', type=Path, required=True)
     parser.add_argument('--bolt-dir', type=Path, required=True)
+    parser.add_argument('--meta-root', type=Path, help='Directory with one non-unified meta-analysis file per trait')
     parser.add_argument('--ld-dir', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--traits', nargs='+', choices=list(TRAITS), default=list(TRAITS))

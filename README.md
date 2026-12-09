@@ -6,7 +6,7 @@ The main European-ancestry `meta_v2` summary statistics (34 phenotypes) are now 
 
 For the alternate covariance and leave-MCS-out inputs, the [additional input guide](docs/additional_meta_inputs.md) provides file checksums, SSGAC alias checks and analysis commands. Public Cloudflare downloads are pending.
 
-Public empirical reproduction starts from released meta-analysis results. CKB and contributing-cohort GWAS analyses whose summary statistics cannot be shared are outside that scope; their code and relevant aggregate results remain available for methods transparency. Released meta-analysis files remain usable when a phenotype has only one contributing cohort. The independent UKB BOLT and GWS comparisons remain in scope. See [the scope policy](docs/manuscript_scope.md).
+Public empirical reproduction starts from released meta-analysis results. CKB and contributing-cohort GWAS analyses whose summary statistics cannot be shared are outside that scope; their code and relevant aggregate results remain available for methods transparency. Released meta-analysis files remain usable when a phenotype has only one contributing cohort. The independent UKB BOLT and GWS comparisons remain in scope. Their [input manifest and commands](docs/bolt_gws_inputs.md) cover the eight BOLT files and four fixed GWS tables. See [the scope policy](docs/manuscript_scope.md).
 
 GWAS summary-statistic files and participant-level inputs are external. Relevant aggregate statistics, figures, simulation summaries and spreadsheets are included. Cross-mate analyses are maintained in the separate repository identified by the manuscript.
 

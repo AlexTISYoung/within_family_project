@@ -11,6 +11,8 @@ Three single-cohort covariance inputs are excluded from this distribution. The a
 
 The `old_finn_ukb` variant uses the non-unified FinnGen and UKB covariance inputs. Recovered `nomcs` configurations omit MCS; for depressive symptoms, another contributor also differs from the main configuration, so this input cannot be reconstructed by simply dropping MCS from the main release. Current no-MCS configurations and historical PGI launchers were recovered, but original meta-generation execution logs and checksummed creation manifests were not located. The manifest records hashes of recovered files; identity checks do not independently prove historical cohort composition.
 
+The independent UKB BOLT and GWS comparisons use a separate [input guide](bolt_gws_inputs.md).
+
 ## Acquire or check the files
 
 Run from the repository root with Python 3.9 or later; the helper uses only the standard library. Choose a local input directory with enough space:

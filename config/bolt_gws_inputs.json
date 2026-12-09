@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "bolt/height.tab",
+      "bytes": 55788439,
+      "sha256": "26c8a8ad65ec6c9103603ca017fb8fff6384b76d71cd45e912c68829272b0372"
+    },
+    {
+      "path": "bolt/BMI.tab",
+      "bytes": 55742441,
+      "sha256": "a8bad99377729f68418b277cc53290298cdea5cd7d7b8606549ceb8c1b5632a5"
+    },
+    {
+      "path": "bolt/ever.smoked.tab",
+      "bytes": 50477001,
+      "sha256": "55c6cbc1afe5b1ee17b24bd0d973387df050512dc6bcaec2eb1b0b532b9ae59a"
+    },
+    {
+      "path": "bolt/AAFB.tab",
+      "bytes": 50143510,
+      "sha256": "665f8956e2bc9e076d1271e5a734811cff50eab67cd449bbbb6c00e3434e1d14"
+    },
+    {
+      "path": "bolt/EA.tab",
+      "bytes": 49419358,
+      "sha256": "a978c6cef0a15fc6abe83a34b9ab62e477a0db7f383483420f8179c6b21acb56"
+    },
+    {
+      "path": "bolt/HDL.tab",
+      "bytes": 55722636,
+      "sha256": "e5b9ad485fd2615ebcb11392f20d44d1448a81d5ba1eddd458879778b41d1c4d"
+    },
+    {
+      "path": "bolt/Neuroticism.tab",
+      "bytes": 50412040,
+      "sha256": "a44cb64100b721649ed10888732b75928e164fd649245a5acfcf151fb2794fc4"
+    },
+    {
+      "path": "bolt/FEV1.tab",
+      "bytes": 55717323,
+      "sha256": "96d53ca9a8147604e68c9529a09a275e60b8de972202d87f28ec1a3f42ef2904"
+    },
+    {
+      "path": "gws/height_gws_merged_sumstats.tsv",
+      "bytes": 2102313,
+      "sha256": "85e9c02fa5d0760d22519e7ff915b1759fe4c3b0b7945b60f1a37135a7c80b3a",
+      "rows": 2979
+    },
+    {
+      "path": "gws/bmi_gws_merged_sumstats.tsv",
+      "bytes": 493402,
+      "sha256": "4c393b8ded96aa23f94e4466a25dd68d8a9e9430257fcd6a7e3a0635058562eb",
+      "rows": 689
+    },
+    {
+      "path": "gws/ea_23andme_gws_merged_sumstats.tsv",
+      "bytes": 1885108,
+      "sha256": "28f25bdc709876bf1b07ce7baf0d64ffb6576400d892b0aa2a0c861100f3bcfa",
+      "rows": 2780
+    },
+    {
+      "path": "gws/neuroticism_gws_merged_sumstats.tsv",
+      "bytes": 51278,
+      "sha256": "2c0e451a4c658127ce1654ff61d0a8e020aeb698a0d177a89d9d1327fa2339b5",
+      "rows": 75
+    }
+  ]
+}

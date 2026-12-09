@@ -107,7 +107,9 @@
         "Zero sampling cross-covariance",
         "Eight overlap traits for genome-wide comparison"
       ],
-      "availability": "Per-SNP effects excluded; aggregate comparisons and provenance may be retained."
+      "availability": "Per-SNP effects excluded; aggregate comparisons and provenance may be retained.",
+      "input_manifest": "config/bolt_gws_inputs.json",
+      "input_guide": "docs/bolt_gws_inputs.md"
     },
     "gws_discovery": {
       "requirements": [
@@ -117,7 +119,9 @@
         "External BOLT effects and non-unified UKB DGE analysis",
         "Free mean, PSD covariance, no LD-score weights, leave-one-locus-out refits"
       ],
-      "availability": "Document incomplete original discovery/clumping provenance; do not substitute another SNP set."
+      "availability": "Document incomplete original discovery/clumping provenance; do not substitute another SNP set.",
+      "input_manifest": "config/bolt_gws_inputs.json",
+      "input_guide": "docs/bolt_gws_inputs.md"
     },
     "ldsc_references": {
       "requirements": [
