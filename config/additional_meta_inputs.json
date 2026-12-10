@@ -2,8 +2,8 @@
   "schema_version": 1,
   "manifest_id": "additional-meta-inputs-2026-12-09",
   "description": "Additional old_finn_ukb covariance and leave-MCS-out PGI meta-analysis inputs. GWAS files remain external to Git.",
-  "additional_file_count": 40,
-  "additional_total_bytes": 57808172943,
+  "additional_file_count": 43,
+  "additional_total_bytes": 59721225826,
   "checksum_scope": "Additional file hashes cover exact compressed bytes. Portal aliases require exact decompressed-text SHA-256 and byte-count matches.",
   "provenance_limitations": [
     "Checksums identify recovered input bytes; they do not independently establish historical cohort composition.",
@@ -17,280 +17,688 @@
       "trait": "adhd",
       "path": "nomcs/adhd/meta_v2_nomcs.sumstats.gz",
       "bytes": 607469907,
-      "sha256": "ba6fe84b12f959bdb93ffa6cc81294e0c6c904dc45b45dbd0eca9fce4c13e415"
+      "sha256": "ba6fe84b12f959bdb93ffa6cc81294e0c6c904dc45b45dbd0eca9fce4c13e415",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "5b2dae3b0d854cf159a4853856e2c96a88a7c21254f93782336aab6172f418ac",
+        "51b96c919d083b6a1b237020fd4d0773c60aaade2fed4d50b1dd46bc2d4053c5",
+        "da6b286e876315f47321dea783d3e355d139162f87b92b22ade8e95b3c51ad42"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "agemenarche",
       "path": "nomcs/agemenarche/meta_v2_nomcs.sumstats.gz",
       "bytes": 1572331086,
-      "sha256": "c526e4c7ce86e18ddda5756da773d29e0509c6bc1cbb757a4283ee3876a0624a"
+      "sha256": "c526e4c7ce86e18ddda5756da773d29e0509c6bc1cbb757a4283ee3876a0624a",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "9e0f3e06c22a33d42a5ec94469ee8d995ce0498a9c447b36e1ac22d64e87f747",
+        "55514fe8d2038e5e33ead017848706d4a67e583a8e3f64a13d107d925bb47bb5",
+        "4ae590ad2911a3398d840acf267af8d41d6c1a004a0c0aac4c7e7b35965637fd",
+        "eab983994c7ddd0316e7860fe27816a2466a46619289fe29e24b419eebe0d66d",
+        "f599ad39c40440108448c61ea7757ecb8669968aa2c4ee67c3a0c71a43b922df",
+        "8cb230747848b745783b9742ea492253174f671c65e4dc85ce6512027de1ff8b",
+        "634af2830bd8a05f29eb894809dc8ec8424acf7f2c4f2acaab6e8030af39225f"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "bmi",
       "path": "nomcs/bmi/meta_v2_nomcs.sumstats.gz",
       "bytes": 1911235930,
-      "sha256": "c069f2488db97decdfc0ecb950c1011991b3ec77d4179dbe6af8a2c5321db244"
+      "sha256": "c069f2488db97decdfc0ecb950c1011991b3ec77d4179dbe6af8a2c5321db244",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "14dccfa9e98ab2d7fb4041dbe64488990d58f0443dd9ef2f82ac4c8088bafcff",
+        "576a9603e01803fbee44db6db646391dfa202ec6de077442d7c70ecd8dbe7953",
+        "a681cecc83e96dfb9ce08793f0f9f0f035a9cb05406820fc4e155d724b32f3be",
+        "6f49355e1b0de92bb4e61f2dd7231ac534dc29a4bbf424f0dd39395979aa0b36",
+        "c4246998e886db8f492f8d04918553a8fcf28af38fc054b2035b125c0bbee67c",
+        "5c605164e636468d7a80f1ec872cff60f7a820738567bc72dc99235748a3d5ae",
+        "7ffa027b3cea7969ca8e491751b3275df71ea0509b8fe72837f585176933117c",
+        "00f1ac029d9446785d35e82e04ed8aed5a0716d0578cd07940b3259298a34a7c"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "cognition",
       "path": "nomcs/cognition/meta_v2_nomcs.sumstats.gz",
       "bytes": 1717124663,
-      "sha256": "34f1090c98982121ea61aa22bf08be4df8a7ec6ba711d82eea72c73a2f75a2f5"
+      "sha256": "34f1090c98982121ea61aa22bf08be4df8a7ec6ba711d82eea72c73a2f75a2f5",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "8cb08c9319b76c2ecd8f4957cc0a0a82219ab12ebfcae336c093e361f248c6a2",
+        "1cd31d68c038bf40d93823dddfc37f21382b7a722d7f60d6927e1f867b1c9720",
+        "19bbaac457f6e43949574e8837be017ae906947092873c4bbdaea24eca1aacc9",
+        "8314650f0197bd2676bb08cde504ffbe4b446a7cacdf24c511cf702b5d0f4208",
+        "ee1732c7939c1b53a74c023e8cfc5f400db0c101677b60710ab74d2aa48862ba",
+        "d7988babd06943909487f2d1e943387b81376b6e42be01a58d8b00050e7bd207",
+        "3745f9d1c4035efb94e8e80dd236d6a41e576df9b4331928046b0b4d5a635f0b"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "depsymp",
       "path": "nomcs/depsymp/meta_v2_nomcs.sumstats.gz",
       "bytes": 1621200052,
-      "sha256": "65594883d7f0fd0308a3ef19b38bcafb0a2fd3030b92c357b1534e2783ade684"
+      "sha256": "65594883d7f0fd0308a3ef19b38bcafb0a2fd3030b92c357b1534e2783ade684",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "352ace4930731416111ae88b464cb5878cdc476b9da5d397e3bc05a1abd075ab",
+        "b56fffc5d6bf763ce77bdbd24696f2e4e59292d6934e697af1016803ee0df1dd",
+        "5438f92b4d7f858b47e6ec9629744b0632864d2999dcb64794439d542f512390",
+        "075becaf00cc2ddc55efb748f795a3c210314dfacadf2f711c7d7b80f7ec10a7",
+        "0588b56c99be5789fefe53d35f733c215407e5c323c0079e3b9462b338d2e0ff",
+        "a996c7fa476816fe5a509ad8deed416e04a9f02e47d4605cc278d2611dc34c6c",
+        "eb38c435d3d895b6b14bd14b134ffebe20e9bcbe34cd831d9e47cb902fe1a6ad"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "dpw",
       "path": "nomcs/dpw/meta_v2_nomcs.sumstats.gz",
       "bytes": 1649602290,
-      "sha256": "c71e16472d4cb3c701d2547e53c37a82d43342de20ba5e41019d7ff33da673d1"
+      "sha256": "c71e16472d4cb3c701d2547e53c37a82d43342de20ba5e41019d7ff33da673d1",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "9d71cd66da6160798ab0ec5c0db42678a67365e472b687e295b9c47834a92395",
+        "35a7a363c4a18ba741e536d57416fc9e2a0d186200d937578b8a230e2cbf78d0",
+        "b373351779bc7929baedceb033b4afcba519e2955b483a9113c52f51dfdd3908",
+        "1c6672ed04cbceeca5e11c41acc93682b55730d29226c6af112d3f4f31c04f46",
+        "69334454d2f3190b4980cbc646decb7207d915cebd3d5434dda4674559940e26",
+        "4e0f4ee719f3681d9e9187270514bd76acb6bfcd00f9ec5f36d3ecc022801ef6",
+        "60afb6438a7713195e65769771747a5e68d52f4f702e8d5b7130f04306224da0"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "eversmoker",
       "path": "nomcs/eversmoker/meta_v2_nomcs.sumstats.gz",
       "bytes": 1912045404,
-      "sha256": "3ec811a08c7d794dc2f50cf83d5e08e105d9da58119b74921a83b7c04c9ac400"
+      "sha256": "3ec811a08c7d794dc2f50cf83d5e08e105d9da58119b74921a83b7c04c9ac400",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "7abcbc40829166e46f77c4142c24228c62492eef714925607dc034cf57e05f91",
+        "f67297019c5bd7d712b8bf675c547222daf9268a7029f49962f627c31db73c32",
+        "9bd921b1a4714704d859e5f6531a533ac9ff26321c8242f989c4eb6378245075",
+        "be95863a2bc23e0c5d1679a2c78bb813c70d387c753fb5a3f0177747b468e5f0",
+        "167f308d0a7b04390bfe1d8550f60587fbad670961b72e45fe6eee32c38c6ffd",
+        "cbb43868502b11269b33d746dd4db0fbd155ad4c9622d2d3d5543913311fd6a6",
+        "e614ba8b5d6343d77120a3595bc6bcc4250f646e820dc06749ad11d09b023cd2",
+        "142916003766927774efb4b41389a1076331f8eea9756c21dffac80761b15012"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "health",
       "path": "nomcs/health/meta_v2_nomcs.sumstats.gz",
       "bytes": 1424339249,
-      "sha256": "3d60ab655dbe64df936078f2192d811836fb1df5ff9a4bc71b39fc0ac167138c"
+      "sha256": "3d60ab655dbe64df936078f2192d811836fb1df5ff9a4bc71b39fc0ac167138c",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "94932f17ce7e54a6b127eec7edac4fb92b4b58fccbc722e332ca636d5b85561b",
+        "768e78727caccdf906b0a77ee9af654ff7af124dc8f1a190d53a823d1d720f49",
+        "2c3f173e6b889320e563b3309f72af96df5003672aa9559f3246f1c8a5e6bc5b",
+        "9e7e1f92b2b04b1d36c3e59162347a0321fa7a3ce1493ca70877a819129fa6f6",
+        "ecc9db65323e59dee0f570d14e8edcc3eaa898ea5c38352af4bc0fcd93ec5a8f",
+        "0ebfedaafd8904c776155d8560f63971c4bd4018db3d153f5b83064e34d7eba5"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "height",
       "path": "nomcs/height/meta_v2_nomcs.sumstats.gz",
       "bytes": 1913813889,
-      "sha256": "cab145cc8a1631d4e0aefc458a0a44583c3a4441a76dd6772a496c3c7e275382"
+      "sha256": "cab145cc8a1631d4e0aefc458a0a44583c3a4441a76dd6772a496c3c7e275382",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "89dfdb2b8dacfa14572f17d22518ecff55bf1d4049fa1aaabaf1c11b5a3f449d",
+        "7bb7f4742f44dc1fdf4922359c1021431b2e43e35186b9385580f433ff6c06d2",
+        "a20be32b7a74f80a1c550e9be35ba8ab2f190113a5f57cf3d17340032b8f904c",
+        "def7a48476c877bab975de7cccf551b3f604404fd0361c3849f9c3c8fb6c1547",
+        "1a722cdd1f20e27452b2c772a2a68f2439bfbd41f4667e521f85d1d693da93ea",
+        "d5b3ac99de674517d553584df91fc8d892e210aaff44459cfc83bcba4e0c3357",
+        "b79a6e05ec948ab5918764e155a103ca339df93c30316f30763636d4c33b3e7b",
+        "2a542fe00fbd452d4c5b90a5c642b4ab3912441a3e0e63ff703c7be14b85ae01"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "hhincome",
       "path": "nomcs/hhincome/meta_v2_nomcs.sumstats.gz",
       "bytes": 1284742533,
-      "sha256": "28d5a3551d0ba2371db89bcb474deeeb5f904b5263871462ba566159513c54a8"
+      "sha256": "28d5a3551d0ba2371db89bcb474deeeb5f904b5263871462ba566159513c54a8",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "458f289c8bdd8a853be79ac0ac51222749b9d053d4c8414491ecc4f05c65d741",
+        "6c6c99f0f93a4691202392e8a00afc45c1db463bcb5b29c001725cfc8dd5a9e5",
+        "02be80bd85dd4beb9fc1e403ee8b6e6c823478b4d0f406983d9faff269ffe289",
+        "390b74be828445271812407835ed4105e5179b5103ec04b72ff726302da6c1f1",
+        "b80f57209dd5226ec8cb40276ee396b488a731c217d3d2e2edb5e059755a8fbc",
+        "354df739732dcec196d884129c065c40c3b653632db25626e295e5873aaab1ad"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "neuroticism",
       "path": "nomcs/neuroticism/meta_v2_nomcs.sumstats.gz",
       "bytes": 1712865735,
-      "sha256": "6157045aa450370267fa76230df5f144387803be475d619a8ea07e3e865e05a8"
+      "sha256": "6157045aa450370267fa76230df5f144387803be475d619a8ea07e3e865e05a8",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "e0095c5c622b05bc4226c576515d8b23e02ab32b38fa28bb4d154ea7fe7b067b",
+        "360a08c4fb3f6f61066ab7eacc89f426674b1e0d35fa59d06f085dfb596013d2",
+        "15898f933ed7729d88285d681ad08265ad9bdad35a2d046345621982e12d6731",
+        "56837bc576a4a0ed5f1a21d69b5cca664d0b28c4418675337bb7ff4ecc524561",
+        "0cfa532268d29d0571d8ad94c799e835604e2ed7d4e2449b2e94ab0095c6036e",
+        "75337f31c4e2a03fdd0a8403046ad27908a6a92708cc87131720e33e23ed78fb",
+        "bc5a74e2cc60b385264af65bbb1c52c631f7a34734185bfe206578310ac5a592"
+      ]
     },
     {
       "variant": "nomcs",
       "trait": "swb",
       "path": "nomcs/swb/meta_v2_nomcs.sumstats.gz",
       "bytes": 1658000703,
-      "sha256": "4dc3020415d266acd64ba83e7ebd53984aabfa51ead17b92af7672e7b1097933"
+      "sha256": "4dc3020415d266acd64ba83e7ebd53984aabfa51ead17b92af7672e7b1097933",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "357ecb781dca90ec7f41db14a7fd773ba37a3f34533d24cde5acf8d233d73b4a",
+        "55fbf9c4de76e0de225d42ef6c8f9b2850139ef65699735b673a3b15d2676bbc",
+        "5a2de6eee900b324fffb791cca9711b7cc3be62bace30a2cb5b3e8d0bc9b114f",
+        "ff031f4a495e0ab24fd5d371ae7cb4999c3a082a84a869168c5064f0a1647635",
+        "e8e654b82e3e35363241fabb289cec45e15ddb1154b67af7fc1ca5a017f0f3d6",
+        "bdec5bb8a98e9191c6ff74afac8ef8693fd2005ebd751ca4acd43ebf02420260",
+        "829b340a82b9a7fc1bff97a128a1d53059ab7cbd70e38c199c58ad20adf005a6"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "aafb",
       "path": "old_finn_ukb/aafb/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1605731132,
-      "sha256": "3317fea1fa64cfee2d4d3e3d92c26a8e0746f4da1d3f8e17be63887b446118bd"
+      "sha256": "3317fea1fa64cfee2d4d3e3d92c26a8e0746f4da1d3f8e17be63887b446118bd",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "4caed5bfb3f5a909bc250e37d214e25a0668925097548b7dd0f116c5448de725",
+        "d3fbf52251e0eec568df3925c48ae7fb6ac29997b0f26e43af42e684f53dc936",
+        "6f4caa91e2ff97c37ef08f05ff4b39ff2d651edb25ef9c2b970bd46c67ac42f4",
+        "ecc9df7cf49faa58af82c23f7b8542d5c93c1eee0ef93a169a053252778ce425",
+        "53ee14166e57a64a5422a56b253c6928a775cd0845800bc571df6f75fbe242f9",
+        "12f5d0f1476eea5a5997e948d903d59285fa539df77bcbe17dce784b24458dbc",
+        "cb5042a8c99d318253b55ee4aab9315e8659d3b1fc1bbb696f70572ffadfaf20"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "agemenarche",
       "path": "old_finn_ukb/agemenarche/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1272855374,
-      "sha256": "a96d0acb90101e6aff1c0481c1e87cbb5a111b8887b944ee3601b90c8cc19545"
+      "sha256": "a96d0acb90101e6aff1c0481c1e87cbb5a111b8887b944ee3601b90c8cc19545",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "778488be97df8de74cd9b90e11f170d391053ccbbd138418cb3e4cd7e59e77ac",
+        "f8f4f13bc3379af3f604a74a86b4d12074530274f7caed9ad48b3ac2e720dcc0",
+        "53a28326c6aac53550db82e9522fab1a958c3d97b8455a4e5ca08908ed22f4c4",
+        "b82b7383862bd18e01e0f54480f3b531a24fa85373a6af8f700f424b1acb8308",
+        "1aa8134d50b7b1a0cbfcf7709fcf20e9299d5d56a5556b1e9de1db923baef02a",
+        "7a52589b0ff59b3894818db2a67f2d8441028c2262e28c6e01fec5d8ce1d9991"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "asthma",
       "path": "old_finn_ukb/asthma/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1349748473,
-      "sha256": "81e9afda6b81e919a58798e97dbcf2b27ba9ae4682cafce1136defc5d1ac99c4"
+      "sha256": "81e9afda6b81e919a58798e97dbcf2b27ba9ae4682cafce1136defc5d1ac99c4",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "2a58b11ac4ad9d5f955215d69a8955e33cfebc52d10dcc8ba51221490a0aa785",
+        "b9351c26351ba8da8a7bba905076ac235c82a14b69591313ea484dbde1056419",
+        "f506b33a7a864f790d965a0bb7b898e34442fddb9fc5a518ce727b9ccf900526",
+        "ad731837cc2b034e56cd827891985ba0bec2955cefdcaf7fb9d8fdd56367e376",
+        "6c0ece0a2040831ca58b5ce5341a75df05112a5335309ec0b8e6aa4cca320c05",
+        "fc221cde76e3c47171db191d1014dae0c5a511520e6e361fbc5e3e581e1a8097"
+      ]
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "aud",
+      "path": "old_finn_ukb/aud/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 632264193,
+      "sha256": "5a26911e14d350d641fd031f2f5796eda68310c1ff29f5bee5e4d77aea4670dc",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "3faba6f139c7aeb1b06c342e088282e9856e8b9172f6b6d53c8659658118619f",
+        "204dcfae4723f95fd7056f96b2c330a54c179693800a8d4ef633d6a0aef4d59f",
+        "ac62b09c9b86cac02e85fb1119366c1429943a9a0d59961c3e9aa47f3e04f001"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "bmi",
       "path": "old_finn_ukb/bmi/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1813161540,
-      "sha256": "7f2662e827c8555fc4064528fb1549b1108965de14ee1e38aaf4cd8e78cbc158"
+      "sha256": "7f2662e827c8555fc4064528fb1549b1108965de14ee1e38aaf4cd8e78cbc158",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "4bcd618ee922334664caa331588a3b00cc77c58f19ceb127f17df849ced6a864",
+        "2d87624e21000104128a26b607ed2f181d929c594089787c560b9be56cd3bfe7",
+        "760c413cedab67640b5279cb8ddfd83423fc968c7b947be425293f1096ac455e",
+        "0e08ad78fc83a5e2da6f8823473808ee2408045cbbc7a645bfbb92e319bcfe93",
+        "3ed88c5276d91eb515b4f2aa874d31763349c00196e4fe28a70370444e9cab19",
+        "3f79ad730eb88e5ddacda3eed9ad54e33e16623f4f091c79490b770299c14a6c",
+        "6ecd24ac4364ab8e99e536f1e36978e42982c88101a50b3fe1528cab5e1e056c",
+        "91dfbb113956717bef2282971f911d10b861c1bdf0e73477c04aa5f58268765e"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "bpd",
       "path": "old_finn_ukb/bpd/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1390559564,
-      "sha256": "d254f4fff65535a1eff80695dc631e6e339335e06f0a0a06c71adbb10decb018"
+      "sha256": "d254f4fff65535a1eff80695dc631e6e339335e06f0a0a06c71adbb10decb018",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "718f9c995bc8f32e98b8174a7ae34cc35848761aa03ff9eab3822515717b9811",
+        "0af0ed954d4a899e8badd0112abf1fee214ea9072ae6a918ab240a99d1eaec18",
+        "cddd4548a55dd83714acff3c3ff556694cc36eceb9f6b450d620df48b408afd4",
+        "e08f160a42033f7288c164ff9a349c21025323a5427c2f685f7b50e1babb06d1",
+        "60eb0e2d0bd195aea61f7bb78820bac24863cef7d07f5a6207e57d52f062f9af",
+        "bdabfe0d69b314dbf0bfa7dc01f8317081a3933085aa4866baf3ac0e01ed9497"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "bps",
       "path": "old_finn_ukb/bps/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1464616140,
-      "sha256": "813e7adc63c116f0dc624f6492002af04fd7212c2ac60f7f720a7636abbf2766"
+      "sha256": "813e7adc63c116f0dc624f6492002af04fd7212c2ac60f7f720a7636abbf2766",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "34638a7215314fe1956a187a1a52edd26614cda204303f8c53b741666f2a50af",
+        "bdde5dd5c1da5705f3bfea60ebfef71ee6a4fc1ab88589e3acd48a2a45ba8f5e",
+        "63ca309e183253d170fbd2572c697f36a267b39362e14f70fa272fb71e1adf21",
+        "da2aa807b462965e0ad2ac7336967d025adc58602caf294bf2b7741a3470d7b4",
+        "c9e503e70ffb428af01a8ddaacd7bd25efdfec062082a121f1516b8a30c52400",
+        "28bca5be1aaf4843fada40f0df679e6a54f0b95ae4541241f5e390245e258e6d"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "cognition",
       "path": "old_finn_ukb/cognition/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1539163426,
-      "sha256": "3ba2e3dfc7002fdcec7e26b79020771be61a61a29168a16d0e4c39df84fca2ce"
+      "sha256": "3ba2e3dfc7002fdcec7e26b79020771be61a61a29168a16d0e4c39df84fca2ce",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "247d82c2d9550e8fcd579218d2810420215efed727679981d6e2145c5d65fc93",
+        "fe511fc0bbf3be1b31432fe4967bf5f3a65d33da825462e7554baf6c2e8824b2",
+        "043d70c06976eb1cdc2a3a010c95ce5664573f0b89f70d64516eed4c0bc73448",
+        "f6304bd9928aad53bd3323c7d9a82547f22b92e551ba5a3721687cf57b5ccc9d",
+        "d2a459b47039880d99139a22a88b7a8bfec0938279bff05e0c631467c0ba9700",
+        "1c41a514f78a2d3e2c3a3c5bc6f7ee35886a839d8678100b7df8cd9bb345cf74",
+        "c7cd932da554434cde08aa809679698edc140655e754739ce53ef8cab611f7ce"
+      ]
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "copd",
+      "path": "old_finn_ukb/copd/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 629540454,
+      "sha256": "7393fb90d34b2e37461811046db590ee79c43b25dd90fbb8afac43fc761ec3b1",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "99c44fc35ea811368f5cd74f4be77e295b2b4c59a679cdbea90833edfc826cda",
+        "0670697133834d4d868a9ac0025a9e6cf2312677ba972a6897a5d4c1e74bf1aa",
+        "8781f115f9b0375f4dd857d78a311dadc6c6e715ac0ff436bdbffb16beb19590"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "cpd",
       "path": "old_finn_ukb/cpd/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1318691614,
-      "sha256": "c599be6eddbaad0d8711b63268c401d2954c21d57c1fcefe2dcefc67dffd4c1c"
+      "sha256": "c599be6eddbaad0d8711b63268c401d2954c21d57c1fcefe2dcefc67dffd4c1c",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "457e2743a45e04c821d5208bbe25b963320d0003aa3fc90918a7345d5409e83e",
+        "48c290efd89d5eb670543885f44a81cb0cacf1bd92a64278af5a672cf93f41c1",
+        "cfc5156798528e2cbc07926ac82370637d360cf1b09eaaa75ba314e2d743dc0a",
+        "e53a30ec32c015012f0dcd03239602ffe0a0508859e6a7213ccef9de69d172ab",
+        "dc5de253c2673434e622cf438680cfec9bf12c724a2454a2eddb6126c6c66929",
+        "579c1ebe484c1318f191c284b679443c8a93ceff9b0573ca3edb9ccc1e9c382a"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "depression",
       "path": "old_finn_ukb/depression/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1948170084,
-      "sha256": "7308439fe204bf9b03b38136797d2de07ce835a9e47feb420091baf721d5ba43"
+      "sha256": "7308439fe204bf9b03b38136797d2de07ce835a9e47feb420091baf721d5ba43",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "f4caf068da20dca55850429ae8bffd4240638babee1a3121151d14c52ceff4b5",
+        "c8b38c69d33ed080de890f4ebe2d92ab752378aea50bdbb8cf1b261e65b1e1a2",
+        "4a558f0ce1e42e699b48cef246b3ed047ded913f181d2345aad0bac8de173b58",
+        "a2695daac9ef3829c3b3f58237dd6146061d01b2a5b5dca30348d8f52d76ed40",
+        "d95afc2d0b922923bc8da6f945304535d08616bf3cc9bff24ea82c14f3769f35",
+        "a3dc325e9ac0890910f26cbb7f465c3988a5d99b6ffb310c05009868c02b7dd7",
+        "855b7af21b7e4b789698017ffa6f09de108d867e62f4586dc6478d9aa2a68886",
+        "1b5b01969a8906384b54546ae166f3027a845f0a6ded24931a5f66cc673ada93"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "depsymp",
       "path": "old_finn_ukb/depsymp/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1422177519,
-      "sha256": "0f4aa06adda6e3eed2115143946680242ccfa3ceb2612a515b28baadba69fdab"
+      "sha256": "0f4aa06adda6e3eed2115143946680242ccfa3ceb2612a515b28baadba69fdab",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "6ac746a3cbf76b17f26e6f0df5a24eb9a1fe14a00d2fc36e7bd8e102698ea0a1",
+        "b73d7fb632a0eaa0af1f6933ca305d820d45a24972e7691d1d321535f0a2c71c",
+        "56e14021cecda323d7fba0e6e1e97726f0405ee48510eb9a71640eadf7959ed1",
+        "c0ede2fee54a21d4360cb1da56ac907aefa2509a4668bc1f720956104243d0ac",
+        "fc904611ad11acf3d4567861439e5d7a9a5278b7240ccf1a5a97b8ee47b6adf4",
+        "996ec6d38e69e482fddb76f0dcc7a72648a0d970ce214380c458c0972f48dae4"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "dpw",
       "path": "old_finn_ukb/dpw/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1461567214,
-      "sha256": "12d24ae88ae0e23f161b5095de6f90094caa2ed4b353d6d4c5f276e6f7a4319a"
+      "sha256": "12d24ae88ae0e23f161b5095de6f90094caa2ed4b353d6d4c5f276e6f7a4319a",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "028f41a002a472490f10384af9482848e1ea6546e20dfc68e0f2c4baacd29166",
+        "bf13b6239566da89258efabf91a390e110deeea3204d521a5810e9fc60c79cb8",
+        "9b88a13d048994d2473818e0836edbe7c391ab8033688383845e0fb060ac870a",
+        "b50553b302513593e5178324b60237e058e2938ce6eee19d0960dccd8976372c",
+        "251224c26ca25ee6f522cf13992b8fb52ff5ca5b78bfef8ed9e070b015644ca7",
+        "89bf3b86070534c19171efe977555d8b05bf15bd93699ea92e9e311e87667856"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "ea",
       "path": "old_finn_ukb/ea/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1732150657,
-      "sha256": "466e42b8e2b04520dff305036285065614f519e68b0adb9ca650aa75a3750446"
+      "sha256": "466e42b8e2b04520dff305036285065614f519e68b0adb9ca650aa75a3750446",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "f16a1e8604238a8a0ff074dffe2e24d637e0b3908c2f266bb52aaa0d70555647",
+        "cbb199b7a48407888a6db8b8ff7b99e1d835f7e5d4632d24122a1710b23e1e32",
+        "7e6c8115fd757d3716d76401d765df006f5dc746b2468fd744b315b70149bea7",
+        "dba918806ba0cb90a032a6993f6c9c24341689270d2755bc65bd22738ce66c9e",
+        "f88e70b631db504331b5b1ec65c5bd8300d36c23690dbc67d6d476babab6f17c",
+        "b2a3ff4e8b8ef7e3cb603967a655e5854e591394db03e7e97d84abe6d5352301",
+        "344489f05c8aebe108c7cd5c409c2e7e119f8acbf0254aa52634a1348c3f2890"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "eczema",
       "path": "old_finn_ukb/eczema/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1397788801,
-      "sha256": "d8fbfff78bc042677eae464ace456f903c5453bdfcd88b9842af75e96712e88e"
+      "sha256": "d8fbfff78bc042677eae464ace456f903c5453bdfcd88b9842af75e96712e88e",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "c7aed51fc6ae9082eecd62accc2c18a9010ffc0531d78377beb1ff4d99219b2e",
+        "09a840c227ac61de4375bc54fbb890ef91057107cfb597adb40eee8532c35d4e",
+        "a20b9bbce28307d63fe38a11f68f08da1749df78384cdf0df6853a689d1da063",
+        "fb57c75ee0462d48f23c1d2de13267aa8fb904d423ad208e8091a270887f634e",
+        "b10fa1c250c1d80846299ff6944d29be1c3e3b7cdab4571a6587e7dfd912fee3",
+        "5a557ffc4e6d940363b894b45f1c046de26471735714ddba467e7b5b578d255d"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "eversmoker",
       "path": "old_finn_ukb/eversmoker/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1912774502,
-      "sha256": "1376b481693631f504ec7ecb2383f352066bab3b660a4f827ba18bef0042f52a"
+      "sha256": "1376b481693631f504ec7ecb2383f352066bab3b660a4f827ba18bef0042f52a",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "e6ef327ca42c9020f5400431ee663570eeb7639c878ced800d6b56a008de5a22",
+        "716fa37e0dda5639fd829915f7c6df4e91dcbfea23695a09045a0775a9be0a47",
+        "2884d07b53e19d0e0ece9947869e5fb3459098ed6f00d58a2aa9056fc1f1352b",
+        "68630dbce77c532acca7eb451c2ea5e595fe7e005e8c03f60cc3ddbe0583a935",
+        "d39d7aa38687c38333462e90ae2762593c104e897133e34265e3e18810426c6e",
+        "469d8f31c0d01beb9faed067d1b1bfdc8f904045be99ba78002ae07c6dc7ea9f",
+        "8e3c695c9cff24e453d8137731774cf4323effaeed39ee989053be55f7b6473c",
+        "879a5eabc8682776e80800a629139846dc0c9ce74728e734b47d536cbf267fe5"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "fev",
       "path": "old_finn_ukb/fev/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 899328619,
-      "sha256": "e09bea5800cf9ca3b41a54ec953759436aa4978ff6a94433578f23e392119b18"
+      "sha256": "e09bea5800cf9ca3b41a54ec953759436aa4978ff6a94433578f23e392119b18",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "979768961de8f5cf00f0219a044705db2f4187f4e63b4e7d7032f9d9f54d8fa7",
+        "f090a6533003bc2fc9c773d721c7f88af56d0eff630b770474987d5f3f19cda1",
+        "d01f34872b630fadc21f1b413f8238144c80dbb15d0ea9bd57e24b36dca07514",
+        "97b14a4c52a1cfc91033947285a8b3a1a3ca4339fcfd03430e46ebd14adcd2bb"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "hayfever",
       "path": "old_finn_ukb/hayfever/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1388509395,
-      "sha256": "f869ef8e8c4da4c6cac1fb81de954cb19c3dd6149c9b8469b0a42b22c9b3f593"
+      "sha256": "f869ef8e8c4da4c6cac1fb81de954cb19c3dd6149c9b8469b0a42b22c9b3f593",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "100dd9063fab79ff549a507b91871c7687f70c227dc89020c599544a7bc3fccd",
+        "d27de7ff9650828fa220dca3067b7ebe3137b6f7629a2d56b8d481e062bfb20f",
+        "cfcc5955b021df793226d8c4f57d02466315207ccaea80111db9d324143b44a3",
+        "5834958bbe65d713ba1f7e06383087245a1caf11a7791bf9f59ff93354064885",
+        "86e418699aeb28c0f7d44a77cf5497401bf3ce50e8587571190cb008b6bda540",
+        "ce887c1844ef18a49e52f5fbfedc7fe7f8fc8eccfe518002552688b5affe47cc"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "hdl",
       "path": "old_finn_ukb/hdl/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1638290768,
-      "sha256": "91b5fbd66ff630c1cc404e0b1436b6f90d1c3a749f23edd36518b352c78493ab"
+      "sha256": "91b5fbd66ff630c1cc404e0b1436b6f90d1c3a749f23edd36518b352c78493ab",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "773c38fd7d4d433fce61475e6ef525701eadd0abd65423e2854e07d6c946aae2",
+        "a27603a799128014afed49e55351bf5aa4b9397d1e8ea906413dd7d63c04968b",
+        "979eab688ef887ed52eb433fba46f05b49397849fb3754bd23ebe1814ed322ce",
+        "4936b529f3e2adc68ae9dc478f57caed1316f219742bd7d8e32a4697b4c717ca",
+        "320b0a9b2447728b10976a9b05c91b75311140554f7452ffd9a213e35da8377c",
+        "1834ed42802ce95352e23794cbf2b78ba0c0f1a0b7f7290352214144591aa24d",
+        "b9a09e935b69fc96d042201b74bc44839e87255549c61fb28ebc1c8a858f8e84"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "health",
       "path": "old_finn_ukb/health/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1057381842,
-      "sha256": "e0aac11ceed4e7f6a21105cd1c4812fef0a840cd4209e5d12c8afd39a97915c1"
+      "sha256": "e0aac11ceed4e7f6a21105cd1c4812fef0a840cd4209e5d12c8afd39a97915c1",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "7b3982b1cdfa3ed937edcfc76db9646efb0d84fd3aedda0b611957f15a83f48d",
+        "36a7460bc6ec7afb0a8e68020006801e0a09823ea75853318c4a4caa4636d140",
+        "3213131369d685f75dc88da3ad818d3e9eb2d23922fa96ca81d96297c50596ff",
+        "fa4eeccded25d1390945ea1ede2f3335fb4374bb25408207d6ca1c38f674368f",
+        "8a3204133f0f5b02d27ee77f05f0b7e2b90427a50ed9a03ed52e7e79b6bb2906"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "height",
       "path": "old_finn_ukb/height/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1816267100,
-      "sha256": "54a5e21a3c1eb71645b3ac6b2c5accf757e7b55b3af58e96ce964fceaac215d3"
+      "sha256": "54a5e21a3c1eb71645b3ac6b2c5accf757e7b55b3af58e96ce964fceaac215d3",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "3441b5ee8e0f47ac88dee650e6ee77927d93561ab84f6d25be8da33ff6451ae1",
+        "6b588412c1f24f56c020de29f89aa96df494ea53d919adfe55935d8fb2f20b66",
+        "043cf0c0eb0cfe130e32e6be03f24a2480c34409bb4e2d8892dcb2830266a6c3",
+        "7a7b508fab9434e9c7f6214580e668b4058b520aba376cad6d9831ade266f366",
+        "e31c661fbf922a5af773e3504a2450ffb67b65e7c81e3f6390f27d4bd9f3571e",
+        "5e3738c5ec18b4072d6049a26faee21c1265624fc76fb1bc760bcd9ddc43610c",
+        "3a9d63f64f9a53ea132a7ff21ac6e46b04f404d5ff83f45b0be2d6817a02160f",
+        "05d6dcf10616d17f086326c6b99290e6dd1d49e0e93f4722f981eea978ea057a"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "hhincome",
       "path": "old_finn_ukb/hhincome/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 734322114,
-      "sha256": "0177950c243fd67da98ff3595932cacd83986960a5a77e4052b4b170b80f803a"
+      "sha256": "0177950c243fd67da98ff3595932cacd83986960a5a77e4052b4b170b80f803a",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "5046414a3ad97ff7d391491d1545a6a48c1556cf5cf20bc4f3e2e76e669725ab",
+        "3be9e4a23bee89e8860b86265cda5ea7120b81f61cf55858a3d36cc72e383ec9",
+        "3552b1d47a3d880a342dd82b2a2060d77708c7a65f2655dba612441ac7dafcc6"
+      ]
+    },
+    {
+      "variant": "old_finn_ukb",
+      "trait": "hypertension",
+      "path": "old_finn_ukb/hypertension/meta_v2_old_finn_ukb.sumstats.gz",
+      "bytes": 651248236,
+      "sha256": "dd8e5b88febd810867f71da89c7deea5a7611899572056457be8553baa26f592",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "729fd935729979bc2b866d91a01a193b50e0120e8045db2a4acdb9c0cce69b1f",
+        "e6a52e5c78a59c079a285cc763a08a7c3672e14916f09ee6fa37b26ab0022e1a",
+        "bd855b450b6e160a6df2e3067f57b1340f64b053045a817026deb7b4593ab800"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "income",
       "path": "old_finn_ukb/income/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 726198603,
-      "sha256": "655416602ce2d1c8c25ebb0b35efa409f5e4c5623a355fd142c77a7595a4bae5"
+      "sha256": "655416602ce2d1c8c25ebb0b35efa409f5e4c5623a355fd142c77a7595a4bae5",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "e20cdeb73ee9d2e4e6698558dc43a1811f749b7057a1ac9e6f147b8c5ce72bef",
+        "429ee266e4940d1f9b8019bc688d45c20306ab18e4970dbd5266f6e3b35d42e0",
+        "62d4552fcc7cda31f10fd78e656c0023e2515d88b4562d939722c72a9b4fb940"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "migraine",
       "path": "old_finn_ukb/migraine/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1349447411,
-      "sha256": "a04bc15c005744b5672df838e4a1b85eaa0a7caa5c1e7ccb5844c009dc6da1fd"
+      "sha256": "a04bc15c005744b5672df838e4a1b85eaa0a7caa5c1e7ccb5844c009dc6da1fd",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "33bd126f2b2dec43e206a0d10f24805938128b613ac76a496458b7438e9b8cda",
+        "d401052638d76f3ce9572d587f82b20cfb19c61c0fb7625522c433804429367c",
+        "2cc80e12c242da1f2a6ffba3567b855782d76367cd80d280f2bb702b19524516",
+        "6333c4e3a304d3f6740d12f3c8affd0442c1e290964a126a1e572d333b19082b",
+        "b6a7449a6f26b58fdf84920fa7246018d307355c75b0b71e472b3af206262660",
+        "984f3767203c69f98b96d9ce36d8f8c75f34d2baaef82bbd3a7e4b2c9533282e"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "morningperson",
       "path": "old_finn_ukb/morningperson/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 359876382,
-      "sha256": "c81f60aa7451ea25cba567ec9be5f9ead204cb930e9b90bbccf2ecda01e0cea2"
+      "sha256": "c81f60aa7451ea25cba567ec9be5f9ead204cb930e9b90bbccf2ecda01e0cea2",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "d881a3fb941e4d79dbefbc55fc919366de4ef528534dc794950aadeb06633a61",
+        "c4823dd52e3223df6578e47dbe1bcbb76a489e6484f62eabd08032781b744e28"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "nchildren",
       "path": "old_finn_ukb/nchildren/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1496331013,
-      "sha256": "89e31c82f3a03e2d1b3582f78cb09512c71d6bbeebd86ea5c3c238aa69900b70"
+      "sha256": "89e31c82f3a03e2d1b3582f78cb09512c71d6bbeebd86ea5c3c238aa69900b70",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "90c69480347ad6d36ee3a9e16f4c32101036a34945c5585b2dfe95ebd89805d6",
+        "900bd1d1f8df42aec06d20fb70704cdc8e209aa33be92aeb4b33d3eb01acf8ff",
+        "d70abd54787730d11855ebda9fd4219e78faa4c300ec724b7ef223f7c764a705",
+        "6d21538dfbe038a10271011560ddab7fdbfc6d261131aff54630e870124fed50",
+        "982f6f14f04ca9ddfff459dca875f30856871c1cfe4306eda12976ed1c032d6d",
+        "a374dc392d74bb2bb0d7b8bd8168f76279908e460bf86f452f52c350c858e435"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "nearsight",
       "path": "old_finn_ukb/nearsight/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 872073798,
-      "sha256": "97c61546376963d62b483ff4d6dfc1f4d8f3a3499928faab9f706f0679a0658b"
+      "sha256": "97c61546376963d62b483ff4d6dfc1f4d8f3a3499928faab9f706f0679a0658b",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "d626b688f3190374edff6756159355ed028824ffdae5892ba54df18fef953fd0",
+        "51838772f3db115364d770088604a6c73ed7f7da707f22c12c86b6cbdd940e3e",
+        "db9d991f69c799facebbb106386c50652111e49be510c1a952c0681b27ecdf4e",
+        "49c4a69aa95fb0beeff2641a3f23956bed7d2c7fa00756142bf2e025d7b7241b"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "neuroticism",
       "path": "old_finn_ukb/neuroticism/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1527212930,
-      "sha256": "caf88436e92adb12a2866828458ff7c476ca4359cf523b1f7e5ff3e4a0c9bd98"
+      "sha256": "caf88436e92adb12a2866828458ff7c476ca4359cf523b1f7e5ff3e4a0c9bd98",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "6e987ec084a2606f439c70776734518f5511352062b8983de72c2689be91d1d5",
+        "8b7b9340f94a3e677ad516c977945d146994f244dbf3c9147535cfd66b5050b6",
+        "416bcbc05d89849b4f64156fc40c5dc5ec00cbf072a0a9ef48500356fbdd78d0",
+        "9cc41b8a1b47f5169fea072c92d889b81afc92de79b2b0f12f8a68ee76cd9b9f",
+        "f5c980d4533540b4decade6df304ac0b3c26d560b47d5dc195b7fbc061f0e82c",
+        "180ee23d3756a3c2c68481a48757982484f81b39cf2b272c77d4aea750ac01ad",
+        "d64703b2a18bacd720bfca4abf8a1d4028f23bc18bd784349fd851b0b938916b"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "nonhdl",
       "path": "old_finn_ukb/nonhdl/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1883018996,
-      "sha256": "3c1d18d9ddf514e368c4135c612371f1e269721c87b0bc5279afdc8f76043d92"
+      "sha256": "3c1d18d9ddf514e368c4135c612371f1e269721c87b0bc5279afdc8f76043d92",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "4507bc233ab5885a9ecc3b774fe8a05d658b4aca4ca06576bd0188ce7aece7c2",
+        "0c6eebf229b93693af16e86d424d33f0ba2f7ad8e811d7dd2c86dc2b73d3c3bc",
+        "0de2b7320ec8fce6603f8f76b332b79d7b1c7e7e30077ac93979782afd09c02a",
+        "ab2f40896d617a4db56b0afd89e0c916442959db93cf494eb09f5ca3311f45fa",
+        "6d510bd25913051a55852926ff605db976cc20313636d620077a78079970ff79",
+        "eece673b09ed3a61efca0ad01f81d7fccdfe2583943c69972b549e40925759b1",
+        "a16108cec9deeb48cc6528e3b285ece66fa82492f898ff3912832db52d420971",
+        "a5df49cf9a9ef4bf841f8c9f8bb17ebcbf03870de3eb17e1b9d8b949599db041"
+      ]
     },
     {
       "variant": "old_finn_ukb",
       "trait": "swb",
       "path": "old_finn_ukb/swb/meta_v2_old_finn_ukb.sumstats.gz",
       "bytes": 1445986491,
-      "sha256": "a0658a205d5c0f3f76c4218b2ffbaabf4c058c8106423837485e375c94ecdff0"
+      "sha256": "a0658a205d5c0f3f76c4218b2ffbaabf4c058c8106423837485e375c94ecdff0",
+      "part_bytes": 250000000,
+      "part_sha256": [
+        "dd99e0411af902fd3ec0250ffac0403013fdfec9eb37bf8134a97756470a53bb",
+        "8a86f39ffc77c00466e7bcaf59ae3b46b7e38e0e58b7ed43fbeac842d18e6fd5",
+        "cf82bc7a1c198612943689718efc6e4845cbcc6fd2beaea2416663e0bfc37207",
+        "1f92eca9bf782ba1a7f35268273a03a2719da6f957482fcd6f1435996c902062",
+        "c261010ce5f2b77812e30ac837447c0edaf6b075e889dae5fd1fc279cb42df61",
+        "569af30b1c5df6e76592e6c0ef97500e731102535eb457518db49a8988b8720e"
+      ]
     }
   ],
   "portal_aliases": [
@@ -319,10 +727,12 @@
       "adhd",
       "agemenarche",
       "asthma",
+      "aud",
       "bmi",
       "bpd",
       "bps",
       "cognition",
+      "copd",
       "cpd",
       "depression",
       "depsymp",
@@ -336,6 +746,7 @@
       "health",
       "height",
       "hhincome",
+      "hypertension",
       "income",
       "migraine",
       "morningperson",
@@ -346,9 +757,12 @@
       "swb"
     ],
     "average_basis_traits": [
+      "aud",
+      "copd",
+      "hypertension",
       "income"
     ],
-    "scope": "29 of the 32 submitted covariance traits; not a complete reproduction of Figure 1/Table S4."
+    "scope": "All 32 submitted covariance traits; cohort manifests are not available for this release."
   },
   "variant_provenance": {
     "old_finn_ukb": "Recovered covariance configurations use the non-unified FinnGen and UKB analysis variant, distinct from the main meta_v2 release.",

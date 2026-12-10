@@ -4,7 +4,7 @@ Code and aggregate results for the manuscript submitted on 20 November 2026. The
 
 The main European-ancestry `meta_v2` summary statistics (34 phenotypes) are now available from the [SSGAC data portal, December 2026 release](https://thessgac.com/papers/18). [Download and reproduction instructions](docs/ssgac_sumstats.md) cover filename mapping, input checks, heritability, cross-trait correlations, baseline-LD and functional enrichment.
 
-For the alternate covariance and leave-MCS-out inputs, the [additional input guide](docs/additional_meta_inputs.md) provides file checksums, SSGAC alias checks and analysis commands. Public Cloudflare downloads are pending.
+For the alternate covariance and leave-MCS-out inputs, the [additional input guide](docs/additional_meta_inputs.md) provides Cloudflare downloads, file checksums, SSGAC alias checks and analysis commands. The [BOLT and GWS guide](docs/bolt_gws_inputs.md) covers independent UKB comparisons and fixed reference inputs.
 
 Public empirical reproduction starts from released meta-analysis results. CKB and contributing-cohort GWAS analyses whose summary statistics cannot be shared are outside that scope; their code and relevant aggregate results remain available for methods transparency. Released meta-analysis files remain usable when a phenotype has only one contributing cohort. The independent UKB BOLT and GWS comparisons remain in scope. Their [input manifest and commands](docs/bolt_gws_inputs.md) cover the eight BOLT files and four fixed GWS tables. See [the scope policy](docs/manuscript_scope.md).
 

@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """Verify additional manuscript meta-analysis inputs; optionally download missing files.
 
-Uses only the Python standard library. No download location is assumed. SSGAC
-aliases are installed only after matching the exact decompressed text checksum.
+Uses only the Python standard library. SSGAC aliases are installed only after
+matching the exact decompressed text checksum.
 """
 from __future__ import annotations
 
 import argparse
 import gzip
 import hashlib
+import http.client
 import json
 import os
 from pathlib import Path
 import re
 import sys
 import tempfile
+import time
 import zlib
 from urllib.parse import quote, urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler, Request
@@ -23,6 +25,8 @@ ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_MANIFEST = ROOT / "config/additional_meta_inputs.json"
 VARIANTS = ("old_finn_ukb", "nomcs")
 CHUNK = 8 * 1024 * 1024
+RANGE_CHUNK = 16 * 1024 * 1024
+RANGE_RETRIES = 4
 
 
 def load_manifest(path):
@@ -46,6 +50,15 @@ def load_manifest(path):
                 raise ValueError("Invalid SHA-256 in manifest")
             if type(entry[size_key]) is not int or entry[size_key] <= 0:
                 raise ValueError("Invalid byte count in manifest")
+            if kind == "additional_files" and "part_bytes" in entry:
+                if type(entry["part_bytes"]) is not int or entry["part_bytes"] <= 0:
+                    raise ValueError("Invalid part byte count in manifest")
+                count = (entry["bytes"] + entry["part_bytes"] - 1) // entry["part_bytes"]
+                hashes = entry.get("part_sha256")
+                if not isinstance(hashes, list) or len(hashes) != count or any(
+                        not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value)
+                        for value in hashes):
+                    raise ValueError("Invalid part hashes in manifest")
             if kind == "portal_aliases" and not re.fullmatch(r"tan_2024_[a-z0-9_]+\.gz", entry["portal_filename"]):
                 raise ValueError("Invalid portal filename")
             entries.append(entry)
@@ -108,27 +121,117 @@ class HTTPSRedirects(HTTPRedirectHandler):
         return super().redirect_request(request, fp, code, msg, headers, newurl)
 
 
+def fetch_range(opener, url, start, end, total):
+    request = Request(url, headers={
+        "Accept-Encoding": "identity", "User-Agent": "within-family-reproduction/1.0",
+        "Range": f"bytes={start}-{end}"})
+    for attempt in range(RANGE_RETRIES):
+        try:
+            with opener.open(request, timeout=120) as response:
+                content_range = f"bytes {start}-{end}/{total}"
+                if response.status != 206 or response.headers.get("Content-Range") != content_range:
+                    raise ValueError("Download range mismatch: " + url)
+                block = response.read(end - start + 1)
+                if len(block) != end - start + 1:
+                    raise ValueError("Short download range: " + url)
+            return block
+        except (OSError, http.client.IncompleteRead, ValueError):
+            if attempt == RANGE_RETRIES - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
+
+
 def download(entry, target, base_url):
+    if "part_bytes" in entry:
+        return download_parts(entry, target, base_url)
+    if "range_bytes" in entry:
+        return download_ranged_file(entry, target, base_url)
     target.parent.mkdir(parents=True, exist_ok=True)
     descriptor, name = tempfile.mkstemp(prefix=".meta-download-", dir=target.parent)
     temporary = Path(name)
     try:
-        request = Request(base_url + quote(entry["path"], safe="/"),
-                          headers={"Accept-Encoding": "identity"})
         opener = build_opener(HTTPSRedirects())
-        with os.fdopen(descriptor, "wb") as destination, opener.open(request, timeout=120) as response:
+        with os.fdopen(descriptor, "wb") as destination:
+            request = Request(base_url + quote(entry["path"], safe="/"),
+                              headers={"Accept-Encoding": "identity", "User-Agent": "within-family-reproduction/1.0"})
             size = 0
-            for block in iter(lambda: response.read(CHUNK), b""):
-                size += len(block)
-                if size > entry["bytes"]:
-                    raise ValueError("Download exceeds expected size: " + entry["path"])
-                destination.write(block)
+            with opener.open(request, timeout=120) as response:
+                for block in iter(lambda: response.read(CHUNK), b""):
+                    size += len(block)
+                    if size > entry["bytes"]:
+                        raise ValueError("Download exceeds expected size: " + entry["path"])
+                    destination.write(block)
+            if size != entry["bytes"]:
+                raise ValueError("Download byte count mismatch: " + entry["path"])
         verify(temporary, entry)
         # Exclusive installation: never overwrite even if another process creates
         # the destination while the download is running. Temp file is same-device.
         os.link(temporary, target)
     finally:
         temporary.unlink(missing_ok=True)
+
+
+def download_ranged_file(entry, target, base_url):
+    target.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, name = tempfile.mkstemp(prefix=".input-download-", dir=target.parent)
+    temporary = Path(name)
+    try:
+        opener = build_opener(HTTPSRedirects())
+        url = base_url + quote(entry["path"], safe="/")
+        with os.fdopen(descriptor, "wb") as destination:
+            for start in range(0, entry["bytes"], entry["range_bytes"]):
+                end = min(start + entry["range_bytes"], entry["bytes"]) - 1
+                destination.write(fetch_range(opener, url, start, end, entry["bytes"]))
+        verify(temporary, entry)
+        os.link(temporary, target)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def download_parts(entry, target, base_url):
+    """Retain only complete checksum-verified parts across interrupted runs."""
+    target.parent.mkdir(parents=True, exist_ok=True)
+    temporary = target.with_name("." + target.name + ".partial")
+    part_bytes = entry["part_bytes"]
+    count = len(entry["part_sha256"])
+    opener = build_opener(HTTPSRedirects())
+    with temporary.open("a+b") as destination:
+        destination.seek(0)
+        completed = 0
+        for part in range(count):
+            expected = min(part_bytes, entry["bytes"] - part * part_bytes)
+            if temporary.stat().st_size < destination.tell() + expected:
+                break
+            start = destination.tell()
+            digest = hashlib.sha256(destination.read(expected)).hexdigest()
+            if digest != entry["part_sha256"][part]:
+                destination.seek(start)
+                break
+            completed += 1
+        destination.truncate(destination.tell())
+        destination.seek(0, os.SEEK_END)
+        if completed:
+            print(f"Reused {completed}/{count} verified parts: {entry['path']}", file=sys.stderr, flush=True)
+        for part in range(completed, count):
+            path = "parts/" + entry["path"] + f".part{part:05d}"
+            expected = min(part_bytes, entry["bytes"] - part * part_bytes)
+            start, size, digest = destination.tell(), 0, hashlib.sha256()
+            try:
+                for offset in range(0, expected, RANGE_CHUNK):
+                    end = min(offset + RANGE_CHUNK, expected) - 1
+                    block = fetch_range(opener, base_url + quote(path, safe="/"), offset, end, expected)
+                    size += len(block)
+                    digest.update(block)
+                    destination.write(block)
+                if size != expected or digest.hexdigest() != entry["part_sha256"][part]:
+                    raise ValueError("Download part byte count/checksum mismatch: " + path)
+                print(f"Verified part {part + 1}/{count}: {entry['path']}", file=sys.stderr, flush=True)
+            except BaseException:
+                destination.truncate(start)
+                raise
+    verify(temporary, entry)
+    os.link(temporary, target)
+    temporary.unlink()
 
 
 def acquire(manifest, directory, variant=None, traits=None, base_url=None, portal_dir=None, check_only=False,

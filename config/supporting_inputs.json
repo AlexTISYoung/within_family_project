@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "description": "Fixed reference inputs for the submitted manuscript; kept outside Git.",
+  "files": [
+    {
+      "path": "reference/coherent_ldscores/1.l2.ldscore.gz",
+      "bytes": 3681539,
+      "sha256": "7429b8033f255820bb263cdb193c652ac324a8ec116c3ad7f2d4eabbeb3acb97"
+    },
+    {
+      "path": "reference/coherent_ldscores/2.l2.ldscore.gz",
+      "bytes": 4052047,
+      "sha256": "d5df696f12929b7b6c1edd3a843487b9ede161c97b279b3f71e80fd96ef8fafb"
+    },
+    {
+      "path": "reference/coherent_ldscores/3.l2.ldscore.gz",
+      "bytes": 3459766,
+      "sha256": "25e0023dcf7f5a15dfcd2321bf2a0c7d4503a1acf09d97d0539015d40dc38b70"
+    },
+    {
+      "path": "reference/coherent_ldscores/4.l2.ldscore.gz",
+      "bytes": 3643410,
+      "sha256": "b96ed8ebf538ccb1d3acfa525e38e0421aa73ff21d750cbd2a5d981d32fd8853"
+    },
+    {
+      "path": "reference/coherent_ldscores/5.l2.ldscore.gz",
+      "bytes": 3106979,
+      "sha256": "0b676b81161284c6ce5636f584bedf057be507c03d3c0d2f2f4d05f1048894e4"
+    },
+    {
+      "path": "reference/coherent_ldscores/6.l2.ldscore.gz",
+      "bytes": 3361557,
+      "sha256": "71a5dab858171e2d3f5a4e24f053b0e77e4f1ecd69e7dab921be24cb7f766094"
+    },
+    {
+      "path": "reference/coherent_ldscores/7.l2.ldscore.gz",
+      "bytes": 2797632,
+      "sha256": "6a67e858f9d4a319aa9dd961202939dff19b34463e62dcb6f10a95b70f30be8d"
+    },
+    {
+      "path": "reference/coherent_ldscores/8.l2.ldscore.gz",
+      "bytes": 2618601,
+      "sha256": "f504ee450e4f344467979082c6f0e69cf55daea6bc9b42b9cf22e2133e92a480"
+    },
+    {
+      "path": "reference/coherent_ldscores/9.l2.ldscore.gz",
+      "bytes": 1941369,
+      "sha256": "6749097cc31b4756ff2a7c956a930626879d3db6cdc02664192b1aa1a08bdfbc"
+    },
+    {
+      "path": "reference/coherent_ldscores/10.l2.ldscore.gz",
+      "bytes": 2456979,
+      "sha256": "2ac7b86212d9fbf70ebe00eafead1d7605b7866f2a543158a57337cad507c056"
+    },
+    {
+      "path": "reference/coherent_ldscores/11.l2.ldscore.gz",
+      "bytes": 2496756,
+      "sha256": "a2e582baef3b860c50f9cae3f58e97600375dfa72c6b0fff103a0facdff0b0c9"
+    },
+    {
+      "path": "reference/coherent_ldscores/12.l2.ldscore.gz",
+      "bytes": 2298585,
+      "sha256": "02227d81b04571b3ad32fcd6fdf83d4d266f722c8c163eb103820eadf162d1cd"
+    },
+    {
+      "path": "reference/coherent_ldscores/13.l2.ldscore.gz",
+      "bytes": 1743404,
+      "sha256": "da9535d2a6d0051760181679a63d3f9812823915934c10f17d7b244d26c5302e"
+    },
+    {
+      "path": "reference/coherent_ldscores/14.l2.ldscore.gz",
+      "bytes": 1552333,
+      "sha256": "6da18ece473af9a0be57d75f4b1766a340fb69699da238e32fe93043e9e2c634"
+    },
+    {
+      "path": "reference/coherent_ldscores/15.l2.ldscore.gz",
+      "bytes": 1275234,
+      "sha256": "65535212bd93f25f4b99a8d3b3d039da6ed8e29d8594b81bef746d57496bae40"
+    },
+    {
+      "path": "reference/coherent_ldscores/16.l2.ldscore.gz",
+      "bytes": 1286341,
+      "sha256": "1a60a018a1501ed703b104db2b4df1e68e22563fbd625ed04cbae2aa27bcdf30"
+    },
+    {
+      "path": "reference/coherent_ldscores/17.l2.ldscore.gz",
+      "bytes": 1216444,
+      "sha256": "8ad065a29f9ad846cd8ca8e540190f63aa7896c1c401d7e264b96bc8bcac03dd"
+    },
+    {
+      "path": "reference/coherent_ldscores/18.l2.ldscore.gz",
+      "bytes": 1315707,
+      "sha256": "932f78c51271356a9fa5cb8066f9a7ffd3783568513d8bc3613a4f373ae9e418"
+    },
+    {
+      "path": "reference/coherent_ldscores/19.l2.ldscore.gz",
+      "bytes": 1003319,
+      "sha256": "c2b65de64898ba5ecbe610c26c486adcffb77c99d05d10a9bdf6fd472a502a0a"
+    },
+    {
+      "path": "reference/coherent_ldscores/20.l2.ldscore.gz",
+      "bytes": 964549,
+      "sha256": "36aa29624dc4ecb8494e59d349d20d61a7fbff38390d87ace6847d3e1b26f4aa"
+    },
+    {
+      "path": "reference/coherent_ldscores/21.l2.ldscore.gz",
+      "bytes": 626945,
+      "sha256": "29ca6b7d78940072c6ac2d638fdcdc6cdae6b30856b491d0295b303611973be2"
+    },
+    {
+      "path": "reference/coherent_ldscores/22.l2.ldscore.gz",
+      "bytes": 576450,
+      "sha256": "119bc33a60bfac98cf796ec1b5829b299b319acc7b0d7d3a585eb51be91972fe"
+    },
+    {
+      "path": "reference/gws_lead_ids/height_clumped_leads.txt",
+      "bytes": 30564,
+      "sha256": "09a396ea29087aaf7380c9a73020038cd92900c98dea02f0b41e8cf767e5835e"
+    },
+    {
+      "path": "reference/gws_lead_ids/height_analysis_leads.txt",
+      "bytes": 30141,
+      "sha256": "f80a6c90021134454a206d1123555052ca33a81572b1ff1e98f2c86b863be4be"
+    },
+    {
+      "path": "reference/gws_lead_ids/bmi_clumped_leads.txt",
+      "bytes": 7008,
+      "sha256": "5c453208234c24fa6be255f9fb674bfcc9590dee6d4de9b8a75afabe658dc242"
+    },
+    {
+      "path": "reference/gws_lead_ids/bmi_analysis_leads.txt",
+      "bytes": 6939,
+      "sha256": "3a18800b12278257a8fbfad151744f78ba8bf655a86fbe876ae67f28267b6f57"
+    },
+    {
+      "path": "reference/gws_lead_ids/ea_23andme_clumped_leads.txt",
+      "bytes": 29714,
+      "sha256": "9a2b0b0880980ff5380c39aea03b69af336dc48648c54bf889271fcb3f14ac5a"
+    },
+    {
+      "path": "reference/gws_lead_ids/ea_23andme_analysis_leads.txt",
+      "bytes": 28852,
+      "sha256": "193589b093cc3ccafa653142bae80548573bbb77143f5a1c5f5dd6154c453f63"
+    },
+    {
+      "path": "reference/gws_lead_ids/neuroticism_clumped_leads.txt",
+      "bytes": 776,
+      "sha256": "212e2e285a055d5deeed03d545dacb419a9c2a6fcf961f70eb351d23a14ea074"
+    },
+    {
+      "path": "reference/gws_lead_ids/neuroticism_analysis_leads.txt",
+      "bytes": 776,
+      "sha256": "bd355badd8052f6eb41bc7f7f262d7238cf7b5e6cafb892bc95bc44951eb9744"
+    },
+    {
+      "path": "reference/howe/41588_2022_1062_MOESM4_ESM.xlsx",
+      "bytes": 57657,
+      "sha256": "521a08f36298036540b20d829917b8fb5add3c739564eb12cf6d16d9f9aca3c7"
+    },
+    {
+      "path": "reference/README.txt",
+      "bytes": 1989,
+      "sha256": "f12987502a96f1df67a0ee18a21e54ef983b70ae43e140cc20261d7c7892e89a"
+    },
+    {
+      "path": "reference/FILE_MANIFEST.json",
+      "bytes": 16368,
+      "sha256": "9a39b9eb7c2489b4ba59fbd883b56dc781f6030f6d622e27f60ac59dadf96628"
+    }
+  ]
+}

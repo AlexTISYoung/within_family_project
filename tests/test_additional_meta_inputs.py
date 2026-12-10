@@ -137,6 +137,75 @@ class AdditionalInputsTest(unittest.TestCase):
                                base_url="https://example.org/files")
         self.assertFalse(any(path.is_file() for path in self.directory.rglob("*")))
 
+    def test_part_download_reassembles_and_verifies_original(self):
+        entry = self.data["additional_files"][0]
+        entry["part_bytes"] = 10
+        chunks = [self.payload[i:i + 10] for i in range(0, len(self.payload), 10)]
+        entry["part_sha256"] = [hashlib.sha256(chunk).hexdigest() for chunk in chunks]
+        self.save_manifest()
+        class RangeResponse(io.BytesIO):
+            status = 206
+            def __init__(self, chunk):
+                super().__init__(chunk)
+                self.headers = {"Content-Range": f"bytes 0-{len(chunk) - 1}/{len(chunk)}"}
+        opener = Mock()
+        opener.open.side_effect = [RangeResponse(chunk) for chunk in chunks]
+        with patch.object(helper, "build_opener", return_value=opener):
+            helper.acquire(self.manifest, self.directory, variant="old_finn_ukb", traits=["height"],
+                           base_url="https://example.org/files")
+        target = self.directory / entry["path"]
+        self.assertEqual(target.read_bytes(), self.payload)
+        self.assertEqual(opener.open.call_count, len(chunks))
+        self.assertEqual(opener.open.call_args.args[0].full_url,
+                         "https://example.org/files/parts/old_finn_ukb/height/meta_v2_old_finn_ukb.sumstats.gz.part"
+                         f"{len(chunks) - 1:05d}")
+        self.assertEqual(opener.open.call_args.args[0].get_header("Range"), f"bytes=0-{len(chunks[-1]) - 1}")
+
+    def test_short_part_cannot_install_download(self):
+        entry = self.data["additional_files"][0]
+        entry["part_bytes"] = 10
+        chunks = [self.payload[i:i + 10] for i in range(0, len(self.payload), 10)]
+        entry["part_sha256"] = [hashlib.sha256(chunk).hexdigest() for chunk in chunks]
+        self.save_manifest()
+        class RangeResponse(io.BytesIO):
+            status = 206
+            def __init__(self, chunk, expected):
+                super().__init__(chunk)
+                self.headers = {"Content-Range": f"bytes 0-{expected - 1}/{expected}"}
+        opener = Mock()
+        opener.open.side_effect = [RangeResponse(chunks[0], len(chunks[0])), RangeResponse(b"x", len(chunks[1]))]
+        with patch.object(helper, "RANGE_RETRIES", 1), patch.object(helper, "build_opener", return_value=opener):
+            with self.assertRaisesRegex(ValueError, "Short download range"):
+                helper.acquire(self.manifest, self.directory, variant="old_finn_ukb", traits=["height"],
+                               base_url="https://example.org/files")
+        target = self.directory / entry["path"]
+        self.assertFalse(target.exists())
+        self.assertEqual(target.with_name("." + target.name + ".partial").read_bytes(), chunks[0])
+        later = Mock()
+        later.open.side_effect = [RangeResponse(chunk, len(chunk)) for chunk in chunks[1:]]
+        with patch.object(helper, "build_opener", return_value=later):
+            helper.acquire(self.manifest, self.directory, variant="old_finn_ukb", traits=["height"],
+                           base_url="https://example.org/files")
+        self.assertEqual(later.open.call_count, len(chunks) - 1)
+        self.assertEqual(target.read_bytes(), self.payload)
+
+    def test_ranged_single_object_download_verifies_full_file(self):
+        entry = dict(self.data["additional_files"][0], kind="additional_files", range_bytes=10)
+        chunks = [self.payload[i:i + 10] for i in range(0, len(self.payload), 10)]
+        total = len(self.payload)
+        class RangeResponse(io.BytesIO):
+            status = 206
+            def __init__(self, chunk, start):
+                super().__init__(chunk)
+                self.headers = {"Content-Range": f"bytes {start}-{start + len(chunk) - 1}/{total}"}
+        opener = Mock()
+        opener.open.side_effect = [RangeResponse(chunk, index * 10) for index, chunk in enumerate(chunks)]
+        target = self.directory / entry["path"]
+        with patch.object(helper, "build_opener", return_value=opener):
+            helper.download(entry, target, "https://example.org/files/")
+        self.assertEqual(target.read_bytes(), self.payload)
+        self.assertEqual(opener.open.call_count, len(chunks))
+
     def test_check_only_missing_files_has_no_side_effects(self):
         with self.assertRaisesRegex(ValueError, "Missing input"):
             helper.acquire(self.manifest, self.directory, check_only=True)
@@ -170,13 +239,16 @@ class AdditionalInputsTest(unittest.TestCase):
     def test_public_manifest_scope_and_average_basis(self):
         data = json.loads(helper.DEFAULT_MANIFEST.read_text())
         entries = helper.load_manifest(helper.DEFAULT_MANIFEST)
-        self.assertEqual(len(data["additional_files"]), 40)
+        self.assertEqual(len(data["additional_files"]), 43)
         self.assertEqual(len(data["portal_aliases"]), 2)
         self.assertEqual(sum(e["bytes"] for e in data["additional_files"]), data["additional_total_bytes"])
+        for entry in data["additional_files"]:
+            self.assertEqual(entry["part_bytes"], 250_000_000)
+            self.assertEqual(len(entry["part_sha256"]), (entry["bytes"] + 249_999_999) // 250_000_000)
         covariance = {e["trait"] for e in entries if e["variant"] == "old_finn_ukb"}
         self.assertEqual(covariance, set(data["covariance"]["traits"]))
-        self.assertEqual(len(covariance), 29)
-        self.assertEqual(data["covariance"]["average_basis_traits"], ["income"])
+        self.assertEqual(len(covariance), 32)
+        self.assertEqual(data["covariance"]["average_basis_traits"], ["aud", "copd", "hypertension", "income"])
         self.assertFalse(covariance & {"cannabis", "extraversion"})
         pgi = json.loads((ROOT / "config/pgi.example.json").read_text())
         self.assertEqual({e["trait"] for e in entries if e["variant"] == "nomcs"}, set(pgi["sumstats"]))
